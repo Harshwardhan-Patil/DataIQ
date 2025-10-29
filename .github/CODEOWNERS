@@ -1,0 +1,17 @@
+# Global owners
+* @engineering-leads
+
+# Frontend
+/frontend/ @frontend-team
+/frontend/src/components/ @ui-team
+
+# Backend
+/backend/ @backend-team
+/backend/app/services/ @data-team
+
+# Infrastructure
+/infra/ @devops-team
+/docker-compose*.yml @devops-team
+
+# Documentation
+/docs/ @tech-writers @engineering-leads

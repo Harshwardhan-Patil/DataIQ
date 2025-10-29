@@ -1,0 +1,176 @@
+# Production Docker Compose Configuration
+version: '3.8'
+
+services:
+  # MongoDB Database
+  mongo:
+    image: mongo:6
+    container_name: dataiq_mongo_prod
+    restart: always
+    environment:
+      MONGO_INITDB_DATABASE: "${MONGODB_DB_NAME:-dataiq}"
+    volumes:
+      - mongo_data:/data/db
+      - mongo_config:/data/configdb
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - dataiq_network
+    # Don't expose ports in production - only internal access
+
+  # Redis - Message broker and cache
+  redis:
+    image: redis:7-alpine
+    container_name: dataiq_redis_prod
+    restart: always
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - dataiq_network
+    # Don't expose ports in production - only internal access
+
+  # Backend API
+  backend:
+    build:
+      context: .
+      dockerfile: infra/docker/backend/Dockerfile
+    container_name: dataiq_backend_prod
+    restart: always
+    environment:
+      - MONGODB_URL=mongodb://mongo:27017/${MONGODB_DB_NAME:-dataiq}
+      - MONGODB_DB_NAME=${MONGODB_DB_NAME:-dataiq}
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+      - SECRET_KEY=${SECRET_KEY}
+      - ALGORITHM=${ALGORITHM:-HS256}
+      - ACCESS_TOKEN_EXPIRE_MINUTES=${ACCESS_TOKEN_EXPIRE_MINUTES:-30}
+      - ALLOWED_ORIGINS=${ALLOWED_ORIGINS}
+      - FIRST_SUPERUSER=${FIRST_SUPERUSER}
+      - FIRST_SUPERUSER_PASSWORD=${FIRST_SUPERUSER_PASSWORD}
+      - ENVIRONMENT=production
+      - DEBUG=False
+      - UPLOAD_DIR=/app/uploads
+    volumes:
+      - backend_uploads:/app/uploads
+    depends_on:
+      mongo:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - dataiq_network
+
+  # Celery Worker - Background task processor
+  celery_worker:
+    build:
+      context: .
+      dockerfile: infra/docker/backend/Dockerfile
+    container_name: dataiq_celery_worker_prod
+    restart: always
+    command: >
+      celery -A app.core.celery_app worker
+      -l warning
+      --pool=prefork
+      -c 4
+      -Q data_cleaning,file_processing,analysis,web_scraping,notifications,celery
+      --max-tasks-per-child=100
+      --time-limit=3600
+      --soft-time-limit=3300
+    environment:
+      - MONGODB_URL=mongodb://mongo:27017/${MONGODB_DB_NAME:-dataiq}
+      - MONGODB_DB_NAME=${MONGODB_DB_NAME:-dataiq}
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+      - ENVIRONMENT=production
+    volumes:
+      - backend_uploads:/app/uploads
+    depends_on:
+      mongo:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      backend:
+        condition: service_started
+    networks:
+      - dataiq_network
+
+  # Celery Beat - Task scheduler
+  celery_beat:
+    build:
+      context: .
+      dockerfile: infra/docker/backend/Dockerfile
+    container_name: dataiq_celery_beat_prod
+    restart: always
+    command: celery -A app.core.celery_app beat -l warning --pidfile=/tmp/celerybeat.pid
+    environment:
+      - MONGODB_URL=mongodb://mongo:27017/${MONGODB_DB_NAME:-dataiq}
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+    depends_on:
+      redis:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+    networks:
+      - dataiq_network
+
+  # Frontend (Nginx serves built React app)
+  frontend:
+    build:
+      context: .
+      dockerfile: infra/docker/frontend/Dockerfile
+    container_name: dataiq_frontend_prod
+    restart: always
+    depends_on:
+      - backend
+    networks:
+      - dataiq_network
+
+  # Nginx Reverse Proxy
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: dataiq_nginx_prod
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./infra/docker/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      # Uncomment for SSL
+      # - ./infra/docker/nginx/ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - backend
+      - frontend
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - dataiq_network
+
+volumes:
+  mongo_data:
+    driver: local
+  mongo_config:
+    driver: local
+  redis_data:
+    driver: local
+  backend_uploads:
+    driver: local
+
+networks:
+  dataiq_network:
+    driver: bridge

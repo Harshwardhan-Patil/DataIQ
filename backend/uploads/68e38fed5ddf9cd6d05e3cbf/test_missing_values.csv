@@ -1,0 +1,1001 @@
+age,income,score,rating,name,city,department,status,join_date,is_premium,notes
+56.0,70585.6669482087,,5,Person_0,Tokyo,Marketing,Active,,True,Comment 0
+69.0,39833.20860509924,,3,Person_1,London,HR,Pending,2022-07-11,True,
+46.0,67302.97808011803,,4,Person_2,Paris,Engineering,Inactive,2021-07-05,False,
+32.0,44374.840574452784,,1,Person_3,Tokyo,Engineering,Active,2022-09-18,False,
+,39587.81069738759,49.54521034609818,1,Person_4,New York,,Pending,2020-01-26,False,Note 4
+25.0,51647.90109564873,,3,Person_5,Sydney,Marketing,Active,2020-01-27,False,Note 5
+78.0,55136.85377011271,,5,Person_6,Sydney,Engineering,Active,2021-12-02,True,
+,78672.94409764142,22.696469436536415,2,Person_7,New York,HR,Active,2020-03-23,True,Note 7
+56.0,54793.06368303072,,3,Person_8,New York,Engineering,Inactive,2022-06-14,True,Note 8
+75.0,52899.170927740786,,4,Person_9,Sydney,Sales,Pending,2022-08-03,True,Comment 9
+36.0,73942.1441585245,88.24594404560997,4,Person_10,Tokyo,,Pending,2021-11-12,True,
+40.0,59015.80916317305,10.56934799062741,1,Person_11,Sydney,,Inactive,2021-02-16,True,Note 11
+28.0,,,4,Person_12,New York,Engineering,Pending,2020-06-15,True,Comment 12
+28.0,70339.55577962288,44.32730874436183,3,Person_13,Paris,Marketing,Active,2021-11-30,True,
+41.0,38905.71845855971,4.783082039410546,4,Person_14,London,Finance,Pending,2020-06-17,False,Note 14
+70.0,40261.29082499436,,3,Person_15,Paris,Sales,Inactive,2022-03-11,False,Comment 15
+53.0,37272.1895091813,,2,Person_16,Paris,HR,Active,2022-09-05,True,Note 16
+57.0,35956.32457583066,65.90355342036808,1,Person_17,New York,Marketing,Inactive,2020-08-16,False,Note 17
+41.0,54997.59942259737,80.21305581275875,4,Person_18,Sydney,,Active,2022-09-05,True,
+20.0,,,3,Person_19,Tokyo,HR,Active,2021-08-31,True,
+39.0,-2172.538204548342,,5,Person_20,Paris,Engineering,Pending,2021-01-01,False,Note 20
+70.0,45976.05407075731,50.857928944757845,1,Person_21,Sydney,HR,Active,2021-06-11,True,Comment 21
+19.0,42231.316162915486,,2,Person_22,Tokyo,Sales,Inactive,2022-03-01,True,Note 22
+41.0,63392.38046448283,46.19469366709558,3,Person_23,Paris,Sales,Pending,2021-10-08,True,Note 23
+61.0,41551.12082809456,,2,Person_24,Tokyo,,Inactive,2021-06-21,True,
+47.0,88088.86686816339,97.07499576706702,2,Person_25,Sydney,,Active,2022-05-13,True,Note 25
+55.0,70951.90368155364,,4,Person_26,London,HR,Inactive,2021-06-07,True,
+19.0,,,4,Person_27,,Engineering,Inactive,2020-03-12,True,Comment 27
+77.0,67244.34618249623,35.48413602568904,3,Person_28,New York,HR,Active,,False,
+38.0,,,5,Person_29,Tokyo,Engineering,Pending,2020-04-15,False,Note 29
+50.0,53501.986947203644,54.96160437189245,3,Person_30,London,Marketing,Inactive,2022-01-01,True,Comment 30
+29.0,62039.78383411144,83.05344564048399,5,Person_31,Tokyo,Sales,Active,2022-06-03,False,Note 31
+75.0,50811.063113907294,,2,Person_32,Tokyo,,Pending,2022-08-22,True,
+39.0,,,1,Person_33,Paris,Finance,Pending,,True,Comment 33
+78.0,62350.287744184476,,3,Person_34,New York,Finance,Pending,2020-10-08,True,Note 34
+,80786.79112618235,,3,Person_35,Tokyo,Finance,Inactive,2020-05-12,True,Note 35
+42.0,53767.92458329511,89.89008240062354,5,Person_36,,Engineering,Inactive,2021-06-17,False,Comment 36
+66.0,43193.05002541766,,2,Person_37,Sydney,HR,Inactive,2022-09-01,False,Note 37
+44.0,19561.53717359017,,2,Person_38,Paris,Marketing,Pending,,False,Note 38
+,79419.55207945456,97.59908495987925,5,Person_39,New York,,Inactive,2021-02-15,False,Comment 39
+59.0,46051.3743114206,,2,Person_40,,Marketing,Active,2021-11-03,True,Note 40
+45.0,58022.139351219004,,4,Person_41,Sydney,Marketing,Inactive,2021-09-10,False,
+77.0,,,1,Person_42,London,Finance,Inactive,2022-03-01,True,Comment 42
+33.0,53414.034813957376,26.071329991991654,3,Person_43,Paris,Marketing,Pending,2022-05-14,True,Note 43
+32.0,,6.9254306285859935,1,Person_44,Paris,,Inactive,2022-01-16,False,Note 44
+79.0,,,3,Person_45,Sydney,Finance,Active,2020-01-18,True,Comment 45
+79.0,56911.05601345879,,4,Person_46,Sydney,Marketing,Pending,2022-01-23,False,Note 46
+64.0,58791.58407085101,,2,Person_47,London,Engineering,Active,2020-04-26,False,
+79.0,27152.58694292359,,5,Person_48,London,Sales,Pending,,False,Comment 48
+68.0,68088.72810863878,,4,Person_49,New York,Sales,Pending,2022-03-04,False,Note 49
+61.0,55633.82101987468,47.43361099062139,1,Person_50,Paris,Sales,Inactive,2020-05-23,False,Note 50
+72.0,29426.15930415314,,5,Person_51,,Finance,Active,2021-12-17,True,
+69.0,57276.411674199124,,2,Person_52,Sydney,Marketing,Pending,2021-07-04,False,Note 52
+74.0,19062.11489132376,,4,Person_53,New York,,Inactive,,False,
+20.0,85129.62803769493,,5,Person_54,Paris,,Pending,2021-10-27,True,Comment 54
+54.0,33472.17800027359,61.649972689508346,4,Person_55,New York,Engineering,Pending,2021-11-18,False,Note 55
+68.0,74176.89148577653,15.66384369738083,4,Person_56,New York,Engineering,Pending,2022-08-18,False,Note 56
+24.0,,,2,Person_57,Sydney,,Pending,2022-01-22,True,Comment 57
+38.0,58403.385664560796,,3,Person_58,New York,Sales,Pending,2021-02-25,True,Note 58
+26.0,36318.07615085752,,5,Person_59,London,Sales,Pending,2022-06-16,False,Note 59
+56.0,64956.7283284673,,2,Person_60,London,Marketing,Inactive,2021-01-03,True,
+35.0,46470.21887139122,,4,Person_61,Tokyo,,Pending,2021-10-07,False,
+21.0,,,2,Person_62,,HR,Active,2021-07-11,True,
+42.0,50225.96572368492,,3,Person_63,,,Inactive,2020-02-19,False,Comment 63
+77.0,29515.028202745165,,5,Person_64,London,,Active,,False,Note 64
+31.0,57561.60289535801,,3,Person_65,Tokyo,Sales,Pending,2020-04-15,False,Note 65
+67.0,42451.43771501378,,1,Person_66,Sydney,Engineering,Active,,True,Comment 66
+75.0,65679.69189511416,67.59822755863554,5,Person_67,Sydney,Sales,Pending,2021-10-19,False,Note 67
+26.0,46462.102877739846,49.60478386798866,3,Person_68,New York,HR,Pending,2022-07-11,True,Note 68
+43.0,48848.54136457502,,4,Person_69,Paris,,Inactive,2021-02-28,False,
+70.0,75243.89696559405,,5,Person_70,New York,HR,Inactive,2020-03-12,False,Note 70
+19.0,85724.55191761925,67.14549348946433,5,Person_71,Sydney,Finance,Pending,2022-09-14,False,
+37.0,61790.50933568124,,2,Person_72,London,Engineering,Inactive,2022-04-21,False,Comment 72
+45.0,45692.89853864922,,4,Person_73,,Finance,Active,2022-02-23,False,
+,44380.08007465784,,1,Person_74,New York,Marketing,Inactive,2022-01-28,True,Note 74
+77.0,37719.8452202213,,3,Person_75,Sydney,Sales,Inactive,2021-03-21,True,Comment 75
+24.0,40621.42724669665,63.607076372982505,2,Person_76,London,Marketing,Active,2022-07-13,True,Note 76
+61.0,45895.85384744047,,3,Person_77,Sydney,Sales,Inactive,2020-07-04,False,Note 77
+78.0,79463.7945049235,,1,Person_78,London,Finance,Pending,2020-03-10,False,Comment 78
+25.0,47041.674937197145,,1,Person_79,Sydney,HR,Active,2022-08-31,True,Note 79
+64.0,31609.204937028462,55.781322551106996,5,Person_80,Tokyo,HR,Pending,2020-05-29,False,Note 80
+52.0,50624.97900688074,18.059459817530087,1,Person_81,Sydney,,Active,2020-09-02,False,Comment 81
+31.0,52671.926386415966,,3,Person_82,,HR,Pending,2022-02-12,False,Note 82
+34.0,50534.53189775684,,4,Person_83,New York,Finance,Pending,2021-06-21,True,Note 83
+53.0,61995.36833877811,75.31873359134028,4,Person_84,Tokyo,,Inactive,2022-07-23,True,Comment 84
+67.0,51035.0826703855,,5,Person_85,Paris,Finance,Pending,,True,Note 85
+57.0,61530.912382209935,,3,Person_86,New York,Marketing,Inactive,2020-04-08,True,Note 86
+21.0,38294.84968913427,72.79471767307432,3,Person_87,Paris,,Active,2022-06-28,True,
+19.0,76710.94157217834,,1,Person_88,London,,Pending,,False,Note 88
+79.0,53787.19682515378,,3,Person_89,Paris,Engineering,Pending,2021-07-16,False,Note 89
+23.0,56003.284556105566,,2,Person_90,Sydney,Engineering,Active,2021-10-24,False,Comment 90
+71.0,38232.321592800465,96.51297421269966,1,Person_91,Paris,,Active,2022-08-01,False,
+59.0,57077.40486899594,48.839413006493956,2,Person_92,New York,,Pending,2021-03-30,True,
+21.0,,15.067610770987738,5,Person_93,New York,Sales,Active,,True,
+71.0,32453.47349262365,34.23836360335465,4,Person_94,,Finance,Inactive,2022-08-03,False,Note 94
+46.0,25113.62617418515,,5,Person_95,New York,,Active,2021-08-23,True,Note 95
+35.0,54404.990354141984,,4,Person_96,New York,Marketing,Active,2021-10-14,False,Comment 96
+43.0,42668.45264816701,,5,Person_97,,Engineering,Pending,2021-12-25,False,
+61.0,,61.194050533733105,3,Person_98,Tokyo,Finance,Inactive,2020-08-20,False,
+51.0,30634.458936528274,,2,Person_99,Tokyo,,Active,2021-01-28,False,
+27.0,26592.41128425994,,4,Person_100,London,,Inactive,2021-05-15,True,Note 100
+79.0,,,1,Person_101,New York,Finance,Inactive,2021-11-25,False,Note 101
+53.0,,,2,Person_102,Paris,HR,Inactive,2020-09-07,True,Comment 102
+31.0,18339.507182747322,,1,Person_103,New York,Marketing,Pending,2021-06-04,False,Note 103
+48.0,70146.48227161594,,2,Person_104,Sydney,Sales,Active,2020-03-19,False,Note 104
+65.0,,,2,Person_105,New York,Sales,Pending,2020-02-21,False,Comment 105
+32.0,88599.87428165649,,5,Person_106,New York,Marketing,Active,,False,
+25.0,,81.17522168657099,4,Person_107,Tokyo,Marketing,Active,2022-07-09,True,
+31.0,56023.40852188998,,4,Person_108,,HR,Pending,2022-02-19,False,Comment 108
+40.0,74704.23515580778,,2,Person_109,New York,Sales,Inactive,,True,Note 109
+77.0,72191.50891743237,,3,Person_110,Tokyo,Sales,Inactive,2020-02-20,False,
+74.0,79792.04609340325,19.395386726777485,3,Person_111,London,,Active,2020-07-04,False,Comment 111
+79.0,,,1,Person_112,Tokyo,Finance,Pending,2020-02-03,False,Note 112
+57.0,32962.01753739129,,1,Person_113,Tokyo,,Inactive,2022-03-13,True,Note 113
+38.0,53389.95911141045,31.092893000755417,5,Person_114,Tokyo,,Inactive,2022-01-11,False,
+33.0,62596.21156846571,74.23480505725092,2,Person_115,New York,Finance,Active,2020-05-10,False,Note 115
+62.0,49831.58834930543,,1,Person_116,New York,Marketing,Active,2021-09-23,False,Note 116
+35.0,,,1,Person_117,London,,Pending,2021-03-18,False,
+64.0,57448.67238447199,,2,Person_118,Sydney,Finance,Active,,False,Note 118
+70.0,,,5,Person_119,Sydney,Engineering,Inactive,2022-01-28,True,Note 119
+,46906.415615662,,1,Person_120,Sydney,HR,Inactive,,True,Comment 120
+43.0,15830.743732841642,52.415917072616224,5,Person_121,London,Finance,Inactive,2021-12-04,False,Note 121
+42.0,61962.26306717472,,4,Person_122,,Finance,Inactive,2021-05-11,False,
+77.0,52178.060904281876,,5,Person_123,Sydney,HR,Pending,,True,Comment 123
+77.0,76927.46834958445,,3,Person_124,Tokyo,,Pending,,False,Note 124
+77.0,48882.38530203241,,3,Person_125,New York,HR,Active,,True,
+62.0,58495.10195778534,,5,Person_126,New York,,Active,2021-09-06,False,
+58.0,62477.272641578944,75.86763901110048,3,Person_127,Tokyo,Marketing,Active,2020-11-24,False,Note 127
+46.0,23807.57662008213,,4,Person_128,Tokyo,,Pending,2021-01-06,True,
+,89250.4991990239,,2,Person_129,Tokyo,Marketing,Inactive,2021-04-04,False,Comment 129
+62.0,43538.11418116075,84.19703714967088,3,Person_130,New York,Marketing,Active,2020-05-12,True,Note 130
+18.0,,,3,Person_131,Sydney,Engineering,Inactive,2022-04-14,True,Note 131
+42.0,59608.73010423727,,5,Person_132,Tokyo,Sales,Active,2021-10-12,True,Comment 132
+24.0,37778.23808014554,12.471405691139047,4,Person_133,London,Engineering,Active,2020-04-30,False,Note 133
+26.0,77704.70497171405,38.53758830473618,2,Person_134,Tokyo,,Active,2021-08-28,True,
+41.0,53989.32904031649,,5,Person_135,Paris,Finance,Active,2021-03-27,True,Comment 135
+18.0,46797.91044638999,78.03997761472745,5,Person_136,Tokyo,,Active,2022-08-22,False,Note 136
+61.0,52077.61943582664,,4,Person_137,New York,,Inactive,2020-05-08,False,Note 137
+25.0,61463.78297913535,13.78228991592354,2,Person_138,Tokyo,,Active,2020-03-31,False,
+41.0,,66.30420045004922,4,Person_139,,,Inactive,,False,Note 139
+28.0,63228.948655748594,0.18798835249106416,2,Person_140,London,Sales,Pending,2021-07-28,False,
+68.0,24726.91791548391,17.837258430732984,4,Person_141,Sydney,Engineering,Active,2020-01-29,False,Comment 141
+34.0,38780.45015260264,,5,Person_142,Tokyo,,Inactive,2021-12-22,True,Note 142
+25.0,17917.99527786027,,5,Person_143,Paris,Marketing,Pending,2021-06-07,False,Note 143
+52.0,79955.12235264419,,1,Person_144,Paris,Engineering,Pending,2020-11-28,True,Comment 144
+52.0,79759.88191527402,38.76735947503942,3,Person_145,London,HR,Pending,2020-10-23,False,
+50.0,59399.24101299477,,4,Person_146,New York,Finance,Inactive,2020-05-09,True,Note 146
+76.0,34810.72893630453,,1,Person_147,Tokyo,Finance,Active,2020-10-19,True,Comment 147
+22.0,85848.17408327485,,3,Person_148,Paris,Sales,Active,2020-06-21,False,Note 148
+59.0,40933.78282802432,,4,Person_149,London,,Inactive,2021-12-20,False,Note 149
+56.0,46801.89309642254,,2,Person_150,Sydney,HR,Active,2022-08-01,True,Comment 150
+75.0,,,3,Person_151,Paris,Engineering,Inactive,2020-01-24,False,Note 151
+58.0,56772.73913028454,,5,Person_152,London,,Active,2020-04-08,False,Note 152
+45.0,59657.03902556478,5.280396046852809,1,Person_153,New York,,Pending,2021-02-09,True,Comment 153
+24.0,60259.424562116765,48.65976622437531,3,Person_154,New York,,Active,,True,Note 154
+26.0,47832.13871969143,,3,Person_155,Paris,,Inactive,2020-05-18,True,Note 155
+25.0,60021.51427635069,60.214564405248105,5,Person_156,,,Inactive,2021-05-17,False,Comment 156
+29.0,47161.88510756484,2.293281126804203,4,Person_157,,Engineering,Pending,2022-04-05,False,Note 157
+51.0,,32.21080042291855,2,Person_158,London,Marketing,Inactive,,False,Note 158
+50.0,57459.37666746163,63.6490651049154,5,Person_159,Paris,,Active,2020-01-29,False,Comment 159
+65.0,61442.709361971814,,2,Person_160,Tokyo,Sales,Active,2022-07-19,True,Note 160
+72.0,59569.50048531448,,4,Person_161,Tokyo,Sales,Pending,2021-05-10,False,
+40.0,43363.51437633054,,3,Person_162,Paris,Engineering,Inactive,2021-10-16,True,Comment 162
+79.0,56880.65257338519,98.19691904461453,2,Person_163,New York,Sales,Pending,2022-04-07,False,
+41.0,59800.996068723296,,1,Person_164,London,Engineering,Active,2020-12-16,False,
+54.0,30633.134165769414,82.51306676661152,1,Person_165,London,Engineering,Pending,2021-07-07,True,Comment 165
+52.0,45889.33464153456,52.0296576918654,5,Person_166,New York,,Inactive,2020-10-25,False,Note 166
+61.0,59121.708368275,,4,Person_167,Paris,,Pending,2021-12-20,False,Note 167
+57.0,75639.38742094433,,5,Person_168,,,Inactive,2022-04-21,True,Comment 168
+39.0,62373.50279193101,73.55056064875376,5,Person_169,Paris,,Inactive,,False,Note 169
+44.0,76585.66980466394,,5,Person_170,Paris,,Active,,True,Note 170
+52.0,44024.39914734577,37.142200187304574,1,Person_171,Tokyo,Marketing,Active,2021-11-02,True,Comment 171
+18.0,53752.85738371465,,1,Person_172,New York,Marketing,Active,2020-03-04,True,Note 172
+52.0,62086.02949289177,,5,Person_173,Paris,Engineering,Inactive,2022-01-24,True,
+54.0,15104.724297503344,76.65885239716434,1,Person_174,Sydney,Finance,Pending,2022-02-08,False,
+64.0,,73.36158300423125,4,Person_175,New York,Finance,Inactive,2021-10-25,False,Note 175
+31.0,,29.94435104918867,5,Person_176,London,,Active,2020-08-02,False,Note 176
+20.0,64954.101024176045,17.348007426595725,1,Person_177,Tokyo,Marketing,Active,2022-04-13,True,Comment 177
+18.0,60302.47685813969,63.75532644702297,2,Person_178,London,Engineering,Pending,2020-06-14,False,
+22.0,14906.104962276702,,5,Person_179,London,Sales,Active,2021-06-26,False,
+43.0,,17.82524669046416,5,Person_180,New York,,Active,,False,
+72.0,71487.22876178758,68.59112710498637,4,Person_181,London,Marketing,Active,2020-08-19,False,
+31.0,68220.83089529822,,3,Person_182,,Engineering,Pending,2022-03-04,True,Note 182
+,36787.04533267609,74.72195877420377,3,Person_183,,HR,Inactive,2021-06-24,True,
+44.0,36771.816574339035,,4,Person_184,Tokyo,Marketing,Active,2020-07-13,False,Note 184
+26.0,57689.07458564331,95.03127529305917,4,Person_185,Tokyo,HR,Pending,2021-05-20,True,Note 185
+32.0,,20.29363675749022,4,Person_186,Sydney,HR,Active,,False,
+32.0,65815.92823773672,,3,Person_187,Tokyo,,Pending,2022-02-06,False,
+43.0,57193.7138664963,,4,Person_188,London,Engineering,Active,2022-03-03,False,Note 188
+59.0,73745.46190934803,16.529411097017455,1,Person_189,Tokyo,HR,Pending,2020-10-30,True,Comment 189
+77.0,64551.1666687059,,5,Person_190,New York,Engineering,Active,2022-04-12,False,Note 190
+30.0,60811.59573710866,58.5810145971902,5,Person_191,,,Inactive,2021-03-12,True,Note 191
+68.0,44718.12919544489,,2,Person_192,Paris,,Active,2020-11-18,True,Comment 192
+49.0,43620.18148757233,,2,Person_193,,Marketing,Pending,2021-05-16,False,Note 193
+56.0,49223.61522942049,,5,Person_194,Sydney,HR,Active,,True,Note 194
+66.0,77614.14604905812,78.2581939851338,1,Person_195,Paris,Engineering,Inactive,2022-07-02,True,
+69.0,43905.87905915324,,3,Person_196,London,Sales,Active,2021-01-27,False,
+78.0,,,3,Person_197,London,,Pending,2022-03-16,True,Note 197
+49.0,16327.95638439036,,1,Person_198,London,HR,Pending,2021-08-21,True,Comment 198
+21.0,60137.13095066121,,3,Person_199,Paris,Finance,Inactive,,False,Note 199
+47.0,83857.9742163971,,4,Person_200,Paris,Finance,Pending,2022-01-30,False,Note 200
+54.0,35995.428361056125,,5,Person_201,Paris,HR,Active,2022-04-12,True,Comment 201
+40.0,,,5,Person_202,,,Active,2021-02-08,False,Note 202
+56.0,52733.6090698498,,1,Person_203,New York,Marketing,Active,2020-10-09,False,
+62.0,11406.031379234839,70.60190076640247,3,Person_204,London,Finance,Pending,,True,Comment 204
+32.0,,,2,Person_205,Tokyo,Finance,Active,2021-01-13,True,
+60.0,69956.57844903624,4.984202778294156,2,Person_206,London,HR,Active,2020-07-16,False,Note 206
+46.0,79989.75809374706,90.39133302603747,3,Person_207,Sydney,Marketing,Active,2021-07-09,True,
+53.0,,,2,Person_208,New York,Finance,Inactive,2020-12-21,False,Note 208
+30.0,73513.91631318451,,1,Person_209,Paris,Marketing,Pending,2021-06-23,False,Note 209
+49.0,32333.2168776147,0.7029203813619156,1,Person_210,New York,,Pending,,True,Comment 210
+24.0,39796.07619209138,,3,Person_211,Paris,Engineering,Pending,,True,Note 211
+76.0,24808.110769973144,22.522370226848977,2,Person_212,Sydney,,Inactive,2021-09-30,False,Note 212
+68.0,40924.05386012145,,1,Person_213,Sydney,Engineering,Pending,2021-01-13,False,Comment 213
+39.0,61428.784796534994,39.88360297037295,1,Person_214,New York,Finance,Inactive,,False,Note 214
+45.0,,,4,Person_215,Paris,Sales,Inactive,2021-05-20,False,Note 215
+19.0,63017.735549947734,,4,Person_216,Sydney,Sales,Pending,2022-01-25,True,Comment 216
+59.0,35952.28973754895,1.340262643216561,1,Person_217,London,,Active,,False,Note 217
+62.0,36867.124597822,,3,Person_218,London,Finance,Active,2020-03-16,True,Note 218
+79.0,,,5,Person_219,Paris,Marketing,Pending,2020-08-18,True,Comment 219
+74.0,40960.28292042027,3.6287622613502157,5,Person_220,New York,Finance,Pending,2021-12-16,False,
+70.0,69527.73752240142,,1,Person_221,Sydney,HR,Inactive,2022-08-19,True,Note 221
+23.0,40588.716734337846,,1,Person_222,New York,,Pending,2020-09-04,True,Comment 222
+45.0,,,1,Person_223,London,HR,Inactive,2020-10-28,False,
+45.0,56282.591208027305,,3,Person_224,Sydney,Finance,Pending,2021-12-26,True,
+61.0,44160.677124087604,,4,Person_225,New York,,Active,2020-08-02,True,Comment 225
+61.0,,42.88868788610386,1,Person_226,Tokyo,HR,Active,2020-06-06,False,
+37.0,33509.66262751867,84.47894362860214,1,Person_227,Paris,Engineering,Pending,2020-03-09,False,Note 227
+47.0,58066.489376104335,,2,Person_228,Paris,HR,Inactive,,False,Comment 228
+79.0,29619.327281569094,,3,Person_229,Tokyo,Marketing,Active,2020-03-25,False,Note 229
+28.0,70957.46641323216,85.30896234036504,1,Person_230,London,HR,Inactive,2020-09-23,False,Note 230
+75.0,39644.010735473756,4.650058644006549,2,Person_231,,,Pending,2020-03-09,False,Comment 231
+72.0,59243.237254520915,61.96994401994157,5,Person_232,Paris,Finance,Pending,,False,Note 232
+45.0,40543.810639555486,56.199284746680675,1,Person_233,Tokyo,Marketing,Active,2020-12-12,True,Note 233
+42.0,36271.37930005453,34.59204475016943,1,Person_234,Tokyo,,Pending,2022-08-19,True,Comment 234
+56.0,53691.55523435273,,2,Person_235,London,,Active,2021-12-28,False,
+79.0,65776.7520052385,,3,Person_236,London,Engineering,Inactive,2022-07-15,True,Note 236
+50.0,46289.48373709843,8.642461076254648,1,Person_237,New York,Marketing,Active,2021-11-03,True,Comment 237
+18.0,,,5,Person_238,Paris,HR,Active,2021-02-26,False,Note 238
+74.0,62111.26041624202,,1,Person_239,,HR,Inactive,2021-08-28,True,
+,62607.90875377334,,5,Person_240,Tokyo,Engineering,Active,2020-06-22,False,Comment 240
+79.0,,12.798820853358638,4,Person_241,Sydney,Finance,Active,2021-11-07,True,Note 241
+,43347.801612720665,88.213561428206,4,Person_242,,Marketing,Pending,2020-04-24,False,Note 242
+69.0,51239.83939167547,39.34478465635915,5,Person_243,London,Engineering,Inactive,2020-08-07,True,Comment 243
+30.0,47136.327629174855,82.78683753221728,3,Person_244,Sydney,Finance,Active,2022-08-13,True,Note 244
+58.0,54694.612277252774,78.77130155277086,1,Person_245,Sydney,Marketing,Inactive,,True,Note 245
+20.0,,62.4425446471728,1,Person_246,Sydney,,Inactive,2021-06-06,False,Comment 246
+56.0,,,4,Person_247,Tokyo,,Active,2020-12-08,True,Note 247
+23.0,39225.44875743877,,5,Person_248,Sydney,Sales,Pending,2021-01-11,True,
+25.0,63588.314172357546,,1,Person_249,Sydney,,Inactive,2020-05-09,False,Comment 249
+44.0,39912.98225944227,,1,Person_250,Sydney,Sales,Active,2022-09-26,False,Note 250
+26.0,,19.1190701464789,3,Person_251,New York,Marketing,Inactive,2021-09-08,True,
+79.0,56680.982366176104,,2,Person_252,Tokyo,Sales,Pending,2021-06-22,True,Comment 252
+54.0,50213.178332242955,30.869874337319526,4,Person_253,London,,Pending,2022-01-08,True,Note 253
+50.0,84149.77439598256,94.7035987738723,4,Person_254,New York,Finance,Pending,2020-01-02,True,
+68.0,25560.460841686214,96.73561777882752,2,Person_255,Paris,Sales,Active,2022-05-20,False,
+59.0,51647.794204321166,18.301544423472716,1,Person_256,Tokyo,Sales,Active,2020-04-10,True,
+61.0,66944.74227458556,,3,Person_257,Tokyo,HR,Pending,2021-06-16,True,Note 257
+41.0,41325.29115609049,72.00080396631131,3,Person_258,Paris,,Active,2020-02-27,False,Comment 258
+32.0,36341.6323289018,41.798993387048434,4,Person_259,Paris,Engineering,Pending,,True,
+76.0,36937.030285305074,,3,Person_260,Paris,HR,Active,2021-11-22,True,Note 260
+71.0,25820.582305248732,,2,Person_261,London,Engineering,Pending,2022-07-29,True,Comment 261
+49.0,70245.56940966043,,1,Person_262,Sydney,HR,Inactive,2020-12-06,False,Note 262
+49.0,45055.739872903876,,2,Person_263,Tokyo,,Pending,2022-05-10,False,Note 263
+41.0,43279.59290299654,22.740949586137894,5,Person_264,Sydney,Engineering,Pending,2020-01-20,True,Comment 264
+58.0,18138.528885047395,,4,Person_265,Sydney,,Active,2020-09-11,True,
+69.0,28494.371413071727,,3,Person_266,Paris,HR,Active,2020-11-12,False,Note 266
+66.0,71980.8463327864,,5,Person_267,London,,Active,2020-02-07,True,Comment 267
+79.0,54546.58499150868,,3,Person_268,New York,Engineering,Active,2021-10-21,True,
+66.0,,,1,Person_269,London,,Active,2021-06-20,False,Note 269
+75.0,65599.88659744745,,1,Person_270,,Sales,Active,2021-01-20,False,Comment 270
+69.0,34990.695791405895,84.69187280885599,1,Person_271,London,Marketing,Inactive,2021-09-24,False,Note 271
+29.0,86447.71592980954,42.86305469704757,3,Person_272,Paris,HR,Pending,2022-07-16,True,Note 272
+79.0,,,5,Person_273,New York,HR,Pending,2020-01-26,True,Comment 273
+56.0,,,1,Person_274,Paris,Sales,Pending,,True,Note 274
+19.0,-3523.0794903982314,,5,Person_275,New York,Marketing,Inactive,2021-11-11,True,Note 275
+20.0,44652.01865083885,9.756251023929973,3,Person_276,Sydney,Engineering,Pending,2020-11-18,False,Comment 276
+66.0,53574.44393182173,86.19869084042723,5,Person_277,New York,Finance,Inactive,2022-01-06,True,Note 277
+54.0,41484.214478364636,,3,Person_278,New York,,Inactive,2021-05-27,True,
+66.0,46677.16854972924,74.92837126957764,3,Person_279,New York,Sales,Inactive,2022-03-29,False,Comment 279
+73.0,37570.12945493308,29.05875598063551,4,Person_280,London,Marketing,Pending,2022-02-11,False,
+34.0,,,3,Person_281,London,Marketing,Inactive,2020-01-13,True,
+76.0,,,3,Person_282,Sydney,HR,Pending,2022-07-03,False,Comment 282
+66.0,64272.71094414431,,2,Person_283,New York,Engineering,Pending,2022-06-26,False,Note 283
+19.0,68333.05019311905,,1,Person_284,Tokyo,Marketing,Active,2021-07-13,True,Note 284
+19.0,,,4,Person_285,,Finance,Active,2022-07-09,True,Comment 285
+45.0,38442.166837488454,,4,Person_286,New York,Engineering,Inactive,2022-04-04,True,Note 286
+71.0,40639.56059539184,,4,Person_287,New York,Engineering,Inactive,2021-01-05,True,Note 287
+40.0,,,2,Person_288,London,Sales,Pending,2020-10-17,False,Comment 288
+54.0,,,3,Person_289,Sydney,Marketing,Inactive,2020-11-27,False,Note 289
+49.0,62188.40894544596,,1,Person_290,New York,Sales,Inactive,2021-08-28,True,Note 290
+50.0,21789.62346088233,,5,Person_291,New York,,Pending,2020-09-17,True,Comment 291
+18.0,52148.23178746282,,3,Person_292,Sydney,,Inactive,2022-09-20,False,Note 292
+36.0,,,2,Person_293,Tokyo,Sales,Inactive,2022-02-28,True,Note 293
+79.0,62929.47627590234,,3,Person_294,,Sales,Pending,,True,Comment 294
+19.0,59350.99158374527,,3,Person_295,Sydney,Finance,Pending,2020-07-23,True,
+70.0,50195.007597426884,,2,Person_296,,Sales,Active,2021-11-27,True,Note 296
+61.0,50923.52930938177,,4,Person_297,Sydney,Marketing,Pending,2021-11-17,False,Comment 297
+43.0,24601.00737935316,,4,Person_298,,,Active,2022-08-07,True,Note 298
+49.0,36492.00672219285,75.07295069993472,1,Person_299,Sydney,Sales,Inactive,2021-01-21,False,Note 299
+23.0,53464.15934582245,,1,Person_300,Tokyo,Sales,Pending,2022-06-10,True,Comment 300
+49.0,39260.36289610692,,4,Person_301,Paris,HR,Pending,2022-03-31,True,Note 301
+72.0,60332.57370549177,9.41519101256979,5,Person_302,Sydney,Sales,Pending,2021-04-12,False,
+21.0,57001.73825397294,34.3663192609103,3,Person_303,London,Engineering,Inactive,2021-02-18,True,Comment 303
+72.0,70510.5538208299,,5,Person_304,New York,,Active,,False,Note 304
+28.0,64373.80739228857,,3,Person_305,New York,Engineering,Inactive,,True,Note 305
+73.0,53408.92113701852,79.83441882243282,4,Person_306,London,Finance,Inactive,,True,Comment 306
+76.0,61219.706510928736,37.19326679168648,1,Person_307,London,HR,Pending,,True,Note 307
+34.0,,45.16968192316827,1,Person_308,Sydney,Sales,Active,2020-06-09,True,Note 308
+55.0,42388.440711380266,,5,Person_309,London,Sales,Inactive,2020-07-18,True,Comment 309
+41.0,45060.03502520297,9.340797197529561,1,Person_310,Paris,Sales,Pending,2020-08-03,False,Note 310
+,,,4,Person_311,Tokyo,Finance,Inactive,2022-08-03,False,
+69.0,42867.04183753476,,5,Person_312,London,Sales,Inactive,,True,
+51.0,,,3,Person_313,London,,Pending,2021-05-22,True,Note 313
+23.0,,,1,Person_314,Paris,Sales,Pending,2020-01-16,False,
+39.0,68774.77207099737,,2,Person_315,New York,HR,Active,2021-05-12,False,Comment 315
+28.0,44495.40201679426,,1,Person_316,New York,Engineering,Inactive,2022-06-02,True,Note 316
+65.0,57085.94964259037,27.644169058339607,3,Person_317,Sydney,,Pending,2020-11-27,True,Note 317
+33.0,,,5,Person_318,Paris,,Pending,2021-12-17,False,Comment 318
+50.0,35360.302875625,,3,Person_319,Tokyo,Marketing,Active,,True,Note 319
+26.0,49701.654057638145,,2,Person_320,Tokyo,Finance,Active,2021-07-04,False,Note 320
+77.0,,,4,Person_321,Paris,,Pending,,True,
+76.0,,52.01905232515544,1,Person_322,Tokyo,,Active,2022-07-30,False,Note 322
+23.0,29859.401622405738,,5,Person_323,New York,HR,Pending,,False,Note 323
+33.0,75521.43865289257,55.78201919292014,4,Person_324,Tokyo,Finance,Inactive,2022-09-18,True,
+46.0,,,3,Person_325,Tokyo,,Active,2022-02-04,False,
+20.0,38085.46137254717,61.34731386391763,5,Person_326,Paris,Sales,Inactive,,True,
+37.0,,,4,Person_327,Paris,Engineering,Inactive,2022-05-29,True,
+77.0,59260.84714580488,,5,Person_328,Tokyo,Sales,Inactive,2022-03-25,True,Note 328
+76.0,31997.450053975863,16.885420667768614,2,Person_329,London,Finance,Pending,2020-06-20,True,Note 329
+53.0,34332.57880400182,,2,Person_330,Paris,Sales,Inactive,,False,Comment 330
+36.0,,,1,Person_331,,HR,Inactive,2022-09-26,True,Note 331
+,54459.60468274733,,1,Person_332,Sydney,Sales,Inactive,2021-05-12,True,Note 332
+20.0,59341.99747195883,36.369312475614024,2,Person_333,New York,HR,Pending,2021-04-15,True,Comment 333
+36.0,64252.67719292852,,5,Person_334,Tokyo,Finance,Inactive,,True,Note 334
+37.0,58093.58609600214,82.03775074489734,2,Person_335,London,Finance,Inactive,2021-11-20,False,Note 335
+49.0,,,1,Person_336,New York,Engineering,Active,2021-08-11,True,
+24.0,51901.897395207045,,2,Person_337,Tokyo,HR,Pending,2021-11-30,False,Note 337
+69.0,38605.40929282667,96.77558771033888,2,Person_338,Paris,,Inactive,2021-05-21,False,Note 338
+58.0,49949.7369551154,,5,Person_339,Sydney,Marketing,Active,2022-09-18,False,Comment 339
+50.0,,11.76439881593252,4,Person_340,London,,Pending,,True,Note 340
+57.0,11326.76855506262,73.97303320855406,1,Person_341,Sydney,Marketing,Pending,2022-03-14,True,Note 341
+56.0,41579.49711356512,31.966683244054472,5,Person_342,Paris,,Pending,2022-04-10,True,Comment 342
+35.0,54713.05599425676,98.84159894120765,2,Person_343,Tokyo,Marketing,Pending,2020-11-20,True,Note 343
+57.0,43636.76652182321,,2,Person_344,,HR,Pending,2020-08-01,False,Note 344
+18.0,,,4,Person_345,Paris,Sales,Pending,2020-07-26,False,
+28.0,63670.64293706846,72.51855480273908,1,Person_346,Sydney,,Inactive,2020-06-17,True,
+45.0,36251.81262836841,32.30111983862138,1,Person_347,London,Engineering,Inactive,2020-11-25,True,Note 347
+74.0,60674.33975706234,,3,Person_348,Paris,Marketing,Inactive,2020-10-06,True,Comment 348
+42.0,30008.83293817573,,1,Person_349,Sydney,Finance,Inactive,2022-09-04,True,
+67.0,91411.42903589277,,4,Person_350,London,HR,Active,2020-10-31,True,Note 350
+40.0,,,3,Person_351,Tokyo,Engineering,Inactive,2020-05-25,True,Comment 351
+48.0,45151.02066055916,68.68609976750291,3,Person_352,Tokyo,Finance,Pending,2022-02-13,True,Note 352
+47.0,67145.98854334878,,2,Person_353,,Engineering,Inactive,2021-05-30,False,Note 353
+59.0,,,2,Person_354,Sydney,Marketing,Inactive,,False,Comment 354
+52.0,71823.91712488499,,1,Person_355,London,HR,Pending,2021-03-28,False,Note 355
+24.0,55573.9074572979,20.975294768368137,3,Person_356,Paris,Engineering,Inactive,2020-02-29,False,Note 356
+,48224.03149180656,,2,Person_357,Tokyo,Finance,Inactive,,True,
+33.0,46624.91144944437,97.34573899761732,4,Person_358,London,,Inactive,2021-06-11,True,
+43.0,,,2,Person_359,Sydney,Marketing,Active,2020-08-14,True,Note 359
+65.0,53457.308219052546,,2,Person_360,New York,Finance,Inactive,2021-04-18,True,Comment 360
+74.0,56484.63096786155,,3,Person_361,Tokyo,,Pending,2022-09-04,True,
+69.0,58115.02808905443,,3,Person_362,,,Pending,2021-06-24,False,Note 362
+77.0,51994.042778340365,75.95824101146317,5,Person_363,London,,Inactive,2021-10-24,True,Comment 363
+66.0,57798.08339524975,,4,Person_364,London,,Inactive,,False,Note 364
+19.0,48225.14865978514,90.12960107746488,3,Person_365,Sydney,,Inactive,2022-02-20,True,Note 365
+18.0,49252.87052260136,,1,Person_366,Sydney,Finance,Pending,2020-03-19,False,Comment 366
+65.0,33213.27607959937,31.406079499273197,4,Person_367,Sydney,Engineering,Pending,2021-03-08,True,Note 367
+,,,4,Person_368,Paris,Finance,Active,2022-03-11,False,Note 368
+29.0,24206.884899316694,,3,Person_369,London,HR,Active,2020-06-01,True,Comment 369
+22.0,,87.98219139516952,4,Person_370,Tokyo,Finance,Active,2022-02-27,True,
+54.0,,52.54349125456928,3,Person_371,Sydney,Finance,Pending,2021-02-04,True,
+49.0,55618.77664176467,24.433994078646613,2,Person_372,Sydney,Finance,Active,2020-10-05,True,Comment 372
+76.0,34267.57498877486,,5,Person_373,London,Sales,Inactive,2020-02-26,False,Note 373
+72.0,18209.639479420366,8.717946783183116,2,Person_374,Sydney,Finance,Inactive,2022-09-03,True,Note 374
+26.0,44737.02039539691,,3,Person_375,Paris,Marketing,Pending,2020-07-04,False,
+58.0,34311.30996714353,,3,Person_376,Paris,,Active,2021-02-01,True,
+52.0,23291.649751842764,90.53598742778703,2,Person_377,Sydney,Engineering,Inactive,2021-08-27,False,Note 377
+36.0,61519.749045418546,73.96713007267637,1,Person_378,London,,Pending,2022-02-26,True,
+65.0,,,1,Person_379,London,Engineering,Active,2020-06-06,True,
+33.0,38045.72846338175,61.377741881569904,1,Person_380,London,Marketing,Inactive,2022-02-25,False,Note 380
+20.0,48863.437591678194,43.550545439815934,3,Person_381,New York,Marketing,Active,2021-11-23,True,Comment 381
+37.0,45383.21574980282,57.72497307686131,4,Person_382,Sydney,HR,Pending,2020-12-24,True,Note 382
+41.0,40116.52367035695,,3,Person_383,London,,Active,2021-03-15,False,
+71.0,,80.61958810037908,4,Person_384,Paris,Marketing,Pending,2021-08-11,True,Comment 384
+73.0,,,2,Person_385,Tokyo,Engineering,Active,2021-04-10,False,Note 385
+50.0,36970.89216101594,25.397487457202473,5,Person_386,Tokyo,Engineering,Inactive,2021-10-24,True,Note 386
+41.0,,,4,Person_387,London,,Pending,2021-03-21,False,
+69.0,69267.99550900841,,1,Person_388,Tokyo,Finance,Pending,2022-01-19,False,
+28.0,60335.54304822459,10.634372625577459,3,Person_389,Tokyo,HR,Pending,2022-03-11,False,Note 389
+66.0,62565.46157600733,31.491958861296766,2,Person_390,New York,Sales,Active,2022-01-12,False,Comment 390
+25.0,70519.77961163622,,1,Person_391,Paris,Engineering,Active,2021-05-02,True,Note 391
+53.0,70322.67758559875,,2,Person_392,Paris,Finance,Inactive,2021-06-13,True,
+55.0,65429.639454545984,,5,Person_393,New York,Engineering,Pending,2020-03-13,False,Comment 393
+57.0,52174.06122171771,,3,Person_394,New York,Finance,Pending,2022-07-17,True,Note 394
+37.0,44262.75473812862,,3,Person_395,Tokyo,Marketing,Active,2022-07-16,True,Note 395
+79.0,51552.16647969778,,5,Person_396,Sydney,Engineering,Active,2021-12-01,True,
+52.0,,7.707801195146069,3,Person_397,Tokyo,Marketing,Inactive,,False,Note 397
+65.0,20712.696904839766,,4,Person_398,New York,Engineering,Inactive,,True,Note 398
+79.0,45807.514012999396,86.6386514251342,2,Person_399,Paris,Sales,Active,2021-06-14,True,Comment 399
+42.0,55362.89365755831,,1,Person_400,Tokyo,HR,Pending,,False,Note 400
+52.0,41190.958733507316,,5,Person_401,Sydney,Marketing,Inactive,2020-11-21,True,
+42.0,47108.303191420884,,4,Person_402,Tokyo,Finance,Active,2022-09-21,False,Comment 402
+46.0,47689.449260499016,76.31552912588894,1,Person_403,,Sales,Active,2021-09-23,False,Note 403
+35.0,70352.85161328333,,1,Person_404,Tokyo,,Pending,2021-09-04,False,Note 404
+63.0,44608.440889626465,,5,Person_405,New York,Marketing,Active,2021-06-29,True,
+35.0,70349.50073275181,,4,Person_406,Paris,Engineering,Active,2021-08-18,True,
+19.0,,,1,Person_407,Paris,Engineering,Inactive,2022-07-09,False,Note 407
+71.0,70217.83671993554,80.73960303399514,1,Person_408,New York,Engineering,Active,2021-12-08,False,
+52.0,69461.09172293937,,4,Person_409,London,HR,Active,2022-04-21,False,Note 409
+33.0,,,3,Person_410,New York,HR,Inactive,2020-07-20,False,Note 410
+78.0,19821.229951943427,,1,Person_411,Tokyo,,Pending,2020-12-09,False,Comment 411
+58.0,65283.30492833722,,2,Person_412,New York,,Pending,2022-05-02,False,Note 412
+53.0,,,4,Person_413,New York,Sales,Inactive,,True,Note 413
+50.0,12059.938401130094,16.90810703559925,1,Person_414,London,Sales,Inactive,2022-05-08,False,Comment 414
+21.0,69472.66561752044,,5,Person_415,Tokyo,Sales,Pending,2021-02-03,False,Note 415
+50.0,71662.59617823453,37.950290337471856,2,Person_416,Sydney,Engineering,Pending,2020-08-05,False,
+31.0,,22.673038292351066,1,Person_417,Sydney,HR,Pending,,True,Comment 417
+38.0,52631.3161295017,38.16119398672001,2,Person_418,Paris,Marketing,Pending,2022-02-03,True,Note 418
+65.0,70828.86682166274,12.884871200025483,2,Person_419,New York,Engineering,Pending,2020-08-09,True,Note 419
+37.0,,41.27611292660261,3,Person_420,Paris,HR,Inactive,2021-01-17,True,Comment 420
+73.0,62540.91576739286,,2,Person_421,London,HR,Active,2022-05-30,False,
+25.0,,47.90700631033512,3,Person_422,Sydney,Marketing,Pending,2021-08-14,True,Note 422
+24.0,60943.14149953721,1.8000088945214987,4,Person_423,New York,,Pending,2020-01-07,False,
+20.0,46728.44152439086,,3,Person_424,,Marketing,Active,2020-09-28,False,Note 424
+,,,5,Person_425,,Engineering,Active,,False,Note 425
+50.0,53842.42187650737,,1,Person_426,New York,Finance,Active,2020-01-16,False,
+65.0,49701.77584566703,,4,Person_427,London,Marketing,Active,2021-02-27,False,Note 427
+29.0,59613.557741138546,,4,Person_428,New York,,Active,2021-06-07,False,
+76.0,,,5,Person_429,New York,,Active,2022-03-13,True,Comment 429
+68.0,49635.84080162087,,3,Person_430,Tokyo,Finance,Inactive,2022-01-22,True,
+39.0,41671.64001306857,,1,Person_431,Paris,,Active,2020-01-21,True,Note 431
+72.0,,,3,Person_432,London,,Active,2021-11-20,True,
+39.0,58517.80210656907,,2,Person_433,London,Marketing,Inactive,2022-07-27,True,Note 433
+63.0,37909.54520494145,62.13444972535296,3,Person_434,Tokyo,Engineering,Active,2020-08-15,False,Note 434
+47.0,46988.122009388986,,4,Person_435,Tokyo,Marketing,Pending,2022-02-23,True,
+55.0,54304.609376809,62.82381104632814,1,Person_436,,Sales,Pending,2020-10-14,True,Note 436
+,18721.735346518417,53.2675886761555,3,Person_437,Sydney,Marketing,Active,2022-03-19,True,Note 437
+62.0,22079.76644484765,,1,Person_438,Sydney,Marketing,Inactive,2020-05-13,False,
+68.0,45503.92135086196,44.98422079725592,1,Person_439,Sydney,,Pending,2022-09-10,False,Note 439
+71.0,56818.452234494835,,2,Person_440,New York,HR,Inactive,2020-10-09,False,
+25.0,,,2,Person_441,,Sales,Pending,2021-02-07,True,Comment 441
+44.0,26130.282561861393,,4,Person_442,Paris,Marketing,Active,2021-10-26,True,Note 442
+,59549.47226619223,,5,Person_443,New York,Marketing,Inactive,2020-03-06,True,Note 443
+51.0,46323.95572525496,,1,Person_444,,Marketing,Inactive,2021-10-10,True,Comment 444
+38.0,36752.641323552845,,5,Person_445,London,,Inactive,2021-08-26,True,Note 445
+47.0,,28.382844702352028,4,Person_446,Tokyo,HR,Pending,2021-03-12,False,
+,62027.8599806025,,1,Person_447,Tokyo,Engineering,Pending,2022-04-08,True,
+45.0,54110.08677628357,7.424087298838645,1,Person_448,New York,HR,Pending,2022-07-22,False,Note 448
+64.0,50754.59784132981,,5,Person_449,Tokyo,,Active,2020-09-15,True,Note 449
+50.0,,,3,Person_450,London,Sales,Pending,,False,Comment 450
+22.0,63921.4666492429,,2,Person_451,Tokyo,Finance,Active,,False,Note 451
+77.0,48543.50648895015,,3,Person_452,Sydney,Finance,Inactive,2020-04-12,False,Note 452
+78.0,50814.78329681355,87.72394571622004,5,Person_453,Tokyo,Marketing,Inactive,2022-09-19,False,Comment 453
+65.0,67072.56110206708,,2,Person_454,London,Engineering,Active,2021-07-20,True,Note 454
+36.0,45026.20063605262,,3,Person_455,New York,Sales,Pending,2022-02-07,True,Note 455
+21.0,59272.108929210226,34.04058433495647,2,Person_456,Paris,HR,Active,2020-04-10,True,Comment 456
+52.0,42444.43278990288,98.90283583501738,1,Person_457,Tokyo,Marketing,Inactive,2020-07-16,False,Note 457
+66.0,,62.61761715931382,3,Person_458,London,Sales,Inactive,2022-03-23,True,Note 458
+34.0,48439.25364800545,53.13165205680591,2,Person_459,Paris,,Active,2020-08-13,True,Comment 459
+61.0,,,2,Person_460,Paris,HR,Pending,2022-07-31,True,
+45.0,67912.72943826603,28.529033835731642,2,Person_461,Sydney,Sales,Pending,2021-04-07,True,Note 461
+47.0,51448.178953081624,,3,Person_462,Paris,Engineering,Active,2020-08-24,False,Comment 462
+46.0,27502.446330146835,26.777667548833417,4,Person_463,London,Engineering,Active,,False,Note 463
+63.0,59471.69440300907,,3,Person_464,London,Engineering,Pending,2020-04-30,True,Note 464
+70.0,,57.3349345635218,5,Person_465,Tokyo,Sales,Inactive,2022-06-28,True,Comment 465
+23.0,51630.032466010256,,3,Person_466,Tokyo,Engineering,Active,,True,Note 466
+52.0,24368.48541230631,,2,Person_467,Tokyo,HR,Pending,2020-06-30,False,Note 467
+77.0,52544.79334206277,,1,Person_468,Paris,Sales,Pending,2021-12-11,False,
+58.0,49954.81095224241,48.83746289829387,3,Person_469,Paris,Finance,Inactive,2022-03-24,False,
+54.0,48693.367349564156,,3,Person_470,Sydney,Sales,Inactive,2022-02-05,True,
+41.0,64181.14849965699,52.523975752016014,2,Person_471,Tokyo,HR,Inactive,2021-09-25,False,Comment 471
+46.0,70674.12179503587,3.2645677545668605,1,Person_472,New York,Finance,Inactive,2021-06-26,False,Note 472
+,60253.78617801624,,1,Person_473,Sydney,Sales,Inactive,2022-09-10,False,
+63.0,48004.128729933975,6.468689351513158,5,Person_474,New York,,Active,2020-11-10,False,Comment 474
+70.0,66885.18176554445,,3,Person_475,Paris,,Pending,2022-09-17,False,
+48.0,27592.55538178639,2.5141958277272725,1,Person_476,Sydney,Marketing,Active,2022-03-07,True,Note 476
+52.0,39259.158188990084,69.44504561307087,1,Person_477,Sydney,Engineering,Active,2021-09-09,True,
+77.0,40930.58332097405,,4,Person_478,London,,Active,2022-01-05,True,Note 478
+50.0,49535.74028102098,,4,Person_479,Paris,Marketing,Active,2020-09-29,True,Note 479
+69.0,57601.01993730257,,1,Person_480,Paris,Engineering,Active,2022-06-28,False,Comment 480
+78.0,46989.305774940745,13.752377481701538,5,Person_481,Sydney,Engineering,Inactive,2020-08-19,True,
+38.0,36409.46308246588,,1,Person_482,Paris,Sales,Inactive,2021-02-23,True,Note 482
+49.0,64622.754270441954,16.482467534676204,2,Person_483,Sydney,,Pending,2022-02-06,True,Comment 483
+40.0,46468.149166929594,17.058191155709,3,Person_484,London,Engineering,Active,2021-03-17,False,Note 484
+50.0,51531.9338130655,,5,Person_485,Sydney,,Pending,2021-05-10,True,
+20.0,58266.016182138614,44.52461122847882,2,Person_486,Paris,Marketing,Inactive,2020-01-24,False,
+35.0,50583.1641188442,,5,Person_487,Paris,Sales,Inactive,2020-04-18,False,Note 487
+,50649.07542116435,63.960556117768185,2,Person_488,Sydney,Marketing,Inactive,2021-12-03,False,
+59.0,65457.10130653744,,3,Person_489,Sydney,,Active,2021-05-16,True,Comment 489
+48.0,52270.54211855565,,3,Person_490,Sydney,,Active,2022-05-08,False,Note 490
+71.0,62941.954786857335,23.418444681548568,4,Person_491,Tokyo,,Inactive,2020-01-25,True,Note 491
+75.0,58170.01166477585,,2,Person_492,Paris,Finance,Pending,2020-07-05,True,
+20.0,80253.31316280374,,4,Person_493,Paris,Finance,Pending,2020-10-14,True,Note 493
+57.0,56141.20126803695,,2,Person_494,Tokyo,Finance,Inactive,2021-09-19,False,
+63.0,59569.59905226159,,4,Person_495,Sydney,Engineering,Pending,2020-12-03,False,Comment 495
+41.0,66524.85070994552,47.289713281090485,3,Person_496,London,Sales,Inactive,2022-05-27,True,
+,50954.26639925255,,5,Person_497,Sydney,Engineering,Pending,2022-07-02,False,Note 497
+49.0,40432.20354905839,26.895894582647106,4,Person_498,,,Inactive,2020-02-06,False,Comment 498
+64.0,42887.816283148146,40.69719096342639,2,Person_499,Tokyo,Finance,Pending,2022-03-04,False,Note 499
+39.0,43032.39611746268,,2,Person_500,Paris,Finance,Active,2020-05-16,True,
+40.0,35745.03547704923,,3,Person_501,Sydney,,Inactive,2021-05-22,False,Comment 501
+19.0,54767.07753802826,3.9765964988569547,2,Person_502,Paris,Sales,Inactive,2020-08-14,False,Note 502
+44.0,40557.25177926374,,1,Person_503,New York,Finance,Pending,2020-11-15,True,
+59.0,52922.79231802771,,5,Person_504,Paris,Marketing,Inactive,2022-04-19,False,Comment 504
+19.0,47619.88334434046,,4,Person_505,London,,Inactive,2022-07-04,True,Note 505
+43.0,49375.677600612275,,5,Person_506,London,Engineering,Inactive,2020-06-30,False,Note 506
+34.0,58340.84971743284,,3,Person_507,Sydney,HR,Active,2022-05-23,False,
+57.0,41871.51313417178,,4,Person_508,Paris,Marketing,Active,2020-03-26,False,Note 508
+50.0,59583.3656890516,,4,Person_509,Sydney,,Pending,2021-04-11,False,Note 509
+26.0,73509.61799958428,46.974376299068375,1,Person_510,Tokyo,Engineering,Active,2022-07-14,False,
+,55146.63624427638,,3,Person_511,London,,Pending,2020-02-22,False,Note 511
+71.0,38268.56472091297,,2,Person_512,Sydney,Sales,Active,2022-05-09,True,Note 512
+,40774.72982990305,,1,Person_513,Tokyo,HR,Pending,,False,Comment 513
+56.0,46276.056488223265,,1,Person_514,Sydney,Finance,Active,2020-08-22,False,
+46.0,41076.64554395651,,5,Person_515,,HR,Active,2022-08-16,False,
+59.0,35132.29535584925,,5,Person_516,,Marketing,Pending,2022-02-17,True,
+72.0,52316.10915442538,,5,Person_517,Paris,Finance,Inactive,2022-03-09,True,Note 517
+43.0,46682.04002411302,,1,Person_518,Paris,HR,Inactive,2021-03-08,True,Note 518
+52.0,52845.81325337087,28.490802153096084,2,Person_519,New York,Sales,Active,2021-05-10,False,Comment 519
+67.0,67795.81118322932,46.285195501585065,4,Person_520,Tokyo,,Pending,2022-09-25,False,
+42.0,46454.70749113461,,5,Person_521,Tokyo,Marketing,Inactive,2020-04-09,True,
+41.0,32218.699929795333,,2,Person_522,Paris,Marketing,Pending,2022-09-16,True,
+30.0,44016.61261619673,,3,Person_523,New York,Finance,Inactive,2021-08-21,True,Note 523
+,61556.37825674964,4.438777217085443,5,Person_524,Paris,Engineering,Pending,2021-02-06,False,Note 524
+,60151.55406075432,,4,Person_525,New York,Finance,Active,2021-01-30,True,Comment 525
+24.0,57779.59471420351,81.66821754507181,3,Person_526,Paris,HR,Pending,,False,Note 526
+74.0,40629.39915256845,,3,Person_527,,Engineering,Inactive,,False,Note 527
+53.0,61278.53927049048,81.82066687482475,4,Person_528,London,HR,Active,2022-07-27,False,Comment 528
+,64653.48617055599,53.15994646044309,5,Person_529,Sydney,Engineering,Pending,2021-09-04,True,Note 529
+37.0,39568.67555165036,,1,Person_530,Paris,Finance,Inactive,2021-11-07,False,Note 530
+18.0,49376.44853686213,57.47795542644152,4,Person_531,Tokyo,,Active,2021-04-07,True,
+25.0,80306.02945523168,,4,Person_532,Sydney,,Pending,2021-06-24,True,Note 532
+63.0,38901.885853049185,,4,Person_533,London,Marketing,Inactive,,True,
+33.0,24423.69996134413,,3,Person_534,Paris,Finance,Pending,2021-09-10,True,
+31.0,70743.56651697197,,2,Person_535,Sydney,Engineering,Pending,,False,
+29.0,67049.0715755684,,1,Person_536,Paris,Marketing,Active,2020-12-29,False,
+68.0,,,5,Person_537,London,Finance,Active,2020-05-09,False,
+40.0,48305.1232719787,,5,Person_538,Sydney,HR,Inactive,,False,
+32.0,31625.974247165715,72.98603088484784,2,Person_539,London,Sales,Active,2020-09-27,True,Note 539
+45.0,51334.284089145534,88.22585560948475,4,Person_540,New York,Marketing,Inactive,2020-08-31,True,Comment 540
+51.0,67488.705730571,,1,Person_541,London,Engineering,Pending,2021-01-22,True,Note 541
+19.0,41860.92737362583,,5,Person_542,Paris,HR,Pending,2020-08-01,True,
+49.0,63156.52968179439,,5,Person_543,Tokyo,Finance,Inactive,2022-03-28,False,
+40.0,56955.85786085648,,4,Person_544,London,,Pending,2020-06-14,True,Note 544
+39.0,58667.253363217096,,2,Person_545,Tokyo,,Active,2022-03-01,False,Note 545
+68.0,42735.362291204474,95.40331275850406,1,Person_546,New York,Finance,Pending,,True,Comment 546
+42.0,44680.637255997586,,2,Person_547,Sydney,Finance,Active,2021-08-24,True,
+75.0,22298.413482928976,86.28805029124123,2,Person_548,Sydney,Marketing,Inactive,2022-06-01,True,Note 548
+79.0,41499.95881234841,0.2103843175883413,1,Person_549,Tokyo,Marketing,Inactive,2022-04-22,True,Comment 549
+78.0,67452.28187046888,,1,Person_550,Sydney,Engineering,Pending,2022-07-12,False,Note 550
+39.0,36060.017088465895,82.95875568652504,5,Person_551,London,Finance,Pending,2021-05-18,False,
+75.0,38295.47519214643,4.055873754468142,5,Person_552,,Marketing,Active,2021-12-06,False,Comment 552
+75.0,59602.84735560686,87.15977272882306,1,Person_553,Paris,,Active,2020-05-02,False,
+39.0,56041.5243798964,,3,Person_554,London,Sales,Pending,2021-10-09,True,Note 554
+66.0,,,5,Person_555,London,Finance,Pending,2021-02-16,True,
+69.0,32551.69189864394,80.03548790234066,3,Person_556,London,Marketing,Inactive,2020-05-18,False,
+59.0,88460.8692395052,,1,Person_557,Paris,,Inactive,2020-08-16,False,
+23.0,31763.699387491244,9.228479207325723,5,Person_558,New York,,Inactive,2020-09-30,True,
+32.0,52313.709706011025,,2,Person_559,,Engineering,Pending,2021-03-14,True,Note 559
+71.0,47620.167561971204,,1,Person_560,Tokyo,,Pending,,False,Note 560
+60.0,32200.37723952429,90.03212680742715,4,Person_561,New York,Marketing,Pending,2022-06-28,False,Comment 561
+77.0,44446.858657801255,,3,Person_562,Tokyo,Marketing,Inactive,2020-04-27,False,Note 562
+54.0,50349.61401328805,,1,Person_563,Sydney,,Pending,,True,Note 563
+50.0,40250.40182204795,74.98507644364662,1,Person_564,Paris,,Active,2022-09-21,False,Comment 564
+25.0,64058.35432302274,41.267532608339664,5,Person_565,London,,Pending,2022-06-23,False,Note 565
+70.0,47575.613818062935,64.6096175005063,5,Person_566,London,Finance,Pending,2021-04-27,False,
+77.0,29880.8799347257,64.64500901246069,5,Person_567,Paris,,Pending,2021-01-29,False,Comment 567
+61.0,28608.117009960544,,4,Person_568,New York,Marketing,Pending,2021-12-03,False,
+61.0,59092.476359171844,59.869240231909735,5,Person_569,New York,,Pending,2022-05-25,True,Note 569
+22.0,27698.438259494957,50.21536099619869,1,Person_570,Tokyo,Marketing,Active,2021-04-04,False,
+56.0,54746.39109573625,,5,Person_571,Paris,,Active,2022-04-14,True,Note 571
+21.0,56669.82778500439,11.573760667870536,2,Person_572,New York,Finance,Pending,2021-11-23,False,
+23.0,35069.669541139745,15.432156528307939,5,Person_573,Paris,,Inactive,,False,Comment 573
+62.0,63361.071256623356,17.18484813270945,4,Person_574,Sydney,Engineering,Pending,2020-03-18,False,Note 574
+49.0,24233.095643575518,,2,Person_575,London,Engineering,Pending,2022-08-09,True,Note 575
+69.0,54446.88400997838,74.09812502745785,1,Person_576,London,Marketing,Pending,2021-02-15,True,Comment 576
+47.0,49387.130996059874,,1,Person_577,London,Sales,Inactive,2020-03-15,True,Note 577
+64.0,48215.0303640366,,3,Person_578,Paris,Marketing,Inactive,2020-10-21,False,Note 578
+52.0,32331.550355291412,,2,Person_579,Paris,,Inactive,2022-03-03,False,Comment 579
+72.0,35944.66993400111,82.0012629119356,3,Person_580,Tokyo,HR,Active,2020-01-21,True,Note 580
+57.0,,,2,Person_581,London,Engineering,Inactive,2022-06-24,True,Note 581
+69.0,68227.3251330763,53.24926994371466,2,Person_582,Tokyo,Sales,Active,2020-06-19,False,Comment 582
+33.0,61131.268827856984,44.88530716747082,4,Person_583,London,HR,Active,2020-01-15,True,
+30.0,64097.72155294532,,3,Person_584,Tokyo,Engineering,Inactive,2020-07-29,False,Note 584
+67.0,62690.20317006903,39.93687483946909,4,Person_585,Tokyo,Sales,Inactive,2021-07-13,True,Comment 585
+77.0,45149.65681570687,,2,Person_586,Sydney,Marketing,Inactive,,True,
+59.0,50714.05327721527,80.8022629906553,1,Person_587,,Marketing,Active,2020-05-28,True,Note 587
+47.0,27912.374329384867,21.60513650116872,2,Person_588,Paris,,Pending,2021-11-30,False,Comment 588
+,48654.56559788711,,4,Person_589,Tokyo,,Inactive,2021-01-06,False,Note 589
+34.0,67751.2137430878,,3,Person_590,London,Marketing,Inactive,2021-04-24,True,Note 590
+73.0,40089.39127614297,6.738455478552252,3,Person_591,Tokyo,Finance,Inactive,,False,Comment 591
+36.0,65347.118070308396,,4,Person_592,New York,Engineering,Active,2020-05-30,False,
+45.0,,85.18412368739476,3,Person_593,London,HR,Active,2020-05-20,False,Note 593
+75.0,29219.422014954016,40.389786417012374,5,Person_594,New York,Marketing,Pending,,False,
+72.0,33390.207299805326,,1,Person_595,London,Engineering,Inactive,2020-09-16,True,
+43.0,63789.54304561632,,1,Person_596,,Sales,Active,,False,Note 596
+54.0,58287.861278875775,,1,Person_597,Paris,Marketing,Pending,2022-04-25,False,
+43.0,51526.46109481438,,3,Person_598,Paris,Engineering,Inactive,2022-08-25,True,Note 598
+70.0,45889.52278628082,22.627910821423182,3,Person_599,New York,Finance,Active,2021-06-04,False,Note 599
+,53158.51966442878,38.423962013738134,2,Person_600,Sydney,Sales,Inactive,2021-09-24,False,
+,63204.443738798735,45.01233611819322,2,Person_601,London,Finance,Inactive,2021-01-05,False,Note 601
+26.0,72137.79920730928,,1,Person_602,Paris,Engineering,Active,2021-02-22,True,Note 602
+29.0,72855.26299160907,75.93510257526131,5,Person_603,London,Finance,Active,2020-04-10,True,
+70.0,55579.39851137747,9.88736176406354,2,Person_604,New York,Engineering,Active,2021-10-22,False,Note 604
+18.0,47421.02464453219,,2,Person_605,Sydney,,Inactive,2022-08-11,False,
+75.0,52193.720117282835,,3,Person_606,New York,Finance,Inactive,2021-10-19,True,Comment 606
+75.0,57831.8053588262,37.005233467425526,5,Person_607,London,Engineering,Pending,,True,
+18.0,,2.7420309972657653,1,Person_608,Sydney,Marketing,Inactive,2022-08-25,True,
+,69619.79955710158,39.297422534529126,2,Person_609,Sydney,,Active,2020-08-30,False,
+51.0,81736.33582874983,,5,Person_610,New York,,Inactive,2022-01-22,False,Note 610
+49.0,46921.180555788706,,5,Person_611,Paris,Engineering,Pending,2021-05-26,True,
+79.0,82338.27363236694,,1,Person_612,London,HR,Pending,,False,Comment 612
+71.0,,,5,Person_613,Tokyo,Engineering,Active,2021-07-08,False,Note 613
+65.0,48487.65514722188,,5,Person_614,Tokyo,,Active,2020-04-04,False,
+42.0,72478.4725829762,,5,Person_615,New York,Finance,Pending,2020-08-13,False,Comment 615
+57.0,,94.66444339935462,2,Person_616,London,,Pending,2021-06-01,False,Note 616
+62.0,43095.5683370923,33.97688271511179,1,Person_617,London,Marketing,Pending,2020-08-01,False,Note 617
+70.0,75983.22878728472,51.72393817143319,5,Person_618,New York,,Active,2021-12-18,False,
+18.0,66126.24231553945,37.891027805881436,5,Person_619,London,Finance,Pending,2020-03-07,True,Note 619
+33.0,85528.38691968788,,2,Person_620,Paris,Finance,Pending,2021-01-30,True,Note 620
+78.0,43639.421270007515,,1,Person_621,New York,Marketing,Active,2021-09-03,True,Comment 621
+56.0,44698.59884396006,79.17202592613465,3,Person_622,Paris,,Inactive,,True,Note 622
+22.0,19600.0680538499,,2,Person_623,London,Marketing,Inactive,2020-08-24,True,Note 623
+39.0,58567.90880851943,,1,Person_624,New York,Finance,Pending,2022-04-13,True,Comment 624
+46.0,,84.7139489693785,5,Person_625,London,Engineering,Inactive,2022-02-08,True,Note 625
+72.0,41555.094926965,53.108534488524285,1,Person_626,New York,,Inactive,2021-02-02,True,Note 626
+20.0,48772.23902767913,,1,Person_627,London,Marketing,Inactive,2021-02-10,True,
+,30331.68484737327,,1,Person_628,Paris,HR,Inactive,2022-07-13,False,Note 628
+43.0,67976.67429247529,,3,Person_629,Paris,,Pending,2022-04-28,False,Note 629
+33.0,42654.50788207535,,1,Person_630,London,Finance,Inactive,2021-04-24,True,Comment 630
+68.0,96410.73523431427,,3,Person_631,New York,Marketing,Inactive,2021-10-08,False,Note 631
+54.0,,,5,Person_632,Tokyo,Engineering,Active,2020-08-09,False,Note 632
+39.0,38605.717384275355,22.848674675477078,3,Person_633,,Engineering,Pending,2020-06-04,True,Comment 633
+74.0,,97.7452117990368,5,Person_634,Paris,Engineering,Active,,True,
+46.0,28820.58535183623,,5,Person_635,Tokyo,Finance,Active,2021-03-03,True,Note 635
+31.0,57234.07836054413,13.578904706393713,3,Person_636,London,HR,Pending,2020-06-06,False,Comment 636
+45.0,43701.50450331317,9.930220275369294,2,Person_637,New York,,Inactive,2022-09-03,False,Note 637
+22.0,66968.79185596606,,4,Person_638,London,Sales,Active,2021-02-19,True,
+64.0,45878.787572383735,92.56373300253358,1,Person_639,Sydney,HR,Pending,2020-11-21,False,Comment 639
+66.0,70766.6316752847,,4,Person_640,Paris,Sales,Inactive,2021-01-05,False,Note 640
+47.0,61361.83623975561,,1,Person_641,,HR,Pending,2020-12-09,False,
+63.0,50428.95165077516,,1,Person_642,Paris,Engineering,Active,2020-09-18,True,Comment 642
+79.0,,,5,Person_643,Paris,Finance,Inactive,,False,
+69.0,64284.40191555814,,1,Person_644,Sydney,Sales,Inactive,2022-04-29,False,
+22.0,94193.19239994838,13.00477825111387,1,Person_645,Sydney,,Pending,2022-05-05,False,Comment 645
+29.0,43858.17132532693,83.54802363823276,3,Person_646,London,Finance,Inactive,,False,Note 646
+33.0,51149.24158187691,37.03969862753065,4,Person_647,Sydney,,Active,2022-06-06,False,Note 647
+43.0,73530.63516516394,37.48035677817963,3,Person_648,London,Marketing,Active,2020-10-06,False,Comment 648
+43.0,26846.932822473314,,1,Person_649,London,HR,Active,2022-05-19,False,Note 649
+65.0,69754.15344848843,44.41277131657516,5,Person_650,London,,Pending,2020-10-16,True,Note 650
+38.0,56589.54136522206,99.48579730593215,3,Person_651,,Engineering,Inactive,2021-11-10,True,
+56.0,36676.83866829128,54.53811212183025,3,Person_652,Paris,Marketing,Inactive,2020-02-16,False,Note 652
+53.0,29554.405121733176,8.820170378987068,2,Person_653,,,Inactive,2022-09-01,True,Note 653
+50.0,39912.65790304574,,1,Person_654,Paris,HR,Active,2021-12-15,False,Comment 654
+79.0,,15.158429286987996,5,Person_655,Sydney,Engineering,Inactive,2020-08-01,False,Note 655
+,42656.908344627445,,3,Person_656,Paris,Marketing,Active,2022-01-27,False,
+54.0,59338.345000138725,,3,Person_657,New York,,Inactive,2020-01-24,True,Comment 657
+40.0,42855.49038546758,77.3538891534564,5,Person_658,New York,Sales,Active,2020-11-16,False,Note 658
+75.0,70824.69052150712,,1,Person_659,Sydney,,Inactive,2020-09-30,False,
+27.0,74899.21404087932,,2,Person_660,Paris,Engineering,Pending,2021-07-09,True,
+71.0,69134.66723938662,53.225753114897614,3,Person_661,Paris,,Pending,2022-04-23,True,Note 661
+22.0,53459.613653965476,,2,Person_662,London,Sales,Active,2020-11-08,False,Note 662
+53.0,,24.69074266675856,4,Person_663,Tokyo,Engineering,Active,2020-12-28,True,Comment 663
+51.0,39444.53761951091,,1,Person_664,,HR,Inactive,2021-10-29,True,
+69.0,47869.422098384195,35.61856471175942,4,Person_665,Tokyo,,Inactive,2022-09-26,False,
+48.0,36591.985257427834,,4,Person_666,Tokyo,HR,Pending,2021-01-14,False,
+27.0,47907.417867701435,,4,Person_667,Sydney,Engineering,Inactive,,False,Note 667
+75.0,74151.01203040069,17.71709252718655,1,Person_668,Paris,Sales,Active,2022-07-07,True,Note 668
+36.0,25313.35205727023,,1,Person_669,Sydney,,Active,2022-09-07,True,Comment 669
+75.0,,,5,Person_670,Tokyo,Engineering,Active,,True,
+49.0,63270.89632631206,23.50372148038251,2,Person_671,Paris,Marketing,Active,2022-06-25,False,
+18.0,54023.25212416543,,2,Person_672,New York,Sales,Active,2021-04-14,True,
+73.0,,,5,Person_673,,,Pending,2022-01-15,True,Note 673
+22.0,,,5,Person_674,Sydney,,Pending,2021-11-05,False,
+62.0,25606.734281168905,58.29844261646024,4,Person_675,Paris,Finance,Active,2020-04-25,False,Comment 675
+21.0,75751.48220471581,99.9713804155914,5,Person_676,New York,HR,Inactive,2021-08-27,False,Note 676
+33.0,73064.17340111062,,3,Person_677,New York,Finance,Active,2020-02-11,True,Note 677
+41.0,28905.730571250766,,2,Person_678,Paris,,Pending,2022-03-06,False,Comment 678
+33.0,41710.58007640698,20.730900318755797,5,Person_679,London,Engineering,Active,2021-01-13,True,
+72.0,56497.17153847863,,3,Person_680,Sydney,,Pending,2021-12-22,True,Note 680
+19.0,45507.36292741688,73.45779231214132,3,Person_681,Sydney,Marketing,Pending,2020-07-24,False,
+66.0,,30.048938560043236,3,Person_682,Tokyo,Marketing,Active,2021-04-10,False,Note 682
+45.0,40133.40859166467,,3,Person_683,Paris,Finance,Active,2022-01-01,False,Note 683
+49.0,79265.51447030029,79.25213919629192,4,Person_684,Tokyo,HR,Inactive,2020-10-06,False,Comment 684
+44.0,41150.32114378334,,3,Person_685,Tokyo,,Pending,2021-10-09,False,Note 685
+37.0,47547.98994946689,,4,Person_686,New York,Engineering,Inactive,2021-09-09,True,Note 686
+,32822.33863946929,14.798414736583476,4,Person_687,Sydney,Sales,Active,2020-04-27,True,Comment 687
+29.0,58816.44477925622,85.25577819015535,3,Person_688,Tokyo,Marketing,Pending,2020-08-24,True,
+67.0,51727.27698536876,71.08847166823192,2,Person_689,New York,Marketing,Inactive,2020-11-04,False,Note 689
+52.0,38869.70387664532,,3,Person_690,Paris,Engineering,Inactive,2021-03-31,True,Comment 690
+77.0,,,3,Person_691,Tokyo,,Inactive,2022-06-18,False,Note 691
+,71068.15061016314,,3,Person_692,Sydney,Engineering,Active,2021-04-19,False,Note 692
+50.0,25916.848900383797,,2,Person_693,Tokyo,Finance,Active,2020-04-09,True,Comment 693
+78.0,57557.23543384332,,1,Person_694,Paris,HR,Active,2020-09-17,True,
+68.0,17691.811329326403,45.84664245692578,1,Person_695,Tokyo,,Pending,2022-09-19,False,Note 695
+60.0,,3.798156328985347,4,Person_696,Sydney,HR,Active,2020-10-31,True,Comment 696
+54.0,,,4,Person_697,New York,HR,Pending,,False,Note 697
+29.0,66421.75567459871,54.9322479403174,2,Person_698,Sydney,Finance,Inactive,2020-10-12,True,Note 698
+20.0,47581.87297145198,,5,Person_699,New York,,Inactive,2020-11-23,True,
+18.0,73760.05408345544,68.07558929604855,1,Person_700,London,Sales,Active,2020-04-12,True,
+50.0,84616.87542494101,,4,Person_701,Sydney,,Inactive,2020-03-03,True,Note 701
+57.0,45175.65295931055,3.4461259425,1,Person_702,Sydney,HR,Active,2021-11-17,True,Comment 702
+27.0,43234.92454805109,96.96077268480954,2,Person_703,Paris,Engineering,Pending,2020-10-08,False,Note 703
+60.0,52237.65890517404,,2,Person_704,Tokyo,HR,Inactive,2021-03-16,True,
+61.0,42834.79781158689,,5,Person_705,New York,,Active,2020-10-19,True,
+46.0,40641.94705984819,9.36724207059102,5,Person_706,New York,HR,Inactive,,True,
+30.0,,,2,Person_707,Paris,Engineering,Inactive,,False,Note 707
+29.0,75736.34012009368,49.1931100105729,4,Person_708,,Finance,Active,2021-09-30,False,Comment 708
+48.0,61578.22992553148,,1,Person_709,Tokyo,Marketing,Inactive,2022-07-24,False,Note 709
+63.0,42785.80809112863,,3,Person_710,Tokyo,,Inactive,,False,Note 710
+19.0,13173.12461416571,,5,Person_711,Sydney,Marketing,Inactive,2022-07-23,False,Comment 711
+78.0,,56.27116990223392,3,Person_712,,,Inactive,,True,Note 712
+68.0,57551.43623902817,44.12237136553265,4,Person_713,Tokyo,HR,Pending,2022-05-20,True,Note 713
+67.0,18176.66087916774,60.575530313905666,5,Person_714,Paris,,Inactive,2021-04-20,True,Comment 714
+52.0,54394.90291177934,91.87347106063774,3,Person_715,Tokyo,Marketing,Inactive,2021-05-25,False,Note 715
+40.0,34016.544127024616,36.226808709859114,4,Person_716,New York,Marketing,Active,2021-04-06,False,
+34.0,51377.0866187101,,1,Person_717,London,Engineering,Pending,2020-02-22,True,Comment 717
+43.0,50957.84452001214,89.44525568242322,4,Person_718,Sydney,Finance,Active,2022-01-23,False,
+25.0,51808.84900836066,45.597927575993694,5,Person_719,New York,Engineering,Active,2021-04-30,False,
+46.0,44083.672293822194,,2,Person_720,New York,,Active,,False,Comment 720
+43.0,43590.715615884015,60.21169853547795,1,Person_721,London,Marketing,Pending,2021-05-04,True,
+27.0,39188.14371595342,59.14067594224881,3,Person_722,Sydney,HR,Active,2022-09-04,True,Note 722
+43.0,57258.38475862835,,5,Person_723,Paris,,Active,2020-12-29,False,Comment 723
+79.0,,47.64833837782927,2,Person_724,Sydney,Sales,Active,2020-04-21,False,Note 724
+51.0,31715.412161958106,99.61229496394411,4,Person_725,Tokyo,Sales,Inactive,2021-02-12,False,Note 725
+68.0,49225.57291561596,,2,Person_726,New York,HR,Active,,False,Comment 726
+,52948.73110231607,,5,Person_727,Tokyo,Marketing,Pending,2022-01-11,True,Note 727
+24.0,,,5,Person_728,Paris,HR,Pending,2021-10-29,False,Note 728
+21.0,52501.544293947765,29.84349123618767,2,Person_729,,Sales,Inactive,2020-07-15,True,Comment 729
+75.0,43969.47784482164,24.03823886994838,4,Person_730,Sydney,Marketing,Pending,2022-04-14,True,
+70.0,54185.456381938086,,2,Person_731,,,Pending,2022-05-25,True,Note 731
+67.0,,,5,Person_732,Paris,Finance,Inactive,2022-01-04,False,
+62.0,52115.54983733846,3.079004966044785,5,Person_733,Paris,Finance,Active,2021-01-01,True,Note 733
+28.0,57589.09754800586,,3,Person_734,Paris,HR,Inactive,2020-09-06,True,
+46.0,64855.3011655626,,3,Person_735,Sydney,,Active,2022-07-04,False,Comment 735
+73.0,,73.40297625893064,1,Person_736,,,Active,2021-08-17,False,Note 736
+53.0,,,5,Person_737,New York,,Pending,2020-08-27,False,Note 737
+42.0,55136.41647831912,,3,Person_738,Paris,Sales,Inactive,2021-01-14,True,
+38.0,33325.6200839191,3.0549457093379973,2,Person_739,Tokyo,Finance,Pending,2022-06-25,False,Note 739
+78.0,62037.06323479533,,4,Person_740,Tokyo,Sales,Pending,2022-05-21,True,Note 740
+74.0,44025.18640964058,,2,Person_741,Tokyo,Sales,Active,2022-04-14,True,Comment 741
+53.0,,63.25441099658279,4,Person_742,Sydney,,Pending,2021-04-15,False,
+27.0,,,3,Person_743,Tokyo,Sales,Inactive,2022-02-13,True,
+54.0,54535.98266357337,,1,Person_744,Sydney,Finance,Pending,2022-07-07,True,Comment 744
+26.0,38219.7028623192,33.34073221591105,2,Person_745,Sydney,Sales,Pending,2021-12-01,True,Note 745
+41.0,63522.119449216785,,2,Person_746,Paris,Finance,Active,,True,
+52.0,47917.06119207993,,2,Person_747,New York,Sales,Inactive,2020-12-31,False,Comment 747
+66.0,44536.96274768094,79.33940143053478,4,Person_748,Paris,Finance,Pending,2020-10-16,True,Note 748
+52.0,61293.135164209554,,3,Person_749,Paris,,Active,2022-05-23,False,Note 749
+65.0,45206.64856521379,,2,Person_750,Sydney,Sales,Pending,2021-02-06,True,
+53.0,,,2,Person_751,Sydney,Marketing,Inactive,2020-02-27,True,Note 751
+35.0,64693.89426261299,,1,Person_752,Tokyo,,Pending,,False,Note 752
+,29977.942426715344,0.23175479048138659,1,Person_753,Tokyo,,Pending,2020-10-30,True,Comment 753
+56.0,66638.90303334386,,3,Person_754,Paris,,Active,2020-04-24,True,Note 754
+49.0,28069.460427471717,,3,Person_755,London,Engineering,Pending,2020-07-28,True,Note 755
+41.0,67573.70790323766,63.290633067843416,5,Person_756,London,Sales,Active,2020-02-10,True,Comment 756
+40.0,80425.35788345359,,1,Person_757,Tokyo,Finance,Inactive,2022-03-26,True,Note 757
+79.0,63122.51657403697,0.566581452956727,5,Person_758,London,Engineering,Pending,2020-06-21,True,Note 758
+49.0,,,4,Person_759,Tokyo,,Inactive,2020-08-21,False,Comment 759
+54.0,,82.19266359399296,5,Person_760,Sydney,Finance,Inactive,2022-03-03,False,
+29.0,83691.93448904017,80.9183171139031,2,Person_761,,Finance,Pending,2022-06-02,False,Note 761
+66.0,45454.52538502956,,5,Person_762,,,Active,2021-08-12,True,
+72.0,49479.45019955165,70.00342727721043,3,Person_763,Paris,Sales,Inactive,,True,Note 763
+30.0,32172.69917110352,10.440412974808144,4,Person_764,Tokyo,Marketing,Inactive,2022-03-03,True,Note 764
+40.0,54681.19128229504,,2,Person_765,Tokyo,Finance,Pending,2021-02-06,False,Comment 765
+42.0,69037.65773814694,,5,Person_766,Paris,Sales,Pending,2020-02-08,True,
+52.0,60466.05692224181,28.033446079152093,4,Person_767,Tokyo,Marketing,Pending,,False,Note 767
+58.0,97129.50465931698,,4,Person_768,London,HR,Pending,2020-11-30,True,
+47.0,50495.40564448696,,2,Person_769,London,,Pending,2020-12-01,True,Note 769
+,25539.899488771036,30.613734087959322,5,Person_770,Tokyo,Marketing,Pending,2021-06-22,True,Note 770
+66.0,52564.56457352329,54.91303362771727,4,Person_771,,Engineering,Active,2021-09-07,False,
+79.0,13753.223521812652,63.208982950624225,4,Person_772,London,Marketing,Inactive,,True,Note 772
+37.0,42003.441127032296,,1,Person_773,,Marketing,Active,2020-07-09,False,
+65.0,74365.73087900318,,4,Person_774,Tokyo,Engineering,Active,2020-11-19,True,
+42.0,54877.00472947657,,1,Person_775,Paris,Engineering,Pending,2020-05-26,True,
+39.0,52691.25219246903,,5,Person_776,New York,Sales,Inactive,2022-02-05,False,Note 776
+30.0,,,5,Person_777,London,Sales,Active,2020-10-10,True,Comment 777
+76.0,45941.00162504945,,5,Person_778,Paris,Engineering,Pending,2020-07-31,True,Note 778
+36.0,68927.30619401163,11.29316426860113,3,Person_779,New York,HR,Pending,2021-09-26,True,
+66.0,51939.60462749511,,5,Person_780,Tokyo,,Inactive,2021-12-18,True,
+53.0,55700.711951885394,,4,Person_781,Tokyo,Marketing,Active,2022-07-17,False,Note 781
+29.0,31740.427162054806,,2,Person_782,Paris,,Active,2022-01-21,False,Note 782
+78.0,42769.29807757675,,1,Person_783,Tokyo,Marketing,Active,2021-01-28,True,
+58.0,29037.226507341897,71.01100564217066,3,Person_784,Sydney,Marketing,Pending,2020-12-04,True,Note 784
+36.0,48571.323826619824,66.68544210142679,5,Person_785,Paris,Finance,Inactive,2022-03-08,False,Note 785
+29.0,55856.035158744,21.11124711661362,5,Person_786,New York,Engineering,Inactive,,True,
+26.0,33349.42842362822,,2,Person_787,Paris,HR,Active,2022-02-09,False,Note 787
+24.0,80737.68384027235,,2,Person_788,London,Marketing,Pending,2022-05-18,True,Note 788
+45.0,54171.59028637941,,3,Person_789,Paris,Finance,Active,2020-04-14,False,Comment 789
+31.0,50866.93378377829,,1,Person_790,Tokyo,Sales,Inactive,2021-04-10,False,
+48.0,,,5,Person_791,Tokyo,,Pending,2021-04-03,False,Note 791
+69.0,37566.07878701117,2.2026921223816998,3,Person_792,Sydney,HR,Active,2021-03-07,False,
+36.0,52452.1621875118,,4,Person_793,Sydney,Engineering,Active,2022-02-08,True,Note 793
+75.0,39247.00669463613,84.22307463439479,4,Person_794,Sydney,Marketing,Pending,2021-12-16,True,Note 794
+64.0,,,3,Person_795,,Marketing,Inactive,2022-04-01,False,Comment 795
+,34120.40975904378,,5,Person_796,Sydney,,Pending,2022-02-12,False,
+70.0,50947.4818896076,,3,Person_797,,,Active,,False,Note 797
+22.0,54939.73677727664,,5,Person_798,Sydney,Sales,Active,2022-02-01,False,Comment 798
+52.0,55922.386166115524,41.61214280710923,2,Person_799,New York,,Active,2022-07-24,True,Note 799
+29.0,41281.472403757514,,3,Person_800,,,Active,2020-08-08,False,
+,36567.35896782353,,5,Person_801,Paris,Engineering,Inactive,2021-01-13,False,Comment 801
+69.0,,71.97914533546862,3,Person_802,Tokyo,Marketing,Inactive,2020-08-09,False,Note 802
+76.0,57924.881513154236,,3,Person_803,New York,Marketing,Active,2020-09-14,False,
+38.0,47842.313436320546,,5,Person_804,London,Sales,Inactive,2021-12-13,False,
+53.0,61943.13212678782,82.14319916425933,5,Person_805,Tokyo,HR,Inactive,2021-01-01,False,Note 805
+70.0,,55.46573480350956,1,Person_806,Paris,Finance,Inactive,2022-02-08,False,Note 806
+40.0,15846.30952850588,,3,Person_807,New York,HR,Active,2020-12-14,True,Comment 807
+,53712.46695255816,52.62784603382027,4,Person_808,Sydney,Marketing,Pending,2020-08-12,False,Note 808
+74.0,,46.31727167513417,3,Person_809,London,,Pending,2021-12-14,False,Note 809
+56.0,,,3,Person_810,Paris,HR,Pending,2022-01-07,False,
+62.0,56330.19741060453,30.319405946104606,5,Person_811,Tokyo,HR,Active,2020-08-23,True,Note 811
+70.0,34109.11804295084,28.997011894360902,3,Person_812,New York,Finance,Inactive,2020-07-01,True,Note 812
+,57163.30574188469,,3,Person_813,London,Marketing,Inactive,2021-12-12,True,Comment 813
+75.0,,,4,Person_814,New York,,Active,2022-05-18,False,Note 814
+56.0,,91.67916907023351,5,Person_815,Sydney,Finance,Active,,False,
+31.0,54751.130882066565,,3,Person_816,Tokyo,Marketing,Pending,,False,Comment 816
+48.0,72644.9368759406,,2,Person_817,New York,Finance,Pending,,True,
+75.0,37140.88370387411,,1,Person_818,,Finance,Active,2021-09-14,False,Note 818
+22.0,34125.5059256131,88.19921697216358,4,Person_819,Tokyo,HR,Pending,2020-01-06,True,Comment 819
+52.0,60390.48988991319,82.37780901011652,3,Person_820,,,Inactive,2020-08-23,True,
+40.0,56863.13954297121,,2,Person_821,New York,HR,Active,2020-05-06,True,Note 821
+46.0,65432.57443119217,,3,Person_822,Tokyo,,Active,2020-04-13,True,Comment 822
+60.0,58546.90717855655,,3,Person_823,Paris,,Inactive,,True,
+28.0,41483.6740523871,10.274825245242337,5,Person_824,Sydney,Marketing,Inactive,2022-07-03,False,Note 824
+35.0,,18.903952472753172,5,Person_825,Sydney,Finance,Inactive,2021-04-24,False,
+64.0,32868.101850557396,,5,Person_826,New York,HR,Pending,2020-06-03,True,Note 826
+29.0,46245.21932400509,,2,Person_827,Tokyo,HR,Active,2020-09-13,False,Note 827
+26.0,57541.98846449606,,3,Person_828,London,Marketing,Pending,2020-08-22,False,Comment 828
+27.0,44592.286749141655,,1,Person_829,Tokyo,Marketing,Inactive,2021-05-14,True,Note 829
+75.0,87020.78273344741,58.32665178130454,4,Person_830,Sydney,,Pending,2020-10-15,True,Note 830
+61.0,21617.236267644996,,5,Person_831,Paris,Sales,Inactive,2021-05-24,False,
+34.0,41787.64464501784,,5,Person_832,London,Marketing,Pending,2021-07-05,False,Note 832
+,35933.30249195134,94.04485057361725,3,Person_833,New York,Sales,Pending,2022-03-10,False,Note 833
+55.0,39494.7678881307,8.271546152435349,3,Person_834,London,Marketing,Inactive,2021-12-09,False,Comment 834
+24.0,40355.02664778682,,2,Person_835,New York,,Pending,2022-02-23,True,Note 835
+63.0,,,2,Person_836,London,Finance,Active,2022-06-12,False,
+30.0,61290.53222858941,,5,Person_837,,,Pending,2022-02-14,True,Comment 837
+57.0,41793.570539193475,,3,Person_838,New York,,Pending,,True,
+59.0,52453.60003382982,,1,Person_839,London,,Active,2020-10-24,False,Note 839
+26.0,43477.61357134632,57.18091636071537,4,Person_840,London,,Inactive,2021-09-01,False,
+,39636.79381570686,,3,Person_841,New York,HR,Active,2020-05-16,False,Note 841
+44.0,75084.18854130275,,3,Person_842,Sydney,Engineering,Pending,2021-01-10,True,Note 842
+75.0,63843.98273314112,42.23845221843059,2,Person_843,London,HR,Inactive,2020-03-27,True,
+19.0,21976.99400067283,,4,Person_844,Tokyo,,Pending,2021-02-22,True,Note 844
+22.0,20387.938274961696,,5,Person_845,Paris,Marketing,Pending,2022-01-23,True,Note 845
+46.0,65639.1325345473,,3,Person_846,New York,Sales,Active,2020-07-17,False,
+54.0,42202.19912676869,,5,Person_847,New York,Marketing,Active,2021-04-07,True,Note 847
+55.0,25263.76499098666,4.22917492226812,3,Person_848,Paris,,Inactive,2021-03-12,True,Note 848
+36.0,65686.02698810512,,5,Person_849,Sydney,HR,Inactive,2020-11-05,False,
+25.0,52536.860751486354,93.01709654384246,4,Person_850,Paris,Marketing,Inactive,2021-08-18,True,Note 850
+65.0,,,2,Person_851,London,,Pending,2022-01-23,True,Note 851
+62.0,62143.08908008861,,4,Person_852,Paris,Marketing,Active,2020-10-07,False,
+18.0,30350.342625764097,,1,Person_853,New York,Engineering,Active,2020-11-18,True,
+39.0,,25.42313837486956,2,Person_854,Paris,,Active,2022-02-02,True,Note 854
+69.0,73714.31442354803,,4,Person_855,Tokyo,Marketing,Inactive,,True,Comment 855
+,28442.498588865612,18.280723665690047,1,Person_856,London,,Active,2022-08-08,True,
+24.0,31666.43304386654,,3,Person_857,Paris,,Active,2022-07-30,False,Note 857
+42.0,34663.46930681351,,3,Person_858,New York,Finance,Active,2020-05-31,True,Comment 858
+62.0,81199.18885535783,67.61082314144112,5,Person_859,London,Engineering,Inactive,2022-09-20,False,Note 859
+21.0,57400.74950617284,,2,Person_860,New York,Finance,Active,,True,Note 860
+53.0,64481.119616530705,26.896803159538596,3,Person_861,Sydney,Marketing,Inactive,2020-10-04,False,Comment 861
+23.0,52942.51318368093,,2,Person_862,Tokyo,Marketing,Active,2021-10-12,False,Note 862
+77.0,40971.691831981494,,3,Person_863,Sydney,Engineering,Active,2021-11-18,False,Note 863
+48.0,59469.36924890252,99.94662482156306,5,Person_864,Tokyo,Finance,Active,2020-01-08,True,Comment 864
+36.0,26650.76043804795,10.480806499757211,4,Person_865,Paris,,Inactive,2022-03-17,True,Note 865
+78.0,33570.74821855257,49.85707995057091,5,Person_866,London,HR,Inactive,2020-08-22,True,Note 866
+,60994.62768892222,38.51201199025,1,Person_867,Paris,,Active,2021-11-05,False,
+71.0,29641.1715375983,86.58201652223552,3,Person_868,Tokyo,Sales,Pending,2021-07-14,True,Note 868
+56.0,47163.7779625719,,1,Person_869,Tokyo,,Inactive,2020-10-28,True,Note 869
+44.0,47847.314834668825,11.097752458514808,1,Person_870,Tokyo,Finance,Inactive,2020-02-07,True,
+27.0,42070.06994994257,63.44241452865836,2,Person_871,,Marketing,Active,2020-05-15,True,Note 871
+43.0,20733.222877267144,,3,Person_872,London,,Pending,2022-04-01,False,Note 872
+36.0,,0.28812516656145926,1,Person_873,Paris,,Active,2021-02-24,False,
+56.0,,,4,Person_874,Paris,,Inactive,2020-08-06,True,
+79.0,52421.59794931548,18.60230000056656,1,Person_875,Sydney,,Inactive,2020-12-13,True,Note 875
+20.0,51657.35808049203,,4,Person_876,Tokyo,HR,Active,2022-03-18,True,Comment 876
+62.0,55669.42189905311,41.579750068745014,2,Person_877,Tokyo,Engineering,Active,2021-06-29,False,Note 877
+30.0,,,1,Person_878,Tokyo,Sales,Pending,2022-05-13,True,Note 878
+67.0,57841.669256988374,37.116161478574185,5,Person_879,Paris,Marketing,Pending,2020-03-19,False,Comment 879
+45.0,26659.899008394754,,2,Person_880,Sydney,Marketing,Inactive,2022-01-17,False,Note 880
+79.0,22671.429010214688,,4,Person_881,New York,Marketing,Pending,,True,Note 881
+75.0,14966.409137500581,,2,Person_882,London,HR,Pending,2020-09-29,True,Comment 882
+37.0,,79.62405955628543,1,Person_883,New York,,Inactive,,True,Note 883
+45.0,38700.52663492164,,3,Person_884,,Finance,Inactive,2021-11-17,False,Note 884
+25.0,61839.734177819,,3,Person_885,Tokyo,,Inactive,2022-05-27,False,Comment 885
+78.0,40270.06119426695,,4,Person_886,London,,Inactive,,True,
+58.0,54100.645219164006,,4,Person_887,Paris,Marketing,Active,2021-01-08,False,Note 887
+56.0,62199.448648746155,,3,Person_888,,,Inactive,,True,Comment 888
+18.0,39705.213865263264,73.70965504320512,4,Person_889,Paris,Marketing,Inactive,2022-01-02,True,
+20.0,54470.78315160763,,2,Person_890,London,Finance,Inactive,2020-01-09,False,Note 890
+30.0,65028.91323432792,,5,Person_891,London,Sales,Pending,2022-03-11,False,
+45.0,31427.55837791649,68.21938806266104,5,Person_892,Sydney,Marketing,Inactive,2021-03-19,False,Note 892
+79.0,50372.785073669664,,2,Person_893,Sydney,,Active,2020-04-22,False,
+74.0,39769.48425201028,57.917525537472216,5,Person_894,New York,Engineering,Active,2022-09-15,True,Comment 894
+77.0,32382.651762602924,8.534133648432485,1,Person_895,London,HR,Inactive,2020-07-23,True,Note 895
+66.0,26953.223892646565,,2,Person_896,London,Marketing,Active,2021-02-08,True,Note 896
+42.0,32140.27141731949,66.68666605509218,4,Person_897,London,Finance,Pending,2021-11-28,False,Comment 897
+73.0,50900.43508628019,,2,Person_898,Sydney,Engineering,Inactive,2022-05-02,True,
+50.0,25837.3331665738,78.20153349329672,3,Person_899,Paris,Marketing,Active,2020-07-15,False,
+55.0,41739.094638670445,54.38057278662374,4,Person_900,Tokyo,Engineering,Active,2022-02-16,False,Comment 900
+70.0,62197.91610279346,9.986682113617817,3,Person_901,,,Inactive,2022-02-12,False,
+23.0,56735.164451284036,,4,Person_902,London,Marketing,Active,2022-01-29,True,
+75.0,,24.188888355414594,5,Person_903,Sydney,,Inactive,2020-04-24,False,
+61.0,75345.35620038086,,2,Person_904,,Sales,Active,2020-04-30,False,
+,78395.54620867492,,1,Person_905,London,Finance,Pending,2021-10-14,False,
+49.0,,,4,Person_906,New York,Sales,Active,2020-03-05,False,Comment 906
+62.0,12971.856261735375,94.88459558311304,4,Person_907,London,Marketing,Active,,False,Note 907
+,63296.722955243895,,3,Person_908,Sydney,,Inactive,2022-04-04,False,Note 908
+64.0,15590.354899496218,,5,Person_909,Paris,Marketing,Active,2020-08-26,False,
+38.0,72142.19166080099,,3,Person_910,Tokyo,Marketing,Inactive,2020-10-28,False,Note 910
+33.0,66253.77351113448,,3,Person_911,New York,,Pending,2021-01-26,False,Note 911
+71.0,76613.1875620703,,5,Person_912,Sydney,Marketing,Inactive,2021-06-05,False,Comment 912
+38.0,53903.9833755159,72.48564993150171,1,Person_913,Paris,Sales,Inactive,,False,
+28.0,44579.21349227243,,3,Person_914,Sydney,HR,Active,2021-01-03,False,
+77.0,43248.48299464664,4.165681838268243,3,Person_915,New York,HR,Pending,2020-08-20,True,Comment 915
+54.0,,,4,Person_916,Tokyo,Marketing,Inactive,2020-07-13,True,Note 916
+53.0,64716.02980512054,,5,Person_917,Sydney,Finance,Active,2022-06-25,False,Note 917
+52.0,60684.07234258817,,2,Person_918,London,Finance,Active,2020-01-12,False,Comment 918
+36.0,51803.384501513196,,1,Person_919,Paris,HR,Inactive,2022-06-24,False,Note 919
+37.0,39167.28038109542,,1,Person_920,Sydney,Marketing,Active,2022-07-09,True,Note 920
+74.0,,,5,Person_921,Paris,Finance,Inactive,2021-11-19,True,Comment 921
+35.0,63685.619209443044,85.71295598562823,4,Person_922,London,,Inactive,2020-06-25,True,Note 922
+64.0,26034.321203398868,57.5355403251556,4,Person_923,Tokyo,Marketing,Inactive,2020-08-04,False,Note 923
+58.0,42256.1597609431,,5,Person_924,Tokyo,HR,Pending,2020-01-11,False,
+66.0,63976.64146113058,,4,Person_925,London,HR,Inactive,2021-03-21,False,
+31.0,38006.91618150974,36.77336508051099,1,Person_926,Paris,Engineering,Active,2021-09-21,False,
+32.0,55273.219382388335,,1,Person_927,Sydney,Finance,Pending,2020-06-12,True,
+48.0,64261.94450504222,43.550762547219065,2,Person_928,,Finance,Active,,False,
+18.0,-826.4212398458985,33.209936539313645,5,Person_929,New York,Finance,Pending,2020-02-22,True,
+70.0,,34.18037054921825,3,Person_930,Paris,Sales,Pending,2020-08-05,True,Comment 930
+71.0,48968.137303476826,,3,Person_931,Tokyo,Marketing,Pending,2021-12-18,False,Note 931
+71.0,43818.91316474316,22.32633855051963,2,Person_932,London,HR,Pending,2022-09-25,True,Note 932
+20.0,54525.42702419061,64.18599588553555,2,Person_933,Tokyo,Finance,Active,2022-04-03,True,Comment 933
+33.0,59862.79411243812,57.06496238809349,4,Person_934,Paris,,Inactive,,True,
+40.0,52130.764164869135,56.809251233786725,2,Person_935,Tokyo,Finance,Active,2021-01-19,True,Note 935
+74.0,,,2,Person_936,London,,Inactive,2020-02-25,False,
+28.0,59489.319496764045,,3,Person_937,Paris,Marketing,Active,2020-04-27,False,
+29.0,50735.801139115356,,4,Person_938,,HR,Pending,2022-06-18,True,Note 938
+27.0,46539.493802067824,67.55800919502597,2,Person_939,London,Sales,Pending,2020-09-09,False,Comment 939
+49.0,30315.809219916213,54.696325137138814,2,Person_940,Sydney,HR,Inactive,2022-03-08,True,Note 940
+33.0,26560.178221008824,82.97631202876448,4,Person_941,London,,Inactive,2022-02-18,False,Note 941
+25.0,30031.553109288943,60.61465649334797,5,Person_942,Paris,Engineering,Active,2022-03-13,False,
+55.0,54174.93591830322,,4,Person_943,,HR,Inactive,2022-04-24,False,
+29.0,48813.818785904725,,3,Person_944,New York,Sales,Active,2020-06-28,False,Note 944
+41.0,27795.738526888053,,5,Person_945,,,Inactive,2021-02-18,False,Comment 945
+45.0,59688.767386907166,89.94552125461016,1,Person_946,Sydney,,Inactive,2022-05-19,True,
+70.0,70614.64269768643,71.01354317980658,4,Person_947,Tokyo,Finance,Inactive,2020-08-22,False,
+25.0,41022.595749254964,,3,Person_948,Paris,Finance,Pending,2022-05-04,True,Comment 948
+75.0,23885.27213947439,60.3291805714943,5,Person_949,Paris,,Pending,2021-12-08,True,
+45.0,39363.10422647131,,4,Person_950,Tokyo,Finance,Active,2022-03-30,False,
+53.0,62816.90940192041,5.971648897088933,2,Person_951,New York,,Inactive,2020-03-20,True,
+43.0,,,4,Person_952,,Finance,Active,,False,
+25.0,36163.50970982782,,1,Person_953,London,,Inactive,2020-01-22,True,Note 953
+75.0,72817.58206647114,,4,Person_954,Sydney,Sales,Pending,2021-04-21,True,
+77.0,70224.20098889599,,5,Person_955,Sydney,Finance,Pending,2022-04-22,False,Note 955
+67.0,39004.90905085039,53.073735528683585,5,Person_956,Sydney,Sales,Inactive,2021-03-15,False,
+45.0,38850.6499555255,,4,Person_957,London,Finance,Inactive,2022-01-06,False,Comment 957
+45.0,41107.580939307656,,5,Person_958,Sydney,,Pending,2021-07-23,False,Note 958
+54.0,42390.00836917181,56.12935429484027,2,Person_959,Tokyo,Finance,Pending,,True,
+58.0,64258.070118926655,,4,Person_960,London,,Active,2020-07-10,False,Comment 960
+53.0,56379.93590714891,,2,Person_961,Tokyo,Engineering,Pending,2020-04-12,True,Note 961
+44.0,,,2,Person_962,London,HR,Inactive,2021-01-30,True,Note 962
+71.0,,,3,Person_963,Sydney,HR,Active,2020-01-07,True,Comment 963
+34.0,75717.90602290598,,4,Person_964,Tokyo,Marketing,Inactive,2021-10-01,True,Note 964
+26.0,34109.216842862894,84.71944390335817,5,Person_965,Tokyo,,Active,2021-07-20,True,
+50.0,55705.37795575874,31.514703913255325,2,Person_966,Tokyo,Engineering,Inactive,2020-08-18,True,Comment 966
+70.0,17392.681156479535,,3,Person_967,London,HR,Pending,,False,Note 967
+37.0,30245.666388547124,98.16533238524478,4,Person_968,Paris,Engineering,Inactive,2021-07-27,True,
+30.0,48877.19921097729,,4,Person_969,Sydney,HR,Active,2020-08-27,True,Comment 969
+45.0,56273.09919131804,90.64209639144369,1,Person_970,,,Inactive,2020-03-30,True,
+65.0,48472.76386955646,,1,Person_971,Paris,,Active,2020-08-19,False,Note 971
+46.0,41492.11371780983,,2,Person_972,Sydney,,Inactive,2021-04-01,False,Comment 972
+30.0,44158.731837604435,80.98601873605861,1,Person_973,Sydney,Sales,Pending,2020-08-20,True,Note 973
+,70541.61464636156,,2,Person_974,Tokyo,Finance,Pending,2020-12-19,False,Note 974
+52.0,44239.51733179789,,5,Person_975,Tokyo,,Inactive,,True,Comment 975
+,76238.62433065292,72.49811699240524,2,Person_976,London,,Inactive,2021-03-14,False,Note 976
+23.0,61910.256103117004,,1,Person_977,,Finance,Inactive,2021-01-09,True,
+35.0,56863.06019222346,6.06289260664682,5,Person_978,Paris,Marketing,Active,2020-10-18,False,Comment 978
+68.0,32096.046345185066,68.99997373089434,1,Person_979,Tokyo,Finance,Inactive,2020-12-10,False,Note 979
+22.0,64028.5724209944,69.00965582378434,2,Person_980,Sydney,Marketing,Inactive,2021-10-25,False,Note 980
+64.0,42593.44133377251,93.0606804846537,3,Person_981,Tokyo,,Active,2021-03-03,True,Comment 981
+42.0,32083.403629914505,,4,Person_982,Sydney,Marketing,Pending,2021-10-18,True,Note 982
+19.0,,,1,Person_983,Sydney,,Inactive,2020-05-09,True,Note 983
+27.0,29180.809091501906,,2,Person_984,Tokyo,Finance,Inactive,,False,
+73.0,38566.37806805626,41.56421866859057,5,Person_985,New York,,Pending,2021-02-18,False,Note 985
+47.0,49848.26132796633,30.191670007750183,1,Person_986,Paris,Engineering,Pending,2020-04-02,True,Note 986
+67.0,83276.32136172091,,1,Person_987,Sydney,Finance,Active,2021-09-17,False,Comment 987
+76.0,39696.26366311269,,4,Person_988,Sydney,Sales,Inactive,2020-10-10,True,Note 988
+62.0,43126.752210491366,94.90711963148439,2,Person_989,New York,Marketing,Inactive,2022-08-13,True,Note 989
+22.0,,,3,Person_990,London,Sales,Active,2022-07-11,True,
+72.0,31425.56467435931,,5,Person_991,New York,Engineering,Pending,2021-10-16,True,Note 991
+73.0,56642.09571531373,92.86602870148829,2,Person_992,New York,Finance,Active,2020-08-10,False,Note 992
+50.0,,76.08543445144956,5,Person_993,Sydney,Finance,Pending,2022-01-13,False,
+71.0,45393.57672933348,,1,Person_994,Paris,Sales,Active,2021-04-07,False,
+18.0,65392.31422095298,,4,Person_995,New York,,Pending,2021-06-28,True,
+,54371.74884817709,,4,Person_996,London,Marketing,Active,2020-10-02,False,Comment 996
+49.0,,,3,Person_997,Tokyo,HR,Pending,,True,
+64.0,47032.9297115524,,4,Person_998,New York,HR,Pending,2020-05-19,True,
+66.0,44303.639900296366,,1,Person_999,New York,Marketing,Pending,2020-12-22,True,Comment 999

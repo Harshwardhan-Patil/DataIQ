@@ -1,0 +1,194 @@
+# Development Docker Compose Configuration
+
+services:
+  # Redis - Message broker and cache
+  redis:
+    image: redis:7-alpine
+    container_name: dataiq_redis_dev
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - dataiq_network
+
+  # MongoDB - Database
+  # mongo:
+  #   image: mongo:6
+  #   container_name: dataiq_mongo_dev
+  #   restart: unless-stopped
+  #   ports:
+  #     - "27017:27017"
+  #   volumes:
+  #     - mongo_data:/data/db
+  #     - mongo_config:/data/configdb
+  #   environment:
+  #     MONGO_INITDB_DATABASE: "${MONGODB_DB_NAME:-dataiq}"
+  #   healthcheck:
+  #     test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+  #     interval: 10s
+  #     timeout: 5s
+  #     retries: 5
+  #   networks:
+  #     - dataiq_network
+
+  # Backend - FastAPI application
+  backend:
+    build:
+      context: .
+      dockerfile: infra/docker/backend/Dockerfile.dev
+    container_name: dataiq_backend_dev
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    volumes:
+      - ./backend:/app
+      - backend_uploads:/app/uploads
+    ports:
+      - "8000:8000"
+    env_file:
+      - backend/.env
+    environment:
+      - MONGODB_URL
+      - MONGODB_DB_NAME
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+      - ENVIRONMENT=development
+      - DEBUG=True
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - dataiq_network
+
+  # Celery Worker - Background task processor
+  celery_worker:
+    build:
+      context: .
+      dockerfile: infra/docker/backend/Dockerfile.dev
+    container_name: dataiq_celery_worker_dev
+    command: >
+      celery -A app.core.celery_app worker
+      -l info
+      --pool=prefork
+      -c 4
+      -Q data_cleaning,file_processing,analysis,web_scraping,notifications,celery
+    volumes:
+      - ./backend:/app:cached
+      - backend_uploads:/app/uploads
+    env_file:
+      - backend/.env
+    environment:
+      - MONGODB_URL
+      - MONGODB_DB_NAME
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+      - ENVIRONMENT=development
+    depends_on:
+      redis:
+        condition: service_healthy
+      backend:
+        condition: service_started
+    restart: unless-stopped
+    networks:
+      - dataiq_network
+
+  # Celery Beat - Task scheduler (optional)
+  celery_beat:
+    build:
+      context: .
+      dockerfile: infra/docker/backend/Dockerfile.dev
+    container_name: dataiq_celery_beat_dev
+    command: celery -A app.core.celery_app beat -l info
+    volumes:
+      - ./backend:/app:cached
+    env_file:
+      - backend/.env
+    environment:
+      - MONGODB_URL
+      - MONGODB_DB_NAME
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - dataiq_network
+
+  # Frontend - React application (Vite dev server)
+  frontend:
+    build:
+      context: .
+      dockerfile: infra/docker/frontend/Dockerfile.dev
+    container_name: dataiq_frontend_dev
+    volumes:
+      - ./frontend:/app:cached
+      - /app/node_modules
+    ports:
+      - "5173:5173"
+    env_file:
+      - frontend/.env
+    environment:
+      - VITE_API_URL
+      - VITE_WS_URL
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - dataiq_network
+
+  # Nginx - Reverse proxy (optional for development)
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: dataiq_nginx_dev
+    ports:
+      - "80:80"
+    volumes:
+      - ./infra/docker/nginx/nginx.dev.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - backend
+      - frontend
+    restart: unless-stopped
+    networks:
+      - dataiq_network
+
+  # Flower - Celery monitoring (optional)
+  flower:
+    build:
+      context: .
+      dockerfile: infra/docker/backend/Dockerfile.dev
+    container_name: dataiq_flower_dev
+    command: celery -A app.core.celery_app flower --port=5555
+    ports:
+      - "5555:5555"
+    env_file:
+      - backend/.env
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+    depends_on:
+      - redis
+      - celery_worker
+    restart: unless-stopped
+    networks:
+      - dataiq_network
+
+volumes:
+  redis_data:
+  mongo_data:
+  mongo_config:
+  backend_uploads:
+
+networks:
+  dataiq_network:
+    driver: bridge

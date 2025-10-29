@@ -1,0 +1,475 @@
+Order_ID,Date,Customer_Name,Product_Category,Quantity_Sold,Unit_Price,Total_Sales,Order_ID_original_backup,Date_original_backup,Customer_Name_original_backup,Product_Category_original_backup,Quantity_Sold_original_backup,Unit_Price_original_backup,Total_Sales_original_backup,Product_Category_original_backup_original_backup,Quantity_Sold_original_backup_original_backup,Total_Sales_original_backup_original_backup,Total_Sales_outlier,Total_Sales_original_backup_outlier,Total_Sales_original_backup_original_backup_outlier
+ord5637,31/12/2024,null smith,Beverages,8.0,321.71,2573.68,ord5637,31/12/2024,null smith,Beverages,8,321.71,2573.68,beverages,8.0,2573.68,False,False,False
+ord2257,"mar 29, 2025",amit null,Furniture,4.0,238.0,952.0,ord2257,"mar 29, 2025",amit null,Furniture,4,238.0,952.0,furniture,4.0,952.0,False,False,False
+ord7272,09-15-24,null brown,Stationery,6.0,,2721.3912910284466,ord7272,09-15-24,null brown,Stationery,6,,,stationery,6.0,,False,False,False
+ord5640,2024-02-04,,Stationery,12.0,14.96,179.52,ord5640,2024-02-04,,Stationery,12,14.96,179.52,stationery,12.0,179.52,False,False,False
+ord2816,2024-07-01,sneha smith,Furniture,14.0,278.89,3904.46,ord2816,2024-07-01,sneha smith,Furniture,14,278.89,3904.46,furniture,14.0,3904.46,False,False,False
+,"jul 18, 2024",null lee,Stationery,11.0,231.47,2546.17,,"jul 18, 2024",null lee,Stationery,11,231.47,2546.17,stationery,11.0,2546.17,False,False,False
+ord7841,2024-06-12,priya patel,Beveragess,11.0,208.98,2298.78,ord7841,2024-06-12,priya patel,Beveragess,11,208.98,2298.78,beveragess,11.0,2298.78,False,False,False
+ord4011,"oct 30, 2025",sara patel,Food,6.0,451.64,2709.84,ord4011,"oct 30, 2025",sara patel,Food,6,451.64,2709.84,food,6.0,2709.84,False,False,False
+ord6868,02/03/2025,sneha null,Furniture,13.0,172.06,2236.78,ord6868,02/03/2025,sneha null,Furniture,13,172.06,2236.78,furniture,13.0,2236.78,False,False,False
+ord5183,"sep 05, 2024",sara kumar,Food,11.0,471.15,5182.65,ord5183,"sep 05, 2024",sara kumar,Food,11,471.15,5182.65,food,11.0,5182.65,False,False,False
+ord5885,,michael lee,,10.663135593220339,345.67,2721.3912910284466,ord5885,,michael lee,,,345.67,,,,,False,False,False
+ord6726,20/09/2025,sneha brown,Electronics,7.0,470.01,3290.07,ord6726,20/09/2025,sneha brown,Electronics,7,470.01,3290.07,electronics,7.0,3290.07,False,False,False
+ord2929,2024-08-06,amit patel,Clothing,7.0,80.69,564.83,ord2929,2024-08-06,amit patel,Clothing,7,80.69,564.83,clothing,7.0,564.83,False,False,False
+ord9087,13/02/2024,john smith,Furniture,3.0,76.08,228.24,ord9087,13/02/2024,john smith,Furniture,3,76.08,228.24,furniture,3.0,228.24,False,False,False
+ord7339,2024-06-21,ravi johnson,Beverages,20.0,207.0,4140.0,ord7339,2024-06-21,ravi johnson,Beverages,20,207.0,4140.0,beverages,20.0,4140.0,False,False,False
+,"nov 10, 2024",priya johnson,Stationery,7.0,,2721.3912910284466,,"nov 10, 2024",priya johnson,Stationery,7,,,stationery,7.0,,False,False,False
+ord5955,23/05/2024,null brown,Furniture,19.0,276.07,5245.33,ord5955,23/05/2024,null brown,Furniture,19,276.07,5245.33,furniture,19.0,5245.33,False,False,False
+ord1222,02-16-25,sneha smith,Clothing,12.0,242.75,2913.0,ord1222,02-16-25,sneha smith,Clothing,12,242.75,2913.0,clothing,12.0,2913.0,False,False,False
+,2024-03-05,sara kumar,Stationery,5.0,228.83,1144.15,,2024-03-05,sara kumar,Stationery,5,228.83,1144.15,stationery,5.0,1144.15,False,False,False
+ord4325,2024-12-13,sneha patel,Clothing,17.0,273.6,4651.2,ord4325,2024-12-13,sneha patel,Clothing,17,273.6,4651.2,clothing,17.0,4651.2,False,False,False
+ord7266,"jul 23, 2024",michael smith,Stationery,4.0,249.69,998.76,ord7266,"jul 23, 2024",michael smith,Stationery,4,249.69,998.76,stationery,4.0,998.76,False,False,False
+ord2007,07-26-24,michael smith,Electronics,5.0,224.43,1122.15,ord2007,07-26-24,michael smith,Electronics,5,224.43,1122.15,electronics,5.0,1122.15,False,False,False
+ord1108,"nov 03, 2025",priya kumar,Beverages,5.0,419.31,2096.55,ord1108,"nov 03, 2025",priya kumar,Beverages,5,419.31,2096.55,beverages,5.0,2096.55,False,False,False
+ord3147,11-28-25,null sharma,Clothing,4.0,370.2,1480.8,ord3147,11-28-25,null sharma,Clothing,4,370.2,1480.8,clothing,4.0,1480.8,False,False,False
+ord2745,"dec 27, 2024",null lee,Electronics,2.0,195.97,391.94,ord2745,"dec 27, 2024",null lee,Electronics,2,195.97,391.94,electronics,2.0,391.94,False,False,False
+ord4924,21/12/2024,ravi lee,Food,20.0,165.73,3314.6,ord4924,21/12/2024,ravi lee,Food,20,165.73,3314.6,food,20.0,3314.6,False,False,False
+ord5231,04-04-25,priya lee,Furniture,14.0,191.19,2676.66,ord5231,04-04-25,priya lee,Furniture,14,191.19,2676.66,furniture,14.0,2676.66,False,False,False
+ord5908,07-12-24,sara brown,Clothing,2.0,320.18,640.36,ord5908,07-12-24,sara brown,Clothing,2,320.18,640.36,clothing,2.0,640.36,False,False,False
+ord3074,05-30-24,null smith,Clothing,18.0,259.15,4664.7,ord3074,05-30-24,null smith,Clothing,18,259.15,4664.7,clothing,18.0,4664.7,False,False,False
+ord8645,01-12-24,ravi johnson,Clothing,6.0,189.74,1138.44,ord8645,01-12-24,ravi johnson,Clothing,6,189.74,1138.44,clothing,6.0,1138.44,False,False,False
+ord8669,04-07-24,chris sharma,Furniture,17.0,295.43,5022.31,ord8669,04-07-24,chris sharma,Furniture,17,295.43,5022.31,furniture,17.0,5022.31,False,False,False
+ord8728,"nov 28, 2024",sneha patel,Beverages,5.0,497.63,2488.15,ord8728,"nov 28, 2024",sneha patel,Beverages,5,497.63,2488.15,beverages,5.0,2488.15,False,False,False
+ord4911,2024-01-18,sara kumar,Food,13.0,297.8,3871.4,ord4911,2024-01-18,sara kumar,Food,13,297.8,3871.4,food,13.0,3871.4,False,False,False
+ord7922,03/12/2024,michael smith,Electronics,3.0,412.28,1236.84,ord7922,03/12/2024,michael smith,Electronics,3,412.28,1236.84,electronics,3.0,1236.84,False,False,False
+ord3584,04/10/2025,priya patel,,4.0,66.18,264.72,ord3584,04/10/2025,priya patel,,4,66.18,264.72,,4.0,264.72,False,False,False
+,15/02/2024,john lee,Furniture,15.0,461.65,6924.75,,15/02/2024,john lee,Furniture,15,461.65,6924.75,furniture,15.0,6924.75,False,False,False
+ord8994,2025-05-15,priya lee,Furniture,16.0,433.39,6934.24,ord8994,2025-05-15,priya lee,Furniture,16,433.39,6934.24,furniture,16.0,6934.24,False,False,False
+ord1907,"may 27, 2024",amit johnson,Beverages,10.0,109.64,1096.4,ord1907,"may 27, 2024",amit johnson,Beverages,10,109.64,1096.4,beverages,10.0,1096.4,False,False,False
+ord7821,2024-05-23,sara patel,Beverages,3.0,93.75,281.25,ord7821,2024-05-23,sara patel,Beverages,3,93.75,281.25,beverages,3.0,281.25,False,False,False
+ord4168,05-26-25,priya sharma,Electronics,19.0,56.79,1618.51,ord4168,05-26-25,priya sharma,Electronics,19,56.79,1618.51,electronics,19.0,1618.51,False,False,False
+ord7705,"jul 12, 2024",null kumar,Furniture,9.0,196.76,1770.84,ord7705,"jul 12, 2024",null kumar,Furniture,9,196.76,1770.84,furniture,9.0,1770.84,False,False,False
+ord4843,05-15-25,priya lee,Stationery,2.0,28.82,57.64,ord4843,05-15-25,priya lee,Stationery,2,28.82,57.64,stationery,2.0,57.64,False,False,False
+ord6466,02/02/2025,sara kumar,Stationery,18.0,396.66,7139.88,ord6466,02/02/2025,sara kumar,Stationery,18,396.66,7139.88,stationery,18.0,7139.88,False,False,False
+ord4429,03-09-25,amit smith,Stationery,14.0,220.5,3087.0,ord4429,03-09-25,amit smith,Stationery,14,220.5,3087.0,stationery,14.0,3087.0,False,False,False
+ord9900,2024-03-12,sara sharma,Beverages,14.0,206.76,4341.96,ord9900,2024-03-12,sara sharma,Beverages,14,206.76,4341.96,beverages,14.0,4341.96,False,False,False
+,,sara smith,Food,6.0,371.07,2226.42,,,sara smith,Food,6,371.07,2226.42,food,6.0,2226.42,False,False,False
+ord7500,02-06-25,ravi sharma,Clothing,6.0,367.75,2206.5,ord7500,02-06-25,ravi sharma,Clothing,6,367.75,2206.5,clothing,6.0,2206.5,False,False,False
+ord6843,11-14-24,priya sharma,Food,11.0,199.56,2195.16,ord6843,11-14-24,priya sharma,Food,11,199.56,2195.16,food,11.0,2195.16,False,False,False
+ord1836,2024-09-15,john kumar,Clothing,17.0,293.51,4989.67,ord1836,2024-09-15,john kumar,Clothing,17,293.51,4989.67,clothing,17.0,4989.67,False,False,False
+ord7072,"dec 25, 2025",michael lee,Beverages,9.0,179.98,1619.82,ord7072,"dec 25, 2025",michael lee,Beverages,9,179.98,1619.82,beverages,9.0,1619.82,False,False,False
+ord4367,2025-05-30,null smith,Furniture,10.663135593220339,252.93,2721.3912910284466,ord4367,2025-05-30,null smith,Furniture,,252.93,,furniture,,,False,False,False
+,09-19-24,john null,Electronics,6.0,143.9,863.4,,09-19-24,john null,Electronics,6,143.9,863.4,electronics,6.0,863.4,False,False,False
+,2024-07-01,null null,Furnitures,12.0,480.31,5763.72,,2024-07-01,null null,Furnitures,12,480.31,5763.72,furnitures,12.0,5763.72,False,False,False
+ord1499,"jul 29, 2024",chris lee,Furniture,13.0,171.75,2232.75,ord1499,"jul 29, 2024",chris lee,Furniture,13,171.75,2232.75,furniture,13.0,2232.75,False,False,False
+ord1723,"nov 06, 2025",michael null,Beverages,19.0,479.25,9105.75,ord1723,"nov 06, 2025",michael null,Beverages,19,479.25,9105.75,beverages,19.0,9105.75,True,False,False
+ord4681,2025-03-15,chris sharma,Electronics,9.0,133.95,1205.55,ord4681,2025-03-15,chris sharma,Electronics,9,133.95,1205.55,electronics,9.0,1205.55,False,False,False
+ord2585,"sep 19, 2025",sara lee,Electronicss,7.0,279.13,1953.91,ord2585,"sep 19, 2025",sara lee,Electronicss,7,279.13,1953.91,electronicss,7.0,1953.91,False,False,False
+ord5171,06/03/2024,sara lee,Clothing,13.0,35.24,458.12,ord5171,06/03/2024,sara lee,Clothing,13,35.24,458.12,clothing,13.0,458.12,False,False,False
+ord8080,2024-01-02,nina null,Beverages,3.0,163.25,489.75,ord8080,2024-01-02,nina null,Beverages,3,163.25,489.75,beverages,3.0,489.75,False,False,False
+ord8009,10-25-25,ravi null,Electronics,16.0,192.79,3084.64,ord8009,10-25-25,ravi null,Electronics,16,192.79,3084.64,electronics,16.0,3084.64,False,False,False
+ord2502,12/05/2025,ravi patel,Electronics,20.0,226.33,4526.6,ord2502,12/05/2025,ravi patel,Electronics,20,226.33,4526.6,electronics,20.0,4526.6,False,False,False
+ord3141,"aug 04, 2025",,Beverages,8.0,187.5,1500.0,ord3141,"aug 04, 2025",,Beverages,8,187.5,1500.0,beverages,8.0,1500.0,False,False,False
+ord8358,"may 18, 2025",ravi sharma,Clothing,17.0,305.26,5189.42,ord8358,"may 18, 2025",ravi sharma,Clothing,17,305.26,5189.42,clothing,17.0,5189.42,False,False,False
+,"jan 05, 2024",michael smith,stationery,9.0,200.08,1800.72,,"jan 05, 2024",michael smith,stationery,9,200.08,1800.72,stationery,9.0,1800.72,False,False,False
+ord5736,2024-12-12,amit brown,Electronics,17.0,129.31,2198.27,ord5736,2024-12-12,amit brown,Electronics,17,129.31,2198.27,electronics,17.0,2198.27,False,False,False
+ord5578,27/07/2025,amit kumar,Food,6.0,23.78,142.68,ord5578,27/07/2025,amit kumar,Food,6,23.78,142.68,food,6.0,142.68,False,False,False
+ord2345,"mar 10, 2024",sara lee,Electronics,13.0,45.7,594.1,ord2345,"mar 10, 2024",sara lee,Electronics,13,45.7,594.1,electronics,13.0,594.1,False,False,False
+ord3247,09/11/2025,sneha lee,Furniture,1.0,281.17,281.17,ord3247,09/11/2025,sneha lee,Furniture,1,281.17,281.17,furniture,1.0,281.17,False,False,False
+ord9921,11/06/2024,sneha brown,Stationery,16.0,467.94,7487.04,ord9921,11/06/2024,sneha brown,Stationery,16,467.94,7487.04,stationery,16.0,7487.04,False,False,False
+ord3379,"may 14, 2024",michael johnson,Food,12.0,,2721.3912910284466,ord3379,"may 14, 2024",michael johnson,Food,12,,,food,12.0,,False,False,False
+ord4271,03/08/2025,sneha lee,Clothing,8.0,394.23,3153.84,ord4271,03/08/2025,sneha lee,Clothing,8,394.23,3153.84,clothing,8.0,3153.84,False,False,False
+ord8488,08-01-24,sara sharma,Food,6.0,439.07,2634.42,ord8488,08-01-24,sara sharma,Food,6,439.07,2634.42,food,6.0,2634.42,False,False,False
+ord8390,10-30-24,priya lee,Furniture,3.0,8.45,25.35,ord8390,10-30-24,priya lee,Furniture,3,8.45,25.35,furniture,3.0,25.35,False,False,False
+ord6520,09-09-24,chris brown,Beverages,20.0,386.9,7738.0,ord6520,09-09-24,chris brown,Beverages,20,386.9,7738.0,beverages,20.0,7738.0,False,False,False
+ord7193,2024-05-06,michael johnson,Food,7.0,204.51,715.78,ord7193,2024-05-06,michael johnson,Food,7,204.51,715.78,food,7.0,715.78,False,False,False
+ord7861,"mar 18, 2025",sara patel,Stationery,8.0,343.06,2744.48,ord7861,"mar 18, 2025",sara patel,Stationery,8,343.06,2744.48,stationery,8.0,2744.48,False,False,False
+ord2147,26/08/2025,chris sharma,Furniture,8.0,110.65,885.2,ord2147,26/08/2025,chris sharma,Furniture,8,110.65,885.2,furniture,8.0,885.2,False,False,False
+ord7831,03/04/2024,chris kumar,Clothing,2.0,168.62,337.24,ord7831,03/04/2024,chris kumar,Clothing,2,168.62,337.24,clothing,2.0,337.24,False,False,False
+ord4921,08-01-25,sneha johnson,Electronics,8.0,189.82,1518.56,ord4921,08-01-25,sneha johnson,Electronics,8,189.82,1518.56,electronics,8.0,1518.56,False,False,False
+ord4393,24/01/2025,michael smith,Clothing,5.0,150.05,750.25,ord4393,24/01/2025,michael smith,Clothing,5,150.05,750.25,clothing,5.0,750.25,False,False,False
+ord7619,"may 17, 2024",chris smith,Stationery,15.0,478.11,7171.65,ord7619,"may 17, 2024",chris smith,Stationery,15,478.11,7171.65,stationery,15.0,7171.65,False,False,False
+ord2703,"aug 21, 2024",john sharma,Clothing,13.0,120.7,1569.1,ord2703,"aug 21, 2024",john sharma,Clothing,13,120.7,1569.1,clothing,13.0,1569.1,False,False,False
+ord8474,2025-04-08,null johnson,Food,5.0,73.54,367.7,ord8474,2025-04-08,null johnson,Food,5,73.54,367.7,food,5.0,367.7,False,False,False
+ord5946,,amit brown,Stationery,7.0,330.58,2314.06,ord5946,,amit brown,Stationery,7,330.58,2314.06,stationery,7.0,2314.06,False,False,False
+ord7258,12/01/2024,ravi sharma,Electronics,2.0,39.12,117.36,ord7258,12/01/2024,ravi sharma,Electronics,2,39.12,117.36,electronics,2.0,117.36,False,False,False
+ord9909,29/07/2024,sara patel,Clothing,13.0,307.3,3994.9,ord9909,29/07/2024,sara patel,Clothing,13,307.3,3994.9,clothing,13.0,3994.9,False,False,False
+ord5908,09-06-25,sara brown,Food,3.0,166.51,499.53,ord5908,09-06-25,sara brown,Food,3,166.51,499.53,food,3.0,499.53,False,False,False
+ord1226,"feb 24, 2024",sara null,Electronics,20.0,66.15,1323.0,ord1226,"feb 24, 2024",sara null,Electronics,20,66.15,1323.0,electronics,20.0,1323.0,False,False,False
+ord5312,2024-08-27,sara null,beverages,14.0,179.02,1253.14,ord5312,2024-08-27,sara null,beverages,14,179.02,1253.14,beverages,14.0,1253.14,False,False,False
+ord8010,"jul 29, 2024",sara patel,Electronics,20.0,fifty,2721.3912910284466,ord8010,"jul 29, 2024",sara patel,Electronics,20,fifty,,electronics,20.0,,False,False,False
+ord3326,2025-12-02,chris brown,Stationery,3.0,409.77,1229.31,ord3326,2025-12-02,chris brown,Stationery,3,409.77,1229.31,stationery,3.0,1229.31,False,False,False
+,"aug 16, 2025",michael johnson,Electronics,6.0,207.98,1247.88,,"aug 16, 2025",michael johnson,Electronics,6,207.98,1247.88,electronics,6.0,1247.88,False,False,False
+ord7557,11-17-25,ravi kumar,Clothing,3.0,374.48,1123.44,ord7557,11-17-25,ravi kumar,Clothing,3,374.48,1123.44,clothing,3.0,1123.44,False,False,False
+ord6237,"dec 27, 2024",sneha null,Clothing,17.0,211.91,3602.47,ord6237,"dec 27, 2024",sneha null,Clothing,17,211.91,3602.47,clothing,17.0,3602.47,False,False,False
+ord3860,07/09/2025,ravi johnson,Beverages,5.0,258.93,1294.65,ord3860,07/09/2025,ravi johnson,Beverages,5,258.93,1294.65,beverages,5.0,1294.65,False,False,False
+ord7192,03-03-24,michael johnson,Electronics,19.0,395.0,7505.0,ord7192,03-03-24,michael johnson,Electronics,19,395.0,7505.0,electronics,19.0,7505.0,False,False,False
+ord6397,2024-06-11,chris brown,Electronics,12.0,383.34,4600.08,ord6397,2024-06-11,chris brown,Electronics,12,383.34,4600.08,electronics,12.0,4600.08,False,False,False
+ord3728,2024-06-11,chris smith,Beverages,8.0,13.9,111.2,ord3728,2024-06-11,chris smith,Beverages,8,13.9,111.2,beverages,8.0,111.2,False,False,False
+ord5765,14/06/2025,nina sharma,Stationery,15.0,93.37,1400.55,ord5765,14/06/2025,nina sharma,Stationery,15,93.37,1400.55,stationery,15.0,1400.55,False,False,False
+ord8999,2024-07-29,amit smith,Clothing,4.0,137.75,551.0,ord8999,2024-07-29,amit smith,Clothing,4,137.75,551.0,clothing,4.0,551.0,False,False,False
+ord5284,,michael kumar,Electronics,17.0,387.44,6586.48,ord5284,,michael kumar,Electronics,17,387.44,6586.48,electronics,17.0,6586.48,False,False,False
+ord9494,07-25-24,nina lee,Clothing,9.0,165.95,1493.55,ord9494,07-25-24,nina lee,Clothing,9,165.95,1493.55,clothing,9.0,1493.55,False,False,False
+ord2047,02/11/2025,john null,Electronics,15.0,349.6,5244.0,ord2047,02/11/2025,john null,Electronics,15,349.6,5244.0,electronics,15.0,5244.0,False,False,False
+ord1991,2025-07-02,nina kumar,Beverages,4.0,491.16,1964.64,ord1991,2025-07-02,nina kumar,Beverages,4,491.16,1964.64,beverages,4.0,1964.64,False,False,False
+ord1505,07-11-24,chris null,Food,7.0,38.79,271.53,ord1505,07-11-24,chris null,Food,7,38.79,271.53,food,7.0,271.53,False,False,False
+ord8150,"mar 08, 2024",amit smith,Electronics,12.0,8.27,99.24,ord8150,"mar 08, 2024",amit smith,Electronics,12,8.27,99.24,electronics,12.0,99.24,False,False,False
+ord3377,21/08/2024,amit lee,Furniture,6.0,136.12,816.72,ord3377,21/08/2024,amit lee,Furniture,6,136.12,816.72,furniture,6.0,816.72,False,False,False
+ord2689,2024-12-05,michael sharma,Electronics,14.0,74.25,1039.5,ord2689,2024-12-05,michael sharma,Electronics,14,74.25,1039.5,electronics,14.0,1039.5,False,False,False
+,,priya kumar,Clothing,4.0,268.08,1072.32,,,priya kumar,Clothing,4,268.08,1072.32,clothing,4.0,1072.32,False,False,False
+ord3207,21/03/2024,michael lee,Furniture,7.0,461.83,3232.81,ord3207,21/03/2024,michael lee,Furniture,7,461.83,3232.81,furniture,7.0,3232.81,False,False,False
+ord1291,31/07/2024,,Beverages,13.0,118.69,1542.97,ord1291,31/07/2024,,Beverages,13,118.69,1542.97,beverages,13.0,1542.97,False,False,False
+ord4824,"jun 29, 2025",chris brown,Food,15.0,278.74,4181.1,ord4824,"jun 29, 2025",chris brown,Food,15,278.74,4181.1,food,15.0,4181.1,False,False,False
+ord9150,,sara johnson,Beverages,8.0,fifty,2721.3912910284466,ord9150,,sara johnson,Beverages,8,fifty,,beverages,8.0,,False,False,False
+ord6048,"oct 30, 2025",chris brown,Stationery,2.0,109.12,218.24,ord6048,"oct 30, 2025",chris brown,Stationery,2,109.12,218.24,stationery,2.0,218.24,False,False,False
+ord7087,06/07/2024,priya patel,Clothing,20.0,162.98,3259.6,ord7087,06/07/2024,priya patel,Clothing,20,162.98,3259.6,clothing,20.0,3259.6,False,False,False
+ord4414,02-23-24,priya patel,,17.0,265.31,4510.27,ord4414,02-23-24,priya patel,,17,265.31,4510.27,,17.0,4510.27,False,False,False
+ord5405,"dec 11, 2025",priya smith,Stationery,3.0,418.96,1256.88,ord5405,"dec 11, 2025",priya smith,Stationery,3,418.96,1256.88,stationery,3.0,1256.88,False,False,False
+ord9025,2025-09-11,null smith,Food,1.0,484.38,484.38,ord9025,2025-09-11,null smith,Food,1,484.38,484.38,food,1.0,484.38,False,False,False
+ord9200,14/04/2024,nina null,Beverages,9.0,292.46,2632.14,ord9200,14/04/2024,nina null,Beverages,9,292.46,2632.14,beverages,9.0,2632.14,False,False,False
+ord4073,12-11-24,amit smith,Beverages,19.0,39.08,742.52,ord4073,12-11-24,amit smith,Beverages,19,39.08,742.52,beverages,19.0,742.52,False,False,False
+ord1987,2024-12-22,nina sharma,Food,15.0,391.41,5871.15,ord1987,2024-12-22,nina sharma,Food,15,391.41,5871.15,food,15.0,5871.15,False,False,False
+ord4560,"may 28, 2025",michael sharma,Furniture,11.0,297.19,3269.09,ord4560,"may 28, 2025",michael sharma,Furniture,11,297.19,3269.09,furniture,11.0,3269.09,False,False,False
+ord6085,17/05/2025,sara smith,clothing,18.0,80.77,1453.86,ord6085,17/05/2025,sara smith,clothing,18,80.77,1453.86,clothing,18.0,1453.86,False,False,False
+ord2916,"dec 15, 2025",sneha johnson,Food,4.0,497.14,1988.56,ord2916,"dec 15, 2025",sneha johnson,Food,4,497.14,1988.56,food,4.0,1988.56,False,False,False
+ord3591,01/10/2025,nina sharma,Beverages,20.0,139.99,2799.8,ord3591,01/10/2025,nina sharma,Beverages,20,139.99,2799.8,beverages,20.0,2799.8,False,False,False
+ord2692,10-23-25,amit kumar,Electronics,14.0,447.51,6265.14,ord2692,10-23-25,amit kumar,Electronics,14,447.51,6265.14,electronics,14.0,6265.14,False,False,False
+ord7570,2024-10-02,john sharma,Clothing,9.0,269.23,1211.54,ord7570,2024-10-02,john sharma,Clothing,9,269.23,1211.54,clothing,9.0,1211.54,False,False,False
+ord7336,"jul 08, 2024",sneha kumar,Stationery,12.0,179.64,2155.68,ord7336,"jul 08, 2024",sneha kumar,Stationery,12,179.64,2155.68,stationery,12.0,2155.68,False,False,False
+ord9851,04-05-25,john brown,Clothing,9.0,320.22,1440.99,ord9851,04-05-25,john brown,Clothing,9,320.22,1440.99,clothing,9.0,1440.99,False,False,False
+ord2006,"nov 30, 2024",nina sharma,Furniture,9.0,121.39,1092.51,ord2006,"nov 30, 2024",nina sharma,Furniture,9,121.39,1092.51,furniture,9.0,1092.51,False,False,False
+ord8249,2024-04-10,john sharma,Beverages,20.0,14.06,281.2,ord8249,2024-04-10,john sharma,Beverages,20,14.06,281.2,beverages,20.0,281.2,False,False,False
+ord4307,2025-05-22,nina sharma,Stationerys,7.0,442.0,3094.0,ord4307,2025-05-22,nina sharma,Stationerys,7,442.0,3094.0,stationerys,7.0,3094.0,False,False,False
+ord9423,12-22-25,priya brown,Clothings,20.0,167.67,3353.4,ord9423,12-22-25,priya brown,Clothings,20,167.67,3353.4,clothings,20.0,3353.4,False,False,False
+ord6118,"oct 05, 2024",nina kumar,Foods,7.0,170.2,1191.4,ord6118,"oct 05, 2024",nina kumar,Foods,7,170.2,1191.4,foods,7.0,1191.4,False,False,False
+ord1550,"nov 07, 2024",priya sharma,Food,1.0,59.14,59.14,ord1550,"nov 07, 2024",priya sharma,Food,1,59.14,59.14,food,1.0,59.14,False,False,False
+ord2603,20/01/2025,priya lee,Beverages,10.0,,2721.3912910284466,ord2603,20/01/2025,priya lee,Beverages,10,,,beverages,10.0,,False,False,False
+ord2789,"jul 18, 2025",nina kumar,Beverages,3.0,126.92,380.76,ord2789,"jul 18, 2025",nina kumar,Beverages,3,126.92,380.76,beverages,3.0,380.76,False,False,False
+ord4846,07/05/2024,null brown,,6.0,455.07,2730.42,ord4846,07/05/2024,null brown,,6,455.07,2730.42,,6.0,2730.42,False,False,False
+ord9873,2024-11-27,chris kumar,Furniture,13.0,173.2,2251.6,ord9873,2024-11-27,chris kumar,Furniture,13,173.2,2251.6,furniture,13.0,2251.6,False,False,False
+ord6009,2025-02-07,sara lee,Beverages,16.0,450.59,7209.44,ord6009,2025-02-07,sara lee,Beverages,16,450.59,7209.44,beverages,16.0,7209.44,False,False,False
+ord8553,"may 25, 2025",michael patel,Electronics,19.0,,2721.3912910284466,ord8553,"may 25, 2025",michael patel,Electronics,19,,,electronics,19.0,,False,False,False
+ord9942,05-12-24,sara patel,Beverages,7.0,199.69,1397.83,ord9942,05-12-24,sara patel,Beverages,7,199.69,1397.83,beverages,7.0,1397.83,False,False,False
+ord6153,14/06/2024,null lee,Electronics,1.0,11.08,11.08,ord6153,14/06/2024,null lee,Electronics,1,11.08,11.08,electronics,1.0,11.08,False,False,False
+ord2882,30/09/2025,,food,8.0,213.42,1707.36,ord2882,30/09/2025,,food,8,213.42,1707.36,food,8.0,1707.36,False,False,False
+ord9228,05-29-25,nina smith,Food,10.0,13.0,130.0,ord9228,05-29-25,nina smith,Food,10,13.0,130.0,food,10.0,130.0,False,False,False
+ord1793,19/08/2024,john null,Stationery,6.0,462.16,2772.96,ord1793,19/08/2024,john null,Stationery,6,462.16,2772.96,stationery,6.0,2772.96,False,False,False
+ord5115,2024-07-11,amit kumar,Electronics,10.0,35.81,358.1,ord5115,2024-07-11,amit kumar,Electronics,10,35.81,358.1,electronics,10.0,358.1,False,False,False
+ord2971,"mar 01, 2025",nina null,Furniture,9.0,475.08,4275.72,ord2971,"mar 01, 2025",nina null,Furniture,9,475.08,4275.72,furniture,9.0,4275.72,False,False,False
+ord6672,05/01/2025,priya sharma,electronics,16.0,184.14,2946.24,ord6672,05/01/2025,priya sharma,electronics,16,184.14,2946.24,electronics,16.0,2946.24,False,False,False
+ord6422,14/06/2025,amit kumar,Stationery,1.0,213.06,213.06,ord6422,14/06/2025,amit kumar,Stationery,1,213.06,213.06,stationery,1.0,213.06,False,False,False
+ord3986,2024-10-11,ravi lee,Electronics,4.0,219.29,877.16,ord3986,2024-10-11,ravi lee,Electronics,4,219.29,877.16,electronics,4.0,877.16,False,False,False
+ord5298,2025-08-25,null sharma,Stationery,19.0,177.26,3367.94,ord5298,2025-08-25,null sharma,Stationery,19,177.26,3367.94,stationery,19.0,3367.94,False,False,False
+,,priya lee,Beverages,10.663135593220339,191.7,2721.3912910284466,,,priya lee,Beverages,,191.7,,beverages,,,False,False,False
+ord8846,09/01/2024,priya johnson,Clothing,7.0,32.85,229.95,ord8846,09/01/2024,priya johnson,Clothing,7,32.85,229.95,clothing,7.0,229.95,False,False,False
+ord2940,01/03/2024,null patel,Electronics,14.0,423.17,5924.38,ord2940,01/03/2024,null patel,Electronics,14,423.17,5924.38,electronics,14.0,5924.38,False,False,False
+ord7367,,null sharma,Beverages,14.0,429.9,6018.6,ord7367,,null sharma,Beverages,14,429.9,6018.6,beverages,14.0,6018.6,False,False,False
+ord5701,08-05-25,nina sharma,Food,10.663135593220339,83.34,2721.3912910284466,ord5701,08-05-25,nina sharma,Food,,83.34,,food,,,False,False,False
+ord8458,07-16-25,sara kumar,Electronics,17.0,364.24,6192.08,ord8458,07-16-25,sara kumar,Electronics,17,364.24,6192.08,electronics,17.0,6192.08,False,False,False
+ord6139,"apr 22, 2025",michael patel,Furniture,6.0,438.31,3944.79,ord6139,"apr 22, 2025",michael patel,Furniture,6,438.31,3944.79,furniture,6.0,3944.79,False,False,False
+ord7375,"feb 20, 2024",null kumar,Electronics,14.0,230.05,3220.7,ord7375,"feb 20, 2024",null kumar,Electronics,14,230.05,3220.7,electronics,14.0,3220.7,False,False,False
+ord1503,,priya brown,Electronics,15.0,306.02,4590.3,ord1503,,priya brown,Electronics,15,306.02,4590.3,electronics,15.0,4590.3,False,False,False
+ord3703,05-17-24,nina smith,Clothing,20.0,398.37,11951.1,ord3703,05-17-24,nina smith,Clothing,20,398.37,11951.1,clothing,20.0,11951.1,True,True,True
+ord3434,2024-11-30,null smith,Furniture,7.0,481.52,3370.64,ord3434,2024-11-30,null smith,Furniture,7,481.52,3370.64,furniture,7.0,3370.64,False,False,False
+ord3533,10-11-25,michael smith,Clothing,17.0,412.73,7016.41,ord3533,10-11-25,michael smith,Clothing,17,412.73,7016.41,clothing,17.0,7016.41,False,False,False
+,"jun 24, 2025",john null,Food,18.0,121.3,2183.4,,"jun 24, 2025",john null,Food,18,121.3,2183.4,food,18.0,2183.4,False,False,False
+ord5060,14/02/2024,nina kumar,Electronics,20.0,105.7,2114.0,ord5060,14/02/2024,nina kumar,Electronics,20,105.7,2114.0,electronics,20.0,2114.0,False,False,False
+ord3942,2024-08-11,michael kumar,Beverages,3.0,53.8,161.4,ord3942,2024-08-11,michael kumar,Beverages,3,53.8,161.4,beverages,3.0,161.4,False,False,False
+ord6177,2024-07-04,,Food,7.0,379.81,2658.67,ord6177,2024-07-04,,Food,7,379.81,2658.67,food,7.0,2658.67,False,False,False
+ord7438,15/07/2024,amit lee,Beveragess,4.0,35.09,140.36,ord7438,15/07/2024,amit lee,Beveragess,4,35.09,140.36,beveragess,4.0,140.36,False,False,False
+ord5861,"mar 25, 2025",sara brown,Electronics,14.0,192.78,2698.92,ord5861,"mar 25, 2025",sara brown,Electronics,14,192.78,2698.92,electronics,14.0,2698.92,False,False,False
+ord3829,07-07-25,priya sharma,Stationery,9.0,432.95,3896.55,ord3829,07-07-25,priya sharma,Stationery,9,432.95,3896.55,stationery,9.0,3896.55,False,False,False
+ord7501,17/09/2025,sneha kumar,Food,13.0,287.8,3741.4,ord7501,17/09/2025,sneha kumar,Food,13,287.8,3741.4,food,13.0,3741.4,False,False,False
+ord4335,"jan 27, 2025",nina smith,Clothing,4.0,77.07,308.28,ord4335,"jan 27, 2025",nina smith,Clothing,4,77.07,308.28,clothing,4.0,308.28,False,False,False
+ord6657,,null smith,Electronics,17.0,111.18,1890.06,ord6657,,null smith,Electronics,17,111.18,1890.06,electronics,17.0,1890.06,False,False,False
+ord7620,,sneha lee,Clothing,3.0,369.03,1107.09,ord7620,,sneha lee,Clothing,3,369.03,1107.09,clothing,3.0,1107.09,False,False,False
+ord2983,2025-12-18,amit kumar,Food,10.0,19.91,199.1,ord2983,2025-12-18,amit kumar,Food,10,19.91,199.1,food,10.0,199.1,False,False,False
+ord7945,04-19-24,chris sharma,Furniture,19.0,397.29,7548.51,ord7945,04-19-24,chris sharma,Furniture,19,397.29,7548.51,furniture,19.0,7548.51,False,False,False
+ord9113,2025-01-19,null sharma,Furniture,12.0,223.68,2684.16,ord9113,2025-01-19,null sharma,Furniture,12,223.68,2684.16,furniture,12.0,2684.16,False,False,False
+ord9140,08-22-25,john brown,Clothing,19.0,316.38,6011.22,ord9140,08-22-25,john brown,Clothing,19,316.38,6011.22,clothing,19.0,6011.22,False,False,False
+ord2265,2024-09-03,amit sharma,Electronics,9.0,56.45,254.03,ord2265,2024-09-03,amit sharma,Electronics,9,56.45,254.03,electronics,9.0,254.03,False,False,False
+ord1057,05-08-24,sara patel,Stationery,15.0,198.38,2975.7,ord1057,05-08-24,sara patel,Stationery,15,198.38,2975.7,stationery,15.0,2975.7,False,False,False
+ord8907,01-15-25,john brown,Stationery,15.0,154.41,2316.15,ord8907,01-15-25,john brown,Stationery,15,154.41,2316.15,stationery,15.0,2316.15,False,False,False
+ord6489,"mar 17, 2024",michael smith,Beverages,1.0,69.45,69.45,ord6489,"mar 17, 2024",michael smith,Beverages,1,69.45,69.45,beverages,1.0,69.45,False,False,False
+ord5309,"feb 06, 2024",null lee,Food,16.0,167.45,2679.2,ord5309,"feb 06, 2024",null lee,Food,16,167.45,2679.2,food,16.0,2679.2,False,False,False
+ord8601,08/03/2024,chris null,Beverages,20.0,23.12,462.4,ord8601,08/03/2024,chris null,Beverages,20,23.12,462.4,beverages,20.0,462.4,False,False,False
+ord1605,"jun 20, 2025",sara brown,Stationery,3.0,242.32,726.96,ord1605,"jun 20, 2025",sara brown,Stationery,3,242.32,726.96,stationery,3.0,726.96,False,False,False
+ord7605,2024-12-08,,Furniture,11.0,317.32,3490.52,ord7605,2024-12-08,,Furniture,11,317.32,3490.52,furniture,11.0,3490.52,False,False,False
+ord5031,2024-02-05,nina brown,Clothing,9.0,121.25,1091.25,ord5031,2024-02-05,nina brown,Clothing,9,121.25,1091.25,clothing,9.0,1091.25,False,False,False
+ord2900,"sep 16, 2025",michael lee,Clothing,20.0,91.82,1836.4,ord2900,"sep 16, 2025",michael lee,Clothing,20,91.82,1836.4,clothing,20.0,1836.4,False,False,False
+ord9122,2024-07-05,chris patel,Stationery,14.0,251.88,3526.32,ord9122,2024-07-05,chris patel,Stationery,14,251.88,3526.32,stationery,14.0,3526.32,False,False,False
+,2025-10-18,chris null,Furniture,19.0,285.11,5417.09,,2025-10-18,chris null,Furniture,19,285.11,5417.09,furniture,19.0,5417.09,False,False,False
+ord3819,13/03/2025,null johnson,Electronics,10.0,426.42,4264.2,ord3819,13/03/2025,null johnson,Electronics,10,426.42,4264.2,electronics,10.0,4264.2,False,False,False
+ord4894,"dec 20, 2025",null kumar,Food,19.0,64.33,1222.27,ord4894,"dec 20, 2025",null kumar,Food,19,64.33,1222.27,food,19.0,1222.27,False,False,False
+ord1389,07-27-24,sara smith,Stationery,17.0,159.55,2712.35,ord1389,07-27-24,sara smith,Stationery,17,159.55,2712.35,stationery,17.0,2712.35,False,False,False
+,"aug 21, 2024",sara smith,Electronics,14.0,421.82,5905.48,,"aug 21, 2024",sara smith,Electronics,14,421.82,5905.48,electronics,14.0,5905.48,False,False,False
+ord4114,"sep 02, 2024",john lee,clothing,18.0,494.0,8892.0,ord4114,"sep 02, 2024",john lee,clothing,18,494.0,8892.0,clothing,18.0,8892.0,True,False,False
+ord1350,02-11-25,amit sharma,Electronics,13.0,333.27,4332.51,ord1350,02-11-25,amit sharma,Electronics,13,333.27,4332.51,electronics,13.0,4332.51,False,False,False
+ord8473,04/05/2025,priya patel,Electronics,18.0,77.13,1388.34,ord8473,04/05/2025,priya patel,Electronics,18,77.13,1388.34,electronics,18.0,1388.34,False,False,False
+ord6521,15/10/2024,sara kumar,stationery,13.0,275.24,5367.18,ord6521,15/10/2024,sara kumar,stationery,13,275.24,5367.18,stationery,13.0,5367.18,False,False,False
+ord2583,2025-08-29,chris brown,Electronics,4.0,107.41,214.82,ord2583,2025-08-29,chris brown,Electronics,4,107.41,214.82,electronics,4.0,214.82,False,False,False
+ord2497,2025-11-23,sneha null,Electronics,9.0,31.35,282.15,ord2497,2025-11-23,sneha null,Electronics,9,31.35,282.15,electronics,9.0,282.15,False,False,False
+ord6390,2025-02-26,sara patel,Beverages,3.0,56.28,168.84,ord6390,2025-02-26,sara patel,Beverages,3,56.28,168.84,beverages,3.0,168.84,False,False,False
+ord9494,05-31-25,amit smith,Furniture,18.0,207.02,3726.36,ord9494,05-31-25,amit smith,Furniture,18,207.02,3726.36,furniture,18.0,3726.36,False,False,False
+ord8198,"nov 19, 2024",nina brown,Beverages,4.0,378.05,1512.2,ord8198,"nov 19, 2024",nina brown,Beverages,4,378.05,1512.2,beverages,4.0,1512.2,False,False,False
+ord9703,06/01/2024,sara johnson,Furniture,2.0,231.25,462.5,ord9703,06/01/2024,sara johnson,Furniture,2,231.25,462.5,furniture,2.0,462.5,False,False,False
+ord8441,11-16-25,chris kumar,Furniture,11.0,53.83,592.13,ord8441,11-16-25,chris kumar,Furniture,11,53.83,592.13,furniture,11.0,592.13,False,False,False
+,"apr 01, 2024",michael patel,Beverages,19.0,113.9,2164.1,,"apr 01, 2024",michael patel,Beverages,19,113.9,2164.1,beverages,19.0,2164.1,False,False,False
+ord2981,2025-04-03,ravi kumar,Furniture,11.0,280.64,3087.04,ord2981,2025-04-03,ravi kumar,Furniture,11,280.64,3087.04,furniture,11.0,3087.04,False,False,False
+ord9955,,sara null,Clothing,20.0,422.12,12663.6,ord9955,,sara null,Clothing,20,422.12,12663.6,clothing,20.0,12663.6,True,True,True
+ord3360,"sep 25, 2025",nina johnson,Clothing,13.0,103.5,1345.5,ord3360,"sep 25, 2025",nina johnson,Clothing,13,103.5,1345.5,clothing,13.0,1345.5,False,False,False
+ord3040,"feb 25, 2024",sara lee,Stationerys,10.0,53.56,535.6,ord3040,"feb 25, 2024",sara lee,Stationerys,10,53.56,535.6,stationerys,10.0,535.6,False,False,False
+ord2705,02/03/2024,chris lee,Furniture,13.0,157.95,2053.35,ord2705,02/03/2024,chris lee,Furniture,13,157.95,2053.35,furniture,13.0,2053.35,False,False,False
+ord9418,22/12/2025,ravi null,Stationerys,19.0,390.83,7425.77,ord9418,22/12/2025,ravi null,Stationerys,19,390.83,7425.77,stationerys,19.0,7425.77,False,False,False
+ord6436,"may 19, 2024",sneha null,Food,12.0,98.39,1180.68,ord6436,"may 19, 2024",sneha null,Food,12,98.39,1180.68,food,12.0,1180.68,False,False,False
+ord5817,"mar 10, 2024",john johnson,Furniture,6.0,113.67,682.02,ord5817,"mar 10, 2024",john johnson,Furniture,6,113.67,682.02,furniture,6.0,682.02,False,False,False
+ord3219,"aug 09, 2024",michael null,Clothing,13.0,65.45,850.85,ord3219,"aug 09, 2024",michael null,Clothing,13,65.45,850.85,clothing,13.0,850.85,False,False,False
+ord9853,"nov 08, 2025",null brown,Clothing,16.0,388.64,6218.24,ord9853,"nov 08, 2025",null brown,Clothing,16,388.64,6218.24,clothing,16.0,6218.24,False,False,False
+ord2989,26/12/2025,priya sharma,Electronics,9.0,257.44,2316.96,ord2989,26/12/2025,priya sharma,Electronics,9,257.44,2316.96,electronics,9.0,2316.96,False,False,False
+ord6482,"sep 20, 2025",sneha kumar,Stationery,8.0,21.96,175.68,ord6482,"sep 20, 2025",sneha kumar,Stationery,8,21.96,175.68,stationery,8.0,175.68,False,False,False
+ord5239,"jul 13, 2024",chris johnson,clothing,11.0,56.8,624.8,ord5239,"jul 13, 2024",chris johnson,clothing,11,56.8,624.8,clothing,11.0,624.8,False,False,False
+ord8659,02-29-24,amit kumar,Food,20.0,320.78,9623.4,ord8659,02-29-24,amit kumar,Food,20,320.78,9623.4,food,20.0,9623.4,True,True,True
+ord4122,"sep 19, 2025",null smith,Clothing,13.0,288.31,3748.03,ord4122,"sep 19, 2025",null smith,Clothing,13,288.31,3748.03,clothing,13.0,3748.03,False,False,False
+ord8358,17/01/2025,john lee,Food,8.0,339.73,2717.84,ord8358,17/01/2025,john lee,Food,8,339.73,2717.84,food,8.0,2717.84,False,False,False
+,"may 07, 2024",chris patel,Furniture,10.663135593220339,66.61,2721.3912910284466,,"may 07, 2024",chris patel,Furniture,,66.61,,furniture,,,False,False,False
+ord4538,09/01/2024,sneha lee,Electronicss,6.0,216.29,1297.74,ord4538,09/01/2024,sneha lee,Electronicss,6,216.29,1297.74,electronicss,6.0,1297.74,False,False,False
+ord5663,11-30-24,amit kumar,Stationery,8.0,499.68,3997.44,ord5663,11-30-24,amit kumar,Stationery,8,499.68,3997.44,stationery,8.0,3997.44,False,False,False
+,02-20-24,null johnson,Clothing,9.0,449.92,4049.28,,02-20-24,null johnson,Clothing,9,449.92,4049.28,clothing,9.0,4049.28,False,False,False
+,2025-09-09,nina sharma,Electronics,12.0,173.21,2078.52,,2025-09-09,nina sharma,Electronics,12,173.21,2078.52,electronics,12.0,2078.52,False,False,False
+ord4676,2025-07-14,ravi null,Clothing,12.0,480.96,5771.52,ord4676,2025-07-14,ravi null,Clothing,12,480.96,5771.52,clothing,12.0,5771.52,False,False,False
+ord2735,2025-09-16,john johnson,beverages,7.0,431.77,3022.39,ord2735,2025-09-16,john johnson,beverages,7,431.77,3022.39,beverages,7.0,3022.39,False,False,False
+ord3419,2024-02-16,john johnson,Clothing,19.0,304.73,5789.87,ord3419,2024-02-16,john johnson,Clothing,19,304.73,5789.87,clothing,19.0,5789.87,False,False,False
+ord6227,06-14-25,priya kumar,Beverages,5.0,327.29,1636.45,ord6227,06-14-25,priya kumar,Beverages,5,327.29,1636.45,beverages,5.0,1636.45,False,False,False
+ord4535,09-18-25,priya sharma,clothing,18.0,408.19,7347.42,ord4535,09-18-25,priya sharma,clothing,18,408.19,7347.42,clothing,18.0,7347.42,False,False,False
+ord2700,10/05/2024,chris lee,Clothing,13.0,48.71,633.23,ord2700,10/05/2024,chris lee,Clothing,13,48.71,633.23,clothing,13.0,633.23,False,False,False
+ord8755,05/09/2025,sneha johnson,Food,7.0,208.02,1456.14,ord8755,05/09/2025,sneha johnson,Food,7,208.02,1456.14,food,7.0,1456.14,False,False,False
+ord7301,2024-12-23,john null,Beverages,8.0,93.17,745.36,ord7301,2024-12-23,john null,Beverages,8,93.17,745.36,beverages,8.0,745.36,False,False,False
+ord9590,05-16-25,nina null,Beverages,18.0,377.98,6803.64,ord9590,05-16-25,nina null,Beverages,18,377.98,6803.64,beverages,18.0,6803.64,False,False,False
+ord8393,2024-02-22,,food,10.663135593220339,233.81,2721.3912910284466,ord8393,2024-02-22,,food,,233.81,,food,,,False,False,False
+ord7732,05/08/2025,sara lee,Furniture,16.0,116.18,1858.88,ord7732,05/08/2025,sara lee,Furniture,16,116.18,1858.88,furniture,16.0,1858.88,False,False,False
+ord3556,"jun 21, 2025",null lee,Beverages,15.0,326.28,4894.2,ord3556,"jun 21, 2025",null lee,Beverages,15,326.28,4894.2,beverages,15.0,4894.2,False,False,False
+ord2394,"jan 08, 2024",john johnson,Stationery,-5.0,,2721.3912910284466,ord2394,"jan 08, 2024",john johnson,Stationery,-5,,,stationery,-5.0,,False,False,False
+ord5334,"aug 23, 2024",john smith,Food,17.0,254.85,4332.45,ord5334,"aug 23, 2024",john smith,Food,17,254.85,4332.45,food,17.0,4332.45,False,False,False
+ord4653,24/02/2025,michael patel,Clothing,11.0,16.23,178.53,ord4653,24/02/2025,michael patel,Clothing,11,16.23,178.53,clothing,11.0,178.53,False,False,False
+ord9863,2024-10-23,chris null,Clothing,-5.0,281.01,-1405.05,ord9863,2024-10-23,chris null,Clothing,-5,281.01,-1405.05,clothing,-5.0,-1405.05,False,False,False
+ord9968,03-07-25,priya brown,Food,19.0,483.18,9180.42,ord9968,03-07-25,priya brown,Food,19,483.18,9180.42,food,19.0,9180.42,True,True,True
+ord1580,2024-08-02,sara patel,Food,17.0,273.55,4650.35,ord1580,2024-08-02,sara patel,Food,17,273.55,4650.35,food,17.0,4650.35,False,False,False
+ord2424,2024-12-20,null johnson,Electronics,14.0,295.62,4138.68,ord2424,2024-12-20,null johnson,Electronics,14,295.62,4138.68,electronics,14.0,4138.68,False,False,False
+ord1047,2025-09-07,nina brown,Furniture,5.0,72.64,363.2,ord1047,2025-09-07,nina brown,Furniture,5,72.64,363.2,furniture,5.0,363.2,False,False,False
+ord9591,20/12/2024,john kumar,Electronics,5.0,7.69,38.45,ord9591,20/12/2024,john kumar,Electronics,5,7.69,38.45,electronics,5.0,38.45,False,False,False
+ord3104,2025-02-10,sara null,Beverages,15.0,443.15,6647.25,ord3104,2025-02-10,sara null,Beverages,15,443.15,6647.25,beverages,15.0,6647.25,False,False,False
+ord4223,2024-12-30,john smith,Clothing,2.0,208.52,417.04,ord4223,2024-12-30,john smith,Clothing,2,208.52,417.04,clothing,2.0,417.04,False,False,False
+ord7873,15/07/2025,chris lee,Stationery,19.0,171.28,3254.32,ord7873,15/07/2025,chris lee,Stationery,19,171.28,3254.32,stationery,19.0,3254.32,False,False,False
+ord3154,06-05-25,null patel,Food,1.0,362.5,362.5,ord3154,06-05-25,null patel,Food,1,362.5,362.5,food,1.0,362.5,False,False,False
+ord8953,11-09-24,null kumar,Food,1.0,325.66,325.66,ord8953,11-09-24,null kumar,Food,1,325.66,325.66,food,1.0,325.66,False,False,False
+ord3895,07-24-24,nina brown,Food,14.0,304.92,4268.88,ord3895,07-24-24,nina brown,Food,14,304.92,4268.88,food,14.0,4268.88,False,False,False
+ord6240,08-18-25,null sharma,Furniture,3.0,222.91,668.73,ord6240,08-18-25,null sharma,Furniture,3,222.91,668.73,furniture,3.0,668.73,False,False,False
+,2025-06-07,amit smith,Stationery,9.0,254.25,2288.25,,2025-06-07,amit smith,Stationery,9,254.25,2288.25,stationery,9.0,2288.25,False,False,False
+ord3230,"feb 10, 2024",null null,Furniture,15.0,232.12,3481.8,ord3230,"feb 10, 2024",null null,Furniture,15,232.12,3481.8,furniture,15.0,3481.8,False,False,False
+ord5209,02/01/2024,john null,Food,5.0,128.58,642.9,ord5209,02/01/2024,john null,Food,5,128.58,642.9,food,5.0,642.9,False,False,False
+ord8098,"dec 11, 2024",michael null,Beverages,16.0,499.13,7986.08,ord8098,"dec 11, 2024",michael null,Beverages,16,499.13,7986.08,beverages,16.0,7986.08,False,False,False
+ord1369,03-12-25,ravi sharma,Stationery,4.0,279.62,1118.48,ord1369,03-12-25,ravi sharma,Stationery,4,279.62,1118.48,stationery,4.0,1118.48,False,False,False
+ord8708,2025-01-09,null patel,Stationery,16.0,33.81,540.96,ord8708,2025-01-09,null patel,Stationery,16,33.81,540.96,stationery,16.0,540.96,False,False,False
+ord6702,11/10/2024,nina brown,Stationery,1.0,250.1,250.1,ord6702,11/10/2024,nina brown,Stationery,1,250.1,250.1,stationery,1.0,250.1,False,False,False
+ord1487,05-07-24,chris null,Food,17.0,61.97,1053.49,ord1487,05-07-24,chris null,Food,17,61.97,1053.49,food,17.0,1053.49,False,False,False
+ord5154,09/06/2024,nina lee,Clothing,12.0,489.48,5873.76,ord5154,09/06/2024,nina lee,Clothing,12,489.48,5873.76,clothing,12.0,5873.76,False,False,False
+ord3602,05-29-25,sara patel,Clothing,4.0,277.13,1108.52,ord3602,05-29-25,sara patel,Clothing,4,277.13,1108.52,clothing,4.0,1108.52,False,False,False
+ord8547,2024-01-23,priya johnson,Furniture,15.0,127.64,1914.6,ord8547,2024-01-23,priya johnson,Furniture,15,127.64,1914.6,furniture,15.0,1914.6,False,False,False
+ord7324,29/12/2025,null null,Stationery,11.0,407.92,4487.12,ord7324,29/12/2025,null null,Stationery,11,407.92,4487.12,stationery,11.0,4487.12,False,False,False
+ord3459,"jul 28, 2025",null patel,Clothing,8.0,327.08,2616.64,ord3459,"jul 28, 2025",null patel,Clothing,8,327.08,2616.64,clothing,8.0,2616.64,False,False,False
+ord7758,23/12/2024,sara smith,Stationery,17.0,218.32,3711.44,ord7758,23/12/2024,sara smith,Stationery,17,218.32,3711.44,stationery,17.0,3711.44,False,False,False
+ord9440,11-30-24,priya sharma,Furnitures,10.0,49.94,499.4,ord9440,11-30-24,priya sharma,Furnitures,10,49.94,499.4,furnitures,10.0,499.4,False,False,False
+ord4571,12-17-25,michael johnson,Clothing,13.0,445.79,5795.27,ord4571,12-17-25,michael johnson,Clothing,13,445.79,5795.27,clothing,13.0,5795.27,False,False,False
+ord7226,07/11/2024,null lee,Food,7.0,311.95,2183.65,ord7226,07/11/2024,null lee,Food,7,311.95,2183.65,food,7.0,2183.65,False,False,False
+ord8533,03-03-24,john kumar,Beverages,1.0,404.49,404.49,ord8533,03-03-24,john kumar,Beverages,1,404.49,404.49,beverages,1.0,404.49,False,False,False
+,12-28-24,amit lee,clothing,7.0,86.01,602.07,,12-28-24,amit lee,clothing,7,86.01,602.07,clothing,7.0,602.07,False,False,False
+ord1737,26/01/2024,michael lee,Electronics,18.0,40.96,737.28,ord1737,26/01/2024,michael lee,Electronics,18,40.96,737.28,electronics,18.0,737.28,False,False,False
+ord9026,01-20-24,john brown,Electronics,16.0,94.69,1515.04,ord9026,01-20-24,john brown,Electronics,16,94.69,1515.04,electronics,16.0,1515.04,False,False,False
+ord5803,01-13-24,null brown,Beverages,10.0,214.32,2143.2,ord5803,01-13-24,null brown,Beverages,10,214.32,2143.2,beverages,10.0,2143.2,False,False,False
+ord1532,2025-08-07,priya patel,Furniture,15.0,416.32,6244.8,ord1532,2025-08-07,priya patel,Furniture,15,416.32,6244.8,furniture,15.0,6244.8,False,False,False
+ord6341,2025-01-25,michael lee,Food,19.0,241.3,4584.7,ord6341,2025-01-25,michael lee,Food,19,241.3,4584.7,food,19.0,4584.7,False,False,False
+ord9773,12/01/2024,amit kumar,Stationery,13.0,152.92,1987.96,ord9773,12/01/2024,amit kumar,Stationery,13,152.92,1987.96,stationery,13.0,1987.96,False,False,False
+ord3172,08-17-25,michael patel,Stationery,10.663135593220339,156.13,2721.3912910284466,ord3172,08-17-25,michael patel,Stationery,,156.13,,stationery,,,False,False,False
+ord3336,09-29-24,nina brown,Beverages,2.0,45.03,90.06,ord3336,09-29-24,nina brown,Beverages,2,45.03,90.06,beverages,2.0,90.06,False,False,False
+ord7756,12-02-24,nina patel,Electronics,16.0,286.9,4590.4,ord7756,12-02-24,nina patel,Electronics,16,286.9,4590.4,electronics,16.0,4590.4,False,False,False
+ord9010,11-26-25,amit smith,furniture,13.0,16.29,211.77,ord9010,11-26-25,amit smith,furniture,13,16.29,211.77,furniture,13.0,211.77,False,False,False
+ord5796,2025-09-10,priya smith,Clothing,14.0,331.79,4645.06,ord5796,2025-09-10,priya smith,Clothing,14,331.79,4645.06,clothing,14.0,4645.06,False,False,False
+ord4562,2025-09-17,sneha johnson,Beverages,15.0,237.42,3561.3,ord4562,2025-09-17,sneha johnson,Beverages,15,237.42,3561.3,beverages,15.0,3561.3,False,False,False
+ord4711,"jun 03, 2024",nina sharma,Clothing,14.0,355.69,4979.66,ord4711,"jun 03, 2024",nina sharma,Clothing,14,355.69,4979.66,clothing,14.0,4979.66,False,False,False
+ord6992,09-12-25,amit brown,stationery,11.0,456.77,5024.47,ord6992,09-12-25,amit brown,stationery,11,456.77,5024.47,stationery,11.0,5024.47,False,False,False
+ord1551,08/05/2024,sara johnson,food,20.0,355.76,7115.2,ord1551,08/05/2024,sara johnson,food,20,355.76,7115.2,food,20.0,7115.2,False,False,False
+ord8332,16/10/2024,sara johnson,Stationery,19.0,302.38,5745.22,ord8332,16/10/2024,sara johnson,Stationery,19,302.38,5745.22,stationery,19.0,5745.22,False,False,False
+ord6072,03-08-24,nina sharma,Food,17.0,431.24,7331.08,ord6072,03-08-24,nina sharma,Food,17,431.24,7331.08,food,17.0,7331.08,False,False,False
+ord1740,09/03/2025,priya lee,stationery,19.0,474.17,9009.23,ord1740,09/03/2025,priya lee,stationery,19,474.17,9009.23,stationery,19.0,9009.23,True,False,False
+ord9109,09-30-24,nina johnson,Stationery,8.0,447.23,3577.84,ord9109,09-30-24,nina johnson,Stationery,8,447.23,3577.84,stationery,8.0,3577.84,False,False,False
+ord6778,17/05/2024,nina kumar,Clothing,6.0,66.79,400.74,ord6778,17/05/2024,nina kumar,Clothing,6,66.79,400.74,clothing,6.0,400.74,False,False,False
+ord5021,"jul 28, 2024",chris null,,10.0,449.82,4498.2,ord5021,"jul 28, 2024",chris null,,10,449.82,4498.2,,10.0,4498.2,False,False,False
+ord5370,07-12-25,nina brown,Furnitures,14.0,490.09,6861.26,ord5370,07-12-25,nina brown,Furnitures,14,490.09,6861.26,furnitures,14.0,6861.26,False,False,False
+ord9660,"dec 31, 2024",sneha smith,Stationery,12.0,59.02,708.24,ord9660,"dec 31, 2024",sneha smith,Stationery,12,59.02,708.24,stationery,12.0,708.24,False,False,False
+ord2089,30/10/2025,null lee,Clothing,20.0,101.92,2038.4,ord2089,30/10/2025,null lee,Clothing,20,101.92,2038.4,clothing,20.0,2038.4,False,False,False
+ord3935,01-31-24,michael kumar,Food,6.0,197.28,1183.68,ord3935,01-31-24,michael kumar,Food,6,197.28,1183.68,food,6.0,1183.68,False,False,False
+ord6205,11-28-25,sara sharma,Food,10.0,159.03,1590.3,ord6205,11-28-25,sara sharma,Food,10,159.03,1590.3,food,10.0,1590.3,False,False,False
+ord4789,04-27-24,john patel,Furniture,16.0,258.53,4136.48,ord4789,04-27-24,john patel,Furniture,16,258.53,4136.48,furniture,16.0,4136.48,False,False,False
+ord5519,"jun 10, 2025",sara johnson,Food,11.0,179.17,1970.87,ord5519,"jun 10, 2025",sara johnson,Food,11,179.17,1970.87,food,11.0,1970.87,False,False,False
+ord7212,2024-08-13,,Food,12.0,192.99,2315.88,ord7212,2024-08-13,,Food,12,192.99,2315.88,food,12.0,2315.88,False,False,False
+ord6231,02-03-24,priya johnson,Food,2.0,177.78,355.56,ord6231,02-03-24,priya johnson,Food,2,177.78,355.56,food,2.0,355.56,False,False,False
+ord3949,2024-06-11,null sharma,Food,20.0,189.82,3796.4,ord3949,2024-06-11,null sharma,Food,20,189.82,3796.4,food,20.0,3796.4,False,False,False
+ord5166,2025-07-23,null kumar,Beverages,3.0,427.94,1283.82,ord5166,2025-07-23,null kumar,Beverages,3,427.94,1283.82,beverages,3.0,1283.82,False,False,False
+ord8871,08/10/2024,sneha lee,Stationery,13.0,87.21,1133.73,ord8871,08/10/2024,sneha lee,Stationery,13,87.21,1133.73,stationery,13.0,1133.73,False,False,False
+ord8288,2024-10-12,sara kumar,Beverages,1.0,484.79,484.79,ord8288,2024-10-12,sara kumar,Beverages,1,484.79,484.79,beverages,1.0,484.79,False,False,False
+ord6866,2025-01-06,chris kumar,Food,13.0,443.44,8647.08,ord6866,2025-01-06,chris kumar,Food,13,443.44,8647.08,food,13.0,8647.08,True,False,False
+ord2175,08-06-25,sara patel,Beverages,3.0,202.53,607.59,ord2175,08-06-25,sara patel,Beverages,3,202.53,607.59,beverages,3.0,607.59,False,False,False
+ord5481,"feb 22, 2025",nina kumar,,16.0,91.8,1468.8,ord5481,"feb 22, 2025",nina kumar,,16,91.8,1468.8,,16.0,1468.8,False,False,False
+ord3603,"dec 02, 2024",michael brown,Furniture,4.0,494.8,1979.2,ord3603,"dec 02, 2024",michael brown,Furniture,4,494.8,1979.2,furniture,4.0,1979.2,False,False,False
+ord3237,01-27-24,null patel,Clothing,5.0,474.47,2372.35,ord3237,01-27-24,null patel,Clothing,5,474.47,2372.35,clothing,5.0,2372.35,False,False,False
+ord5191,2024-06-16,priya null,Beverages,3.0,436.22,1308.66,ord5191,2024-06-16,priya null,Beverages,3,436.22,1308.66,beverages,3.0,1308.66,False,False,False
+ord8988,09-05-25,ravi patel,Clothing,10.0,303.81,3038.1,ord8988,09-05-25,ravi patel,Clothing,10,303.81,3038.1,clothing,10.0,3038.1,False,False,False
+ord8776,17/11/2025,amit brown,Furnitures,9.0,433.82,3904.38,ord8776,17/11/2025,amit brown,Furnitures,9,433.82,3904.38,furnitures,9.0,3904.38,False,False,False
+ord4810,2024-11-26,amit lee,Beverages,10.663135593220339,408.51,2721.3912910284466,ord4810,2024-11-26,amit lee,Beverages,,408.51,,beverages,,,False,False,False
+ord6224,21/06/2024,amit brown,Beverages,4.0,205.07,820.28,ord6224,21/06/2024,amit brown,Beverages,4,205.07,820.28,beverages,4.0,820.28,False,False,False
+ord2982,,sara patel,Beverages,18.0,311.54,5607.72,ord2982,,sara patel,Beverages,18,311.54,5607.72,beverages,18.0,5607.72,False,False,False
+ord5113,15/03/2024,priya johnson,Furniture,16.0,457.16,7314.56,ord5113,15/03/2024,priya johnson,Furniture,16,457.16,7314.56,furniture,16.0,7314.56,False,False,False
+ord3518,03/03/2025,ravi null,Food,8.0,292.28,2338.24,ord3518,03/03/2025,ravi null,Food,8,292.28,2338.24,food,8.0,2338.24,False,False,False
+ord2513,2024-02-15,amit johnson,Beverages,8.0,169.11,1352.88,ord2513,2024-02-15,amit johnson,Beverages,8,169.11,1352.88,beverages,8.0,1352.88,False,False,False
+ord1598,30/12/2024,nina brown,Clothing,12.0,219.35,2632.2,ord1598,30/12/2024,nina brown,Clothing,12,219.35,2632.2,clothing,12.0,2632.2,False,False,False
+ord5192,"mar 05, 2024",,Clothing,1.0,476.05,476.05,ord5192,"mar 05, 2024",,Clothing,1,476.05,476.05,clothing,1.0,476.05,False,False,False
+ord9180,03/09/2024,,Stationery,6.0,410.12,2460.72,ord9180,03/09/2024,,Stationery,6,410.12,2460.72,stationery,6.0,2460.72,False,False,False
+ord4658,2024-09-18,john johnson,Food,8.0,272.21,2177.68,ord4658,2024-09-18,john johnson,Food,8,272.21,2177.68,food,8.0,2177.68,False,False,False
+ord5852,09-14-25,michael brown,Clothing,8.0,210.72,1685.76,ord5852,09-14-25,michael brown,Clothing,8,210.72,1685.76,clothing,8.0,1685.76,False,False,False
+ord1930,"sep 13, 2024",null brown,Clothing,17.0,406.53,6911.01,ord1930,"sep 13, 2024",null brown,Clothing,17,406.53,6911.01,clothing,17.0,6911.01,False,False,False
+ord8272,"may 13, 2025",ravi sharma,Clothing,11.0,203.13,2234.43,ord8272,"may 13, 2025",ravi sharma,Clothing,11,203.13,2234.43,clothing,11.0,2234.43,False,False,False
+ord5624,06-02-24,ravi johnson,Electronics,18.0,390.42,7027.56,ord5624,06-02-24,ravi johnson,Electronics,18,390.42,7027.56,electronics,18.0,7027.56,False,False,False
+ord6357,"may 31, 2025",michael brown,Beverages,19.0,377.28,7168.32,ord6357,"may 31, 2025",michael brown,Beverages,19,377.28,7168.32,beverages,19.0,7168.32,False,False,False
+,2025-04-01,sneha smith,Clothing,11.0,443.33,4876.63,,2025-04-01,sneha smith,Clothing,11,443.33,4876.63,clothing,11.0,4876.63,False,False,False
+ord4211,08/06/2025,john patel,Stationery,8.0,497.43,3979.44,ord4211,08/06/2025,john patel,Stationery,8,497.43,3979.44,stationery,8.0,3979.44,False,False,False
+ord3423,"jul 04, 2024",sara patel,Beverages,1.0,411.64,411.64,ord3423,"jul 04, 2024",sara patel,Beverages,1,411.64,411.64,beverages,1.0,411.64,False,False,False
+ord3892,2024-09-18,sneha patel,Food,2.0,228.77,457.54,ord3892,2024-09-18,sneha patel,Food,2,228.77,457.54,food,2.0,457.54,False,False,False
+ord7657,08/12/2024,,Beverages,16.0,366.58,5865.28,ord7657,08/12/2024,,Beverages,16,366.58,5865.28,beverages,16.0,5865.28,False,False,False
+ord9737,2024-03-09,ravi patel,Clothing,16.0,489.34,7829.44,ord9737,2024-03-09,ravi patel,Clothing,16,489.34,7829.44,clothing,16.0,7829.44,False,False,False
+ord4276,03-12-25,priya lee,Electronics,15.0,268.63,4029.45,ord4276,03-12-25,priya lee,Electronics,15,268.63,4029.45,electronics,15.0,4029.45,False,False,False
+ord3588,2025-05-21,michael null,Furniture,18.0,314.02,5652.36,ord3588,2025-05-21,michael null,Furniture,18,314.02,5652.36,furniture,18.0,5652.36,False,False,False
+ord8766,12-06-25,null smith,Beverages,20.0,376.36,7527.2,ord8766,12-06-25,null smith,Beverages,20,376.36,7527.2,beverages,20.0,7527.2,False,False,False
+ord9910,"feb 09, 2024",priya kumar,Beverages,2.0,424.76,849.52,ord9910,"feb 09, 2024",priya kumar,Beverages,2,424.76,849.52,beverages,2.0,849.52,False,False,False
+ord7833,13/02/2025,nina sharma,Food,8.0,,2721.3912910284466,ord7833,13/02/2025,nina sharma,Food,8,,,food,8.0,,False,False,False
+ord9992,09-14-25,ravi null,Stationery,11.0,148.18,1629.98,ord9992,09-14-25,ravi null,Stationery,11,148.18,1629.98,stationery,11.0,1629.98,False,False,False
+ord1967,,sara null,Beverages,8.0,104.45,835.6,ord1967,,sara null,Beverages,8,104.45,835.6,beverages,8.0,835.6,False,False,False
+ord7605,2024-06-27,john johnson,Stationery,7.0,313.56,2194.92,ord7605,2024-06-27,john johnson,Stationery,7,313.56,2194.92,stationery,7.0,2194.92,False,False,False
+ord6668,"jul 02, 2024",michael smith,Food,1.0,159.51,159.51,ord6668,"jul 02, 2024",michael smith,Food,1,159.51,159.51,food,1.0,159.51,False,False,False
+ord9841,01/04/2024,michael sharma,Furniture,2.0,224.84,449.68,ord9841,01/04/2024,michael sharma,Furniture,2,224.84,449.68,furniture,2.0,449.68,False,False,False
+ord4673,"jan 22, 2024",sara kumar,Clothing,2.0,98.02,196.04,ord4673,"jan 22, 2024",sara kumar,Clothing,2,98.02,196.04,clothing,2.0,196.04,False,False,False
+ord4277,2024-12-20,john null,Clothing,7.0,451.74,3162.18,ord4277,2024-12-20,john null,Clothing,7,451.74,3162.18,clothing,7.0,3162.18,False,False,False
+ord5445,2025-03-31,null null,Clothing,2.0,7.28,14.56,ord5445,2025-03-31,null null,Clothing,2,7.28,14.56,clothing,2.0,14.56,False,False,False
+ord8636,"aug 19, 2024",michael null,Stationery,16.0,,2721.3912910284466,ord8636,"aug 19, 2024",michael null,Stationery,16,,,stationery,16.0,,False,False,False
+ord2518,"feb 08, 2024",nina sharma,Stationery,5.0,372.73,1863.65,ord2518,"feb 08, 2024",nina sharma,Stationery,5,372.73,1863.65,stationery,5.0,1863.65,False,False,False
+ord9500,2025-09-07,chris null,Furniture,4.0,457.46,1829.84,ord9500,2025-09-07,chris null,Furniture,4,457.46,1829.84,furniture,4.0,1829.84,False,False,False
+ord6768,04-24-25,nina sharma,Electronicss,18.0,277.56,4996.08,ord6768,04-24-25,nina sharma,Electronicss,18,277.56,4996.08,electronicss,18.0,4996.08,False,False,False
+ord1126,,john patel,Electronics,3.0,470.52,1411.56,ord1126,,john patel,Electronics,3,470.52,1411.56,electronics,3.0,1411.56,False,False,False
+ord5995,,michael sharma,Electronicss,2.0,174.09,348.18,ord5995,,michael sharma,Electronicss,2,174.09,348.18,electronicss,2.0,348.18,False,False,False
+ord8533,"feb 05, 2024",null kumar,Stationery,15.0,99.83,1497.45,ord8533,"feb 05, 2024",null kumar,Stationery,15,99.83,1497.45,stationery,15.0,1497.45,False,False,False
+ord2013,2025-05-15,sneha smith,Clothing,2.0,250.05,500.1,ord2013,2025-05-15,sneha smith,Clothing,2,250.05,500.1,clothing,2.0,500.1,False,False,False
+ord8609,03-23-25,null null,Electronics,5.0,69.63,348.15,ord8609,03-23-25,null null,Electronics,5,69.63,348.15,electronics,5.0,348.15,False,False,False
+ord9203,05-05-24,sneha lee,Electronics,18.0,389.6,10519.2,ord9203,05-05-24,sneha lee,Electronics,18,389.6,10519.2,electronics,18.0,10519.2,True,True,True
+ord4970,2024-05-28,sneha null,Clothing,19.0,27.96,531.24,ord4970,2024-05-28,sneha null,Clothing,19,27.96,531.24,clothing,19.0,531.24,False,False,False
+,"dec 15, 2025",priya patel,Electronics,14.0,100.8,1411.2,,"dec 15, 2025",priya patel,Electronics,14,100.8,1411.2,electronics,14.0,1411.2,False,False,False
+ord6039,09-22-25,sneha patel,Furniture,15.0,400.76,6011.4,ord6039,09-22-25,sneha patel,Furniture,15,400.76,6011.4,furniture,15.0,6011.4,False,False,False
+ord8809,2025-05-11,priya null,Clothing,13.0,,2721.3912910284466,ord8809,2025-05-11,priya null,Clothing,13,,,clothing,13.0,,False,False,False
+ord6005,2024-07-28,sara brown,Electronics,17.0,189.24,3217.08,ord6005,2024-07-28,sara brown,Electronics,17,189.24,3217.08,electronics,17.0,3217.08,False,False,False
+ord5051,2024-10-19,ravi kumar,Clothing,1.0,191.06,191.06,ord5051,2024-10-19,ravi kumar,Clothing,1,191.06,191.06,clothing,1.0,191.06,False,False,False
+ord3672,"jun 29, 2024",nina brown,Stationery,15.0,201.81,3027.15,ord3672,"jun 29, 2024",nina brown,Stationery,15,201.81,3027.15,stationery,15.0,3027.15,False,False,False
+ord9127,"mar 09, 2025",amit kumar,electronics,4.0,116.8,467.2,ord9127,"mar 09, 2025",amit kumar,electronics,4,116.8,467.2,electronics,4.0,467.2,False,False,False
+ord7939,03-15-24,chris johnson,Beverages,10.663135593220339,267.58,2721.3912910284466,ord7939,03-15-24,chris johnson,Beverages,,267.58,,beverages,,,False,False,False
+ord8415,03-13-24,john johnson,Beverages,20.0,61.31,1226.2,ord8415,03-13-24,john johnson,Beverages,20,61.31,1226.2,beverages,20.0,1226.2,False,False,False
+ord9110,"jun 15, 2025",michael lee,Electronics,13.0,341.13,4434.69,ord9110,"jun 15, 2025",michael lee,Electronics,13,341.13,4434.69,electronics,13.0,4434.69,False,False,False
+ord8003,"feb 21, 2024",sara null,Stationery,3.0,37.32,111.96,ord8003,"feb 21, 2024",sara null,Stationery,3,37.32,111.96,stationery,3.0,111.96,False,False,False
+ord8300,04/12/2024,ravi kumar,Stationery,7.0,28.14,98.49,ord8300,04/12/2024,ravi kumar,Stationery,7,28.14,98.49,stationery,7.0,98.49,False,False,False
+ord1486,12/11/2025,michael johnson,Clothing,1.0,85.89,85.89,ord1486,12/11/2025,michael johnson,Clothing,1,85.89,85.89,clothing,1.0,85.89,False,False,False
+ord2082,01-26-24,amit johnson,Beverages,5.0,488.22,2441.1,ord2082,01-26-24,amit johnson,Beverages,5,488.22,2441.1,beverages,5.0,2441.1,False,False,False
+ord8816,"jan 29, 2025",nina sharma,Electronics,1.0,410.48,410.48,ord8816,"jan 29, 2025",nina sharma,Electronics,1,410.48,410.48,electronics,1.0,410.48,False,False,False
+ord3982,"jul 14, 2024",nina null,Furniture,14.0,401.93,5627.02,ord3982,"jul 14, 2024",nina null,Furniture,14,401.93,5627.02,furniture,14.0,5627.02,False,False,False
+ord1087,2025-08-13,amit sharma,Furnitures,17.0,396.09,6733.53,ord1087,2025-08-13,amit sharma,Furnitures,17,396.09,6733.53,furnitures,17.0,6733.53,False,False,False
+ord9216,05-31-24,sara lee,Food,20.0,145.13,1451.3,ord9216,05-31-24,sara lee,Food,20,145.13,1451.3,food,20.0,1451.3,False,False,False
+ord7454,07/10/2025,michael johnson,Food,16.0,,2721.3912910284466,ord7454,07/10/2025,michael johnson,Food,16,,,food,16.0,,False,False,False
+ord1895,18/08/2024,sara patel,Clothing,9.0,461.05,4149.45,ord1895,18/08/2024,sara patel,Clothing,9,461.05,4149.45,clothing,9.0,4149.45,False,False,False
+ord6411,01/04/2025,amit null,Beveragess,19.0,169.32,3217.08,ord6411,01/04/2025,amit null,Beveragess,19,169.32,3217.08,beveragess,19.0,3217.08,False,False,False
+ord7790,04-01-25,ravi null,Electronics,2.0,228.94,457.88,ord7790,04-01-25,ravi null,Electronics,2,228.94,457.88,electronics,2.0,457.88,False,False,False
+ord8423,06-30-25,john smith,Electronics,14.0,279.94,3919.16,ord8423,06-30-25,john smith,Electronics,14,279.94,3919.16,electronics,14.0,3919.16,False,False,False
+ord7043,2025-11-15,priya lee,Food,7.0,362.45,2537.15,ord7043,2025-11-15,priya lee,Food,7,362.45,2537.15,food,7.0,2537.15,False,False,False
+ord2547,"mar 04, 2025",sneha null,Stationery,16.0,432.61,6921.76,ord2547,"mar 04, 2025",sneha null,Stationery,16,432.61,6921.76,stationery,16.0,6921.76,False,False,False
+ord8557,01/10/2025,amit patel,Stationery,10.0,240.2,3603.0,ord8557,01/10/2025,amit patel,Stationery,10,240.2,3603.0,stationery,10.0,3603.0,False,False,False
+,"jan 06, 2024",chris brown,Stationery,14.0,220.36,3085.04,,"jan 06, 2024",chris brown,Stationery,14,220.36,3085.04,stationery,14.0,3085.04,False,False,False
+ord6497,06-28-25,john kumar,Electronics,12.0,157.86,1894.32,ord6497,06-28-25,john kumar,Electronics,12,157.86,1894.32,electronics,12.0,1894.32,False,False,False
+ord3574,04-30-25,nina johnson,stationery,18.0,55.69,1002.42,ord3574,04-30-25,nina johnson,stationery,18,55.69,1002.42,stationery,18.0,1002.42,False,False,False
+ord2631,26/02/2025,sara lee,Electronics,15.0,142.4,2136.0,ord2631,26/02/2025,sara lee,Electronics,15,142.4,2136.0,electronics,15.0,2136.0,False,False,False
+ord5001,2024-02-19,nina sharma,stationery,11.0,345.08,1897.94,ord5001,2024-02-19,nina sharma,stationery,11,345.08,1897.94,stationery,11.0,1897.94,False,False,False
+ord2338,03/01/2024,john sharma,Electronics,17.0,143.87,2445.79,ord2338,03/01/2024,john sharma,Electronics,17,143.87,2445.79,electronics,17.0,2445.79,False,False,False
+ord7581,2025-03-16,sneha brown,foods,7.0,158.1,1106.7,ord7581,2025-03-16,sneha brown,foods,7,158.1,1106.7,foods,7.0,1106.7,False,False,False
+ord6529,03-24-24,priya null,Stationery,15.0,32.99,494.85,ord6529,03-24-24,priya null,Stationery,15,32.99,494.85,stationery,15.0,494.85,False,False,False
+ord8691,2024-02-12,amit johnson,Furniture,1.0,430.7,430.7,ord8691,2024-02-12,amit johnson,Furniture,1,430.7,430.7,furniture,1.0,430.7,False,False,False
+ord2231,,sara smith,Clothing,20.0,118.04,2360.8,ord2231,,sara smith,Clothing,20,118.04,2360.8,clothing,20.0,2360.8,False,False,False
+ord3274,2025-06-05,chris johnson,Electronics,6.0,493.87,2963.22,ord3274,2025-06-05,chris johnson,Electronics,6,493.87,2963.22,electronics,6.0,2963.22,False,False,False
+ord1612,"apr 14, 2025",nina patel,Beverages,2.0,57.25,114.5,ord1612,"apr 14, 2025",nina patel,Beverages,2,57.25,114.5,beverages,2.0,114.5,False,False,False
+ord9983,2025-04-27,amit null,Food,1.0,238.81,238.81,ord9983,2025-04-27,amit null,Food,1,238.81,238.81,food,1.0,238.81,False,False,False
+ord2276,,ravi kumar,Furniture,8.0,fifty,2721.3912910284466,ord2276,,ravi kumar,Furniture,8,fifty,,furniture,8.0,,False,False,False
+ord3726,07/08/2024,amit sharma,Food,8.0,141.54,1132.32,ord3726,07/08/2024,amit sharma,Food,8,141.54,1132.32,food,8.0,1132.32,False,False,False
+ord1820,01-12-25,sneha brown,,6.0,,2721.3912910284466,ord1820,01-12-25,sneha brown,,6,,,,6.0,,False,False,False
+ord4781,2024-02-03,priya sharma,Stationery,20.0,255.84,2558.4,ord4781,2024-02-03,priya sharma,Stationery,20,255.84,2558.4,stationery,20.0,2558.4,False,False,False
+ord7880,12-19-24,amit sharma,Clothing,17.0,36.96,628.32,ord7880,12-19-24,amit sharma,Clothing,17,36.96,628.32,clothing,17.0,628.32,False,False,False
+ord9144,2025-12-05,nina patel,Food,17.0,247.96,4215.32,ord9144,2025-12-05,nina patel,Food,17,247.96,4215.32,food,17.0,4215.32,False,False,False
+ord2586,02-14-24,michael smith,Electronics,17.0,384.81,6541.77,ord2586,02-14-24,michael smith,Electronics,17,384.81,6541.77,electronics,17.0,6541.77,False,False,False
+ord4210,23/03/2024,chris brown,Food,17.0,337.87,5743.79,ord4210,23/03/2024,chris brown,Food,17,337.87,5743.79,food,17.0,5743.79,False,False,False
+ord3646,2024-09-22,ravi sharma,Clothing,14.0,271.12,3795.68,ord3646,2024-09-22,ravi sharma,Clothing,14,271.12,3795.68,clothing,14.0,3795.68,False,False,False
+ord3355,"mar 06, 2025",ravi lee,Stationery,16.0,404.54,3236.32,ord3355,"mar 06, 2025",ravi lee,Stationery,16,404.54,3236.32,stationery,16.0,3236.32,False,False,False
+ord6575,"dec 09, 2024",sara kumar,Clothing,8.0,289.25,2314.0,ord6575,"dec 09, 2024",sara kumar,Clothing,8,289.25,2314.0,clothing,8.0,2314.0,False,False,False
+ord8172,"jan 07, 2024",amit johnson,Food,2.0,152.89,305.78,ord8172,"jan 07, 2024",amit johnson,Food,2,152.89,305.78,food,2.0,305.78,False,False,False
+ord4805,12-10-24,amit null,Electronics,7.0,41.11,287.77,ord4805,12-10-24,amit null,Electronics,7,41.11,287.77,electronics,7.0,287.77,False,False,False
+ord7124,,null lee,Stationery,8.0,,2721.3912910284466,ord7124,,null lee,Stationery,8,,,stationery,8.0,,False,False,False
+ord1415,29/01/2024,sneha sharma,Food,15.0,431.5,6472.5,ord1415,29/01/2024,sneha sharma,Food,15,431.5,6472.5,food,15.0,6472.5,False,False,False
+ord4083,2024-11-10,ravi kumar,Electronics,11.0,385.33,6357.94,ord4083,2024-11-10,ravi kumar,Electronics,11,385.33,6357.94,electronics,11.0,6357.94,False,False,False
+ord3145,18/09/2024,nina brown,Clothing,16.0,453.63,7258.08,ord3145,18/09/2024,nina brown,Clothing,16,453.63,7258.08,clothing,16.0,7258.08,False,False,False
+ord7235,11/04/2024,null smith,Beverages,13.0,439.77,5717.01,ord7235,11/04/2024,null smith,Beverages,13,439.77,5717.01,beverages,13.0,5717.01,False,False,False
+ord5410,"oct 10, 2025",michael johnson,Clothing,12.0,248.21,2978.52,ord5410,"oct 10, 2025",michael johnson,Clothing,12,248.21,2978.52,clothing,12.0,2978.52,False,False,False
+ord2136,06/09/2024,sara null,Clothing,16.0,148.39,2374.24,ord2136,06/09/2024,sara null,Clothing,16,148.39,2374.24,clothing,16.0,2374.24,False,False,False
+ord4213,27/03/2024,nina brown,beverages,1.0,459.0,459.0,ord4213,27/03/2024,nina brown,beverages,1,459.0,459.0,beverages,1.0,459.0,False,False,False
+ord7993,05-30-24,sara lee,Clothing,14.0,449.59,3147.13,ord7993,05-30-24,sara lee,Clothing,14,449.59,3147.13,clothing,14.0,3147.13,False,False,False
+ord6380,2025-08-11,nina kumar,Furniture,20.0,21.75,435.0,ord6380,2025-08-11,nina kumar,Furniture,20,21.75,435.0,furniture,20.0,435.0,False,False,False
+ord4201,09/05/2025,amit lee,Food,10.663135593220339,471.58,2721.3912910284466,ord4201,09/05/2025,amit lee,Food,,471.58,,food,,,False,False,False
+ord1067,10-01-24,chris lee,Stationery,8.0,329.86,2638.88,ord1067,10-01-24,chris lee,Stationery,8,329.86,2638.88,stationery,8.0,2638.88,False,False,False
+ord4725,05-31-25,nina kumar,Furniture,17.0,69.14,1175.38,ord4725,05-31-25,nina kumar,Furniture,17,69.14,1175.38,furniture,17.0,1175.38,False,False,False
+ord7857,26/02/2024,,Electronics,5.0,151.63,758.15,ord7857,26/02/2024,,Electronics,5,151.63,758.15,electronics,5.0,758.15,False,False,False
+ord4667,17/10/2025,null null,Food,8.0,372.57,2980.56,ord4667,17/10/2025,null null,Food,8,372.57,2980.56,food,8.0,2980.56,False,False,False
+ord3612,"jun 23, 2024",nina smith,Clothing,13.0,427.65,5559.45,ord3612,"jun 23, 2024",nina smith,Clothing,13,427.65,5559.45,clothing,13.0,5559.45,False,False,False
+ord9905,04/04/2025,chris kumar,Food,8.0,476.23,3809.84,ord9905,04/04/2025,chris kumar,Food,8,476.23,3809.84,food,8.0,3809.84,False,False,False
+ord6123,08-23-25,chris lee,Furniture,7.0,349.59,2447.13,ord6123,08-23-25,chris lee,Furniture,7,349.59,2447.13,furniture,7.0,2447.13,False,False,False
+ord8645,"jul 06, 2024",priya smith,Clothing,4.0,139.33,557.32,ord8645,"jul 06, 2024",priya smith,Clothing,4,139.33,557.32,clothing,4.0,557.32,False,False,False
+ord2166,,sara null,Stationery,6.0,55.59,333.54,ord2166,,sara null,Stationery,6,55.59,333.54,stationery,6.0,333.54,False,False,False
+ord3222,,sneha johnson,Beverages,13.0,351.4,4568.2,ord3222,,sneha johnson,Beverages,13,351.4,4568.2,beverages,13.0,4568.2,False,False,False
+ord5695,2025-10-18,chris smith,Beverages,15.0,154.55,2318.25,ord5695,2025-10-18,chris smith,Beverages,15,154.55,2318.25,beverages,15.0,2318.25,False,False,False
+,02-04-25,john patel,Stationery,11.0,192.67,2119.37,,02-04-25,john patel,Stationery,11,192.67,2119.37,stationery,11.0,2119.37,False,False,False
+ord3535,08/12/2024,null patel,Stationery,2.0,385.75,771.5,ord3535,08/12/2024,null patel,Stationery,2,385.75,771.5,stationery,2.0,771.5,False,False,False
+ord3542,"oct 23, 2025",sneha kumar,clothing,8.0,196.97,1575.76,ord3542,"oct 23, 2025",sneha kumar,clothing,8,196.97,1575.76,clothing,8.0,1575.76,False,False,False
+ord8795,28/04/2025,nina kumar,Beverages,10.0,155.08,1550.8,ord8795,28/04/2025,nina kumar,Beverages,10,155.08,1550.8,beverages,10.0,1550.8,False,False,False
+ord9740,2024-11-03,sneha patel,Clothing,8.0,47.27,378.16,ord9740,2024-11-03,sneha patel,Clothing,8,47.27,378.16,clothing,8.0,378.16,False,False,False
+ord7749,03/08/2025,sneha lee,Beverages,9.0,494.71,4452.39,ord7749,03/08/2025,sneha lee,Beverages,9,494.71,4452.39,beverages,9.0,4452.39,False,False,False
+ord8396,04-05-25,john kumar,Stationery,4.0,405.26,1621.04,ord8396,04-05-25,john kumar,Stationery,4,405.26,1621.04,stationery,4.0,1621.04,False,False,False
+ord5065,"jun 06, 2025",ravi johnson,Electronics,10.663135593220339,186.05,2721.3912910284466,ord5065,"jun 06, 2025",ravi johnson,Electronics,,186.05,,electronics,,,False,False,False
+ord1467,07-24-25,priya johnson,Furniture,18.0,169.61,3052.98,ord1467,07-24-25,priya johnson,Furniture,18,169.61,3052.98,furniture,18.0,3052.98,False,False,False
+ord3788,02/03/2025,nina brown,Beverages,13.0,278.77,3624.01,ord3788,02/03/2025,nina brown,Beverages,13,278.77,3624.01,beverages,13.0,3624.01,False,False,False
+ord4729,"sep 16, 2025",sneha lee,Beverages,18.0,359.87,6477.66,ord4729,"sep 16, 2025",sneha lee,Beverages,18,359.87,6477.66,beverages,18.0,6477.66,False,False,False
+ord7165,2025-07-08,nina kumar,Stationery,13.0,397.33,5165.29,ord7165,2025-07-08,nina kumar,Stationery,13,397.33,5165.29,stationery,13.0,5165.29,False,False,False
+ord5444,23/02/2025,amit sharma,Furniture,4.0,5.33,31.98,ord5444,23/02/2025,amit sharma,Furniture,4,5.33,31.98,furniture,4.0,31.98,False,False,False
+ord5775,,john johnson,Clothing,4.0,396.9,1587.6,ord5775,,john johnson,Clothing,4,396.9,1587.6,clothing,4.0,1587.6,False,False,False
+ord4605,"oct 02, 2024",ravi johnson,Electronics,20.0,177.42,5322.6,ord4605,"oct 02, 2024",ravi johnson,Electronics,20,177.42,5322.6,electronics,20.0,5322.6,False,False,False
+,2024-09-09,nina smith,Electronics,5.0,366.22,1831.1,,2024-09-09,nina smith,Electronics,5,366.22,1831.1,electronics,5.0,1831.1,False,False,False
+ord2867,"apr 27, 2025",chris brown,Clothing,9.0,102.9,926.1,ord2867,"apr 27, 2025",chris brown,Clothing,9,102.9,926.1,clothing,9.0,926.1,False,False,False
+ord8023,12-26-24,john patel,Electronics,10.663135593220339,338.69,2721.3912910284466,ord8023,12-26-24,john patel,Electronics,,338.69,,electronics,,,False,False,False
+ord2818,08-31-25,john sharma,Furniture,19.0,334.77,9540.94,ord2818,08-31-25,john sharma,Furniture,19,334.77,9540.94,furniture,19.0,9540.94,True,True,True
+ord7612,"aug 16, 2025",john smith,Food,19.0,118.31,2247.89,ord7612,"aug 16, 2025",john smith,Food,19,118.31,2247.89,food,19.0,2247.89,False,False,False
+ord1399,12/07/2024,chris lee,Beverages,1.0,122.9,122.9,ord1399,12/07/2024,chris lee,Beverages,1,122.9,122.9,beverages,1.0,122.9,False,False,False
+ord9210,13/09/2024,sneha sharma,Beverages,4.0,49.66,198.64,ord9210,13/09/2024,sneha sharma,Beverages,4,49.66,198.64,beverages,4.0,198.64,False,False,False
+ord6263,2025-07-11,ravi patel,Beverages,6.0,481.12,2886.72,ord6263,2025-07-11,ravi patel,Beverages,6,481.12,2886.72,beverages,6.0,2886.72,False,False,False
+ord5956,07-05-25,john patel,Electronics,20.0,310.02,6200.4,ord5956,07-05-25,john patel,Electronics,20,310.02,6200.4,electronics,20.0,6200.4,False,False,False
+ord4730,"mar 14, 2024",amit patel,Clothing,19.0,258.03,4902.57,ord4730,"mar 14, 2024",amit patel,Clothing,19,258.03,4902.57,clothing,19.0,4902.57,False,False,False
+ord8870,"sep 06, 2024",amit patel,Stationery,11.0,479.12,5270.32,ord8870,"sep 06, 2024",amit patel,Stationery,11,479.12,5270.32,stationery,11.0,5270.32,False,False,False
+ord6749,"jan 16, 2025",ravi kumar,Beverages,20.0,267.48,5349.6,ord6749,"jan 16, 2025",ravi kumar,Beverages,20,267.48,5349.6,beverages,20.0,5349.6,False,False,False
+ord6860,01/07/2024,ravi null,furniture,16.0,65.38,1046.08,ord6860,01/07/2024,ravi null,furniture,16,65.38,1046.08,furniture,16.0,1046.08,False,False,False
+ord5843,14/08/2024,chris smith,Clothing,6.0,476.89,4292.01,ord5843,14/08/2024,chris smith,Clothing,6,476.89,4292.01,clothing,6.0,4292.01,False,False,False
+,,chris brown,Furniture,11.0,134.04,1474.44,,,chris brown,Furniture,11,134.04,1474.44,furniture,11.0,1474.44,False,False,False
+ord7669,12-10-25,nina brown,Stationery,18.0,122.61,2206.98,ord7669,12-10-25,nina brown,Stationery,18,122.61,2206.98,stationery,18.0,2206.98,False,False,False
+ord3347,19/09/2025,amit sharma,Stationery,19.0,411.72,7822.68,ord3347,19/09/2025,amit sharma,Stationery,19,411.72,7822.68,stationery,19.0,7822.68,False,False,False
+ord7338,"may 27, 2025",chris patel,Furniture,4.0,262.11,1048.44,ord7338,"may 27, 2025",chris patel,Furniture,4,262.11,1048.44,furniture,4.0,1048.44,False,False,False
+ord5849,06-02-25,sneha patel,Clothing,5.0,153.84,769.2,ord5849,06-02-25,sneha patel,Clothing,5,153.84,769.2,clothing,5.0,769.2,False,False,False
+ord1547,27/12/2025,michael smith,Food,15.0,228.49,3427.35,ord1547,27/12/2025,michael smith,Food,15,228.49,3427.35,food,15.0,3427.35,False,False,False
+ord2239,2024-12-22,michael patel,Stationery,4.0,422.92,1691.68,ord2239,2024-12-22,michael patel,Stationery,4,422.92,1691.68,stationery,4.0,1691.68,False,False,False
+ord6125,11-13-25,priya null,Beverages,11.0,236.68,2603.48,ord6125,11-13-25,priya null,Beverages,11,236.68,2603.48,beverages,11.0,2603.48,False,False,False
+ord9263,04-12-25,john sharma,Stationery,4.0,459.81,1839.24,ord9263,04-12-25,john sharma,Stationery,4,459.81,1839.24,stationery,4.0,1839.24,False,False,False

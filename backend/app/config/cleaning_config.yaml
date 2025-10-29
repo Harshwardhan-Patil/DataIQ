@@ -1,0 +1,84 @@
+# Data Cleaning Service Configuration
+# All magic numbers externalized for easy customization
+
+# File Processing Settings
+chunk_threshold_mb: 100  # Files larger than this will use chunked processing
+default_chunk_size: 10000  # Rows per chunk for large files
+
+# Type Conversion Settings
+conversion_success_threshold: 0.90  # 90% of values must convert successfully
+backup_enabled: true  # Always create backups before destructive operations
+
+# Categorical Detection
+max_unique_for_categorical: 0.10  # Columns with <10% unique values are categorical
+
+# Text Similarity Settings
+text_similarity_threshold: 0.80  # Threshold for fuzzy text matching (0-1)
+fuzzy_match_threshold: 0.85  # Threshold for duplicate detection (0-1)
+
+# Missing Value Imputation
+knn_neighbors: 5  # Number of neighbors for KNN imputation
+mice_max_iter: 10  # Maximum iterations for MICE imputation
+
+# Outlier Detection Settings
+outlier_contamination: 0.10  # Expected proportion of outliers (10%)
+iqr_multiplier: 1.5  # IQR multiplier for outlier detection (standard is 1.5)
+z_score_threshold: 3.0  # Standard deviations for Z-score method
+modified_z_threshold: 3.5  # Modified Z-score threshold (more robust)
+
+# Performance Settings
+max_fuzzy_groups: 20  # Maximum fuzzy duplicate groups to return
+max_category_mappings: 50  # Maximum category consolidation mappings
+fuzzy_sample_limit: 1000  # Sample size for fuzzy matching on large datasets
+
+# Validation Settings
+missing_percentage_warning: 10.0  # Warn if missing data exceeds this %
+missing_percentage_critical: 50.0  # Critical if missing data exceeds this %
+duplicate_percentage_threshold: 5.0  # Warn if duplicates exceed this %
+completeness_threshold: 90.0  # Minimum acceptable completeness per column %
+
+# Export Settings
+default_export_format: "csv"  # Default export format (csv, xlsx)
+include_metadata_export: true  # Export metadata JSON by default
+compress_large_exports: false  # Compress exports > 100MB (not implemented yet)
+
+# Logging Settings
+log_level: "INFO"  # Logging level (DEBUG, INFO, WARNING, ERROR)
+log_data_loss_events: true  # Log all data loss events
+log_conversions: true  # Log type conversions
+
+# Advanced Features (Optional)
+enable_parallel_processing: false  # Enable parallel processing (requires joblib)
+parallel_workers: 4  # Number of parallel workers
+cache_results: false  # Cache intermediate results (not implemented yet)
+
+# Business Rules (Customizable per domain)
+business_rules:
+  validate_email_format: true
+  validate_phone_format: true
+  check_negative_values: true
+  check_future_dates: true
+  
+# Date Parsing Settings
+date_parsing:
+  dayfirst: true  # Parse dates with day first (DD/MM/YYYY)
+  yearfirst: false  # Parse dates with year first (YYYY/MM/DD)
+  infer_format: true  # Try to infer date format automatically
+
+# Memory Management
+max_memory_usage_mb: 4096  # Maximum memory usage before warning (4GB)
+cleanup_on_complete: false  # Remove intermediate data after completion
+
+# Feature Engineering
+feature_engineering:
+  max_polynomial_degree: 2  # Maximum degree for polynomial features
+  max_interactions: 5  # Maximum number of interaction features
+  create_date_features: true  # Automatically create date-based features
+  create_text_features: true  # Automatically create text-based features
+
+# Quality Thresholds
+quality_thresholds:
+  overall_score_passing: 0.80  # Minimum score to pass validation (80%)
+  data_quality_min: 0.75  # Minimum data quality score
+  integrity_min: 0.85  # Minimum integrity score
+  completeness_min: 0.80  # Minimum completeness score
